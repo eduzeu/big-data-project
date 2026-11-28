@@ -19,12 +19,15 @@ Description-only hit rate at one is .350 / .325 / .550; adding the same dataset
 titles gives .675 / .675 / .700. ROUGE and BERTScore results are saved separately.
 Models, review stages and lengths differ across these older conditions.
 
-**The matched experiment is prepared, not executed.** It keeps AutoDDG generation,
+**The matched experiment has completed all 76 API calls.** See the
+[matched experiment report](evaluation/MATCHED_EXPERIMENT_REPORT.md) and
+[recorded results](evaluation/matched_results.json). It keeps AutoDDG generation,
 model, semantic profile, temperature and target word count fixed. Eight questions
 per dataset drive paper retrieval. Three repeats give 60 primary descriptions,
 plus six script-assisted descriptions on two tables and ten question calls.
 Static script evidence has been extracted from 118 official .do/.ado files,
-but no Stata analysis has been executed. Individual team credits and the final
+but no Stata analysis has been executed. The paper and slides still need the
+completed matched results incorporated. Individual team credits and the final
 submission deadline still need confirmation. See [submission checklist](SUBMISSION_CHECKLIST.md).
 
 ## Reproduce saved metrics without an API key

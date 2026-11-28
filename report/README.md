@@ -11,8 +11,10 @@ documented condition is source consistency because the codebooks were generation
 inputs. The report includes the remaining median-income ambiguity and missing
 highly cited inventor definition. A course-requirements review identified remaining proposal components. Related work, problem formulation, the team
 repository link, discovery results and similarity metrics are now included.
-The matched experiment is prepared but unexecuted, and verified individual
-contribution credits remain pending. This is a development
+The matched API experiment has now completed; see
+[evaluation results](../evaluation/MATCHED_EXPERIMENT_REPORT.md). This manuscript
+still describes it as prepared and needs those results incorporated. Verified
+individual contribution credits remain pending. This is a development
 draft, not a submission-ready final report. The layout is not an official ACM template.
 
 ## Recompute the evaluation

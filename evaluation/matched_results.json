@@ -1,0 +1,149 @@
+{
+  "status": "completed",
+  "datasets": 10,
+  "questions_per_dataset": 8,
+  "question_calls": 10,
+  "description_calls": 66,
+  "repeats": 3,
+  "requested_model": "gpt-4o-mini",
+  "observed_models": [
+    "gpt-4o-mini-2024-07-18"
+  ],
+  "provider_usage": {
+    "prompt_tokens": 732141,
+    "completion_tokens": 12153,
+    "total_tokens": 744294
+  },
+  "sum_provider_seconds": 266.7177521320409,
+  "metrics": {
+    "search": {
+      "description_only:csv": {
+        "mrr": {
+          "mean": 0.5436590608465608,
+          "sample_std": 0.043818588237595636
+        },
+        "hit_at_1": {
+          "mean": 0.4,
+          "sample_std": 0.06614378277661476
+        },
+        "hit_at_3": {
+          "mean": 0.5833333333333334,
+          "sample_std": 0.05773502691896256
+        },
+        "ndcg_at_3": {
+          "mean": 0.5069418045833367,
+          "sample_std": 0.055245445811451604
+        }
+      },
+      "description_only:paper": {
+        "mrr": {
+          "mean": 0.6284755291005291,
+          "sample_std": 0.0571240679996687
+        },
+        "hit_at_1": {
+          "mean": 0.45,
+          "sample_std": 0.10897247358851685
+        },
+        "hit_at_3": {
+          "mean": 0.7333333333333333,
+          "sample_std": 0.0381881307912987
+        },
+        "ndcg_at_3": {
+          "mean": 0.6189436986607204,
+          "sample_std": 0.046228421132959926
+        }
+      },
+      "title_and_description:csv": {
+        "mrr": {
+          "mean": 0.8053968253968253,
+          "sample_std": 0.05834117820589503
+        },
+        "hit_at_1": {
+          "mean": 0.675,
+          "sample_std": 0.1089724735885168
+        },
+        "hit_at_3": {
+          "mean": 0.9333333333333333,
+          "sample_std": 0.014433756729740593
+        },
+        "ndcg_at_3": {
+          "mean": 0.8281704548214339,
+          "sample_std": 0.03654034749990147
+        }
+      },
+      "title_and_description:paper": {
+        "mrr": {
+          "mean": 0.8699999999999999,
+          "sample_std": 0.05587529517694845
+        },
+        "hit_at_1": {
+          "mean": 0.7833333333333333,
+          "sample_std": 0.08779711460710618
+        },
+        "hit_at_3": {
+          "mean": 0.9666666666666667,
+          "sample_std": 0.014433756729740658
+        },
+        "ndcg_at_3": {
+          "mean": 0.8891840566369079,
+          "sample_std": 0.046764956071613364
+        }
+      }
+    },
+    "similarity": {
+      "reference:csv": {
+        "mean_words": {
+          "mean": 95.73333333333333,
+          "sample_std": 0.6429100507328647
+        },
+        "rouge1_f1": {
+          "mean": 0.33071053520585675,
+          "sample_std": 0.006892527094430288
+        },
+        "rouge2_f1": {
+          "mean": 0.09130397430225907,
+          "sample_std": 0.0025665897638982933
+        },
+        "rougeL_f1": {
+          "mean": 0.200591090637757,
+          "sample_std": 0.002264935655473093
+        },
+        "bertscore_f1": {
+          "mean": 0.5791248599688212,
+          "sample_std": 0.0007282343862172757
+        }
+      },
+      "reference:paper": {
+        "mean_words": {
+          "mean": 93.86666666666666,
+          "sample_std": 0.5131601439446888
+        },
+        "rouge1_f1": {
+          "mean": 0.34725576176905804,
+          "sample_std": 0.0020348971179438994
+        },
+        "rouge2_f1": {
+          "mean": 0.116988831982724,
+          "sample_std": 0.0033503078032421966
+        },
+        "rougeL_f1": {
+          "mean": 0.21062894693730325,
+          "sample_std": 0.004111403968676177
+        },
+        "bertscore_f1": {
+          "mean": 0.589222131172816,
+          "sample_std": 0.004149622845972795
+        }
+      }
+    },
+    "warning": "Three provider repeats are not independent dataset samples or a blind test. Review factual judgments and update the paper manually after inspecting these results. Script-assisted outputs remain a two-table exploratory condition."
+  },
+  "primary_comparison": "Same AutoDDG generator, model, saved semantic profile, temperature and target word count. CSV versus question-retrieved mapped-paper context.",
+  "limitations": [
+    "Ten development datasets and 40 assistant-authored queries; not an independent holdout.",
+    "Three repeats measure generation variability, not independent datasets or statistical significance.",
+    "Reference similarity is not factual accuracy; no new independent factual judge was run.",
+    "Script-assisted outputs exist for only two tables and are excluded from the ten-table primary means.",
+    "Spot checks still show quarters/quartiles, standard-error wording and observation-unit problems; better search does not imply all descriptions are correct."
+  ]
+}

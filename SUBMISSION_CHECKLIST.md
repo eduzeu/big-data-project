@@ -7,7 +7,7 @@ problem formulation and related work; eight-slide presentation and PDF.
 
 Remaining before calling this a final submission:
 
-- Execute the prepared matched API experiment and inspect the resulting primary comparison. Incorporate actual results in the paper and slides; preparation is not evidence of improvement.
+- The matched API experiment completed all 76 calls. Inspect evaluation/MATCHED_EXPERIMENT_REPORT.md and incorporate the actual matched results in the paper and slides. The existing 7/5/33 target-check counts describe the older development comparison, not these new outputs.
 - Confirm each member's completed contribution and replace the explicitly pending contribution paragraph. Planned roles are not verified work.
 - Decide with the team whether two-table static script coverage fulfills the replication-code component or whether more scripts are needed. We have not executed Stata or reconstructed full variable lineage.
 - Review the remaining factual ambiguity and omissions; automated similarity scores do not resolve them.
