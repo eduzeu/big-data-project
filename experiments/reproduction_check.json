@@ -1,0 +1,9 @@
+{
+  "environment": "Fresh Python 3.11 venv, include-system-site-packages=false; repository-files-only checkout copy; no local datasets or paper index copied.",
+  "search_ranking_and_metric_match": true,
+  "max_score_rounding_delta": 3.552713678800501e-15,
+  "similarity_summary_match": true,
+  "api_calls": 0,
+  "tests": 44,
+  "limitations": "This verifies saved-output metric reproduction and mocked generation. No live matched-generation run was performed. Complete raw-data acquisition/profile regeneration was not retested."
+}

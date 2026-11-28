@@ -1,0 +1,112 @@
+[
+  {
+    "dataset_id": "inventors_college",
+    "csv_filename": "table_3.csv",
+    "csv_sha256": "174862d1ebedc009cde7945ac455d476fd7b6e3c39b3e82852ada5b6b94ba4a3",
+    "csv_content_verified": true,
+    "documentation_filename": "Inventors-Codebook-Table-3.pdf",
+    "documentation_sha256": "8923d34722f3dadf5eac03f5484185713f227aa614e749b43dfaa947de2e67c8",
+    "common_folder_pairing": true,
+    "rows": 423,
+    "columns": 17
+  },
+  {
+    "dataset_id": "inventors_childhood_cz",
+    "csv_filename": "table_1a.csv",
+    "csv_sha256": "a61602947f9705dfdb87fd55b9fc42affaa6ef397700f31b712c1fb1a0337b8b",
+    "csv_content_verified": true,
+    "documentation_filename": "Inventors-Codebook-Table-1.pdf",
+    "documentation_sha256": "69b60f257a75806bf9d0c761288c3273a3ca80150ac47df9b9e77fdd2f313e16",
+    "common_folder_pairing": true,
+    "rows": 741,
+    "columns": 140
+  },
+  {
+    "dataset_id": "atlas_county_covariates",
+    "csv_filename": "cty_covariates.csv",
+    "csv_sha256": "4eb4f2f89292eb8f1d299bf104f870247ec432fe572a46e42fda89ec5ac98416",
+    "csv_content_verified": true,
+    "documentation_filename": "Codebook-for-Table-10.pdf",
+    "documentation_sha256": "1f93915a6f478f92f392a911bff6e06b7d14b714ab83d1b0491e513ee2b1479b",
+    "common_folder_pairing": true,
+    "rows": 3221,
+    "columns": 35
+  },
+  {
+    "dataset_id": "atlas_county_outcomes",
+    "csv_filename": "county_outcomes_simple.csv",
+    "csv_sha256": "c355f7cade477637edb57a09b81e11bc102cb61d76a4758bea640590f51a5895",
+    "csv_content_verified": true,
+    "documentation_filename": "Codebook-for-Table-2.pdf",
+    "documentation_sha256": "b869c82975aed5cb69cd3c85e5a1775671e29f7bce254050cf3c2b5c25ba2511",
+    "common_folder_pairing": true,
+    "rows": 3219,
+    "columns": 64
+  },
+  {
+    "dataset_id": "life_national_mortality",
+    "csv_filename": "health_ineq_online_table_15.csv",
+    "csv_sha256": "191d50519fda18a2db40027725dded39d1a9305908d45b3945e3fc75285cd3e4",
+    "csv_content_verified": true,
+    "documentation_filename": "health_ineq_online_table_15_readme.pdf",
+    "documentation_sha256": "7e1722d6fd43d843ee8ec442a2da4c810fc96b21d01cc52ca0c85ec88a71d57b",
+    "common_folder_pairing": true,
+    "rows": 85400,
+    "columns": 8
+  },
+  {
+    "dataset_id": "life_county_expectancy",
+    "csv_filename": "health_ineq_online_table_11.csv",
+    "csv_sha256": "af9a8ad1f208c10e62079db19b4d01a79c2c15ba668cdd9a98c4ef705f671565",
+    "csv_content_verified": true,
+    "documentation_filename": "health_ineq_online_table_11_readme.pdf",
+    "documentation_sha256": "524c45a0a273e73224abd9e08a19e238b25b6d9850c7395fba95fcd882341099",
+    "common_folder_pairing": true,
+    "rows": 1559,
+    "columns": 49
+  },
+  {
+    "dataset_id": "race_national_statistics",
+    "csv_filename": "table_1.csv",
+    "csv_sha256": "a223bdae32eb9c1649786ee97d3d6fcdf498e552b3ac131299c780873bc74760",
+    "csv_content_verified": true,
+    "documentation_filename": "table_1.pdf",
+    "documentation_sha256": "1f41d3d46080a9d660ccf8c375450d55904636f99cb8200efe0f13881e011299",
+    "common_folder_pairing": true,
+    "rows": 100,
+    "columns": 69
+  },
+  {
+    "dataset_id": "race_cz_income",
+    "csv_filename": "table_4.csv",
+    "csv_sha256": "4e8f7f9c6664f560a3fc4a51716f796c72db99eb1badeda901db04c144178ebf",
+    "csv_content_verified": true,
+    "documentation_filename": "table_4.pdf",
+    "documentation_sha256": "edaf72a75770edea01d87529d9f8de2167f79a4a7cb603adff4acc6d4938d88b",
+    "common_folder_pairing": true,
+    "rows": 741,
+    "columns": 21
+  },
+  {
+    "dataset_id": "college_access_mobility",
+    "csv_filename": "mrc_table1.csv",
+    "csv_sha256": "0ccc030b1e91f9372fa4d7b05db971dfc2c842643dce0ec3ad7ad1f5fa9a604d",
+    "csv_content_verified": true,
+    "documentation_filename": "Codebook-MRC-Table-1.pdf",
+    "documentation_sha256": "763ea87999be324f4de707e849e4f092afc04e89ccc9e090908e10a35a5123e3",
+    "common_folder_pairing": true,
+    "rows": 2202,
+    "columns": 15
+  },
+  {
+    "dataset_id": "college_characteristics",
+    "csv_filename": "mrc_table10.csv",
+    "csv_sha256": "0a2536cd9a93bdee573b279d5e2aa5fabbc24f3d32386547dc1a910e9d4d594f",
+    "csv_content_verified": true,
+    "documentation_filename": "Codebook-MRC-Table-10.pdf",
+    "documentation_sha256": "5abc0f4690c9342457d190bdc671ba09b366ae50b0e6bee572bd667b50737f9c",
+    "common_folder_pairing": true,
+    "rows": 2463,
+    "columns": 49
+  }
+]

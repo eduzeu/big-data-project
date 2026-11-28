@@ -1,0 +1,223 @@
+[
+  {
+    "title": "Research-Oriented\nDataset Descriptions",
+    "cover": true,
+    "body": [
+      {
+        "text": "Eduardo Hernandez \u00b7 Vanessa Reino \u00b7 Cameron Hajaliloo\nNYU Big Data \u2014 Team ILuvData",
+        "top": 375,
+        "size": 22
+      },
+      {
+        "text": "github.com/eduzeu/big-data-project\nBranch: feature/final-project-completion",
+        "top": 555,
+        "size": 18
+      }
+    ],
+    "notes": "30 seconds. Introduce the research question and whole team. Our development study is complete; the matched experiment is prepared but has not run. Do not present pending runs as results. Team names identify membership, not individual contribution claims. Source: project repository https://github.com/eduzeu/big-data-project/tree/feature/final-project-completion."
+  },
+  {
+    "title": "Research question",
+    "body": [
+      {
+        "text": "Can external evidence resolve meanings that CSV values and column names leave unclear?",
+        "top": 185,
+        "size": 28
+      },
+      {
+        "text": "Observation units \u00b7 Measurement periods\nDenominators \u00b7 Adjusted versus unadjusted estimates",
+        "top": 365
+      },
+      {
+        "text": "Description quality and dataset findability are separate outcomes.",
+        "top": 550,
+        "size": 22
+      }
+    ],
+    "notes": "40 seconds. Income rank is not income amount. A college mobility rate can use all students or only low-income students as its denominator. We want a description of the released table, not a general summary of the research paper. AutoDDG uses structural and semantic profiles to derive descriptions and evaluates both quality and retrieval utility. Source: Zhang et al., AutoDDG, https://arxiv.org/abs/2502.01050."
+  },
+  {
+    "title": "Data and evidence",
+    "body": [
+      {
+        "text": "10 Opportunity Insights tables across 5 research projects",
+        "top": 185,
+        "size": 29
+      },
+      {
+        "text": "Inventors \u00b7 Opportunity Atlas \u00b7 Life expectancy\nRace and opportunity \u00b7 College mobility",
+        "top": 330
+      },
+      {
+        "text": "422 paper pages \u2192 1,097 searchable passages\nTable documentation is a separate input condition",
+        "top": 490
+      }
+    ],
+    "notes": "40 seconds. Tables range from 423 college rows to 85,400 national mortality rows. Each is mapped to one research paper. Passage size is 220 words with 40-word overlap. Codebooks are held out of CSV-only and paper-only generation, then explicitly added in the documentation-assisted condition. Comparing that condition to documentation-derived references measures source consistency. Sources: papers/manifest.json, evaluation/comparison.json; https://opportunityinsights.org/data/."
+  },
+  {
+    "title": "Generation and review",
+    "body": [
+      {
+        "text": "CSV sample + structural profile + semantic guesses\n\u2192 AutoDDG baseline",
+        "top": 175,
+        "size": 25
+      },
+      {
+        "text": "Mapped paper \u2192 BM25 retrieval \u2192 claim extraction\n\u2192 two evidence audits \u2192 verbatim surviving claims",
+        "top": 335,
+        "size": 25
+      },
+      {
+        "text": "Documentation-assisted runs also receive the table codebook.\nUncertain paper-only cases may abstain.",
+        "top": 510,
+        "size": 23
+      }
+    ],
+    "notes": "70 seconds. Baseline generation uses gpt-4o-mini. The strict path uses gpt-4.1 extraction and two gpt-5.1 audits, checking definitions, table applicability, denominators, units and observed columns. Accepted claims are copied verbatim, without a final writing model. Six of ten strict runs abstained. Citations establish provenance, not a correct interpretation. These architectures change models and other components together, so their development comparison cannot isolate retrieval. Sources: run_baseline.py, strict_generation.py, run_documented.py and evaluation/comparison.json."
+  },
+  {
+    "title": "Definition coverage",
+    "table": {
+      "values": [
+        [
+          "Target outcome / 40",
+          "CSV",
+          "Paper",
+          "Docs"
+        ],
+        [
+          "Fully supported",
+          "7",
+          "5",
+          "33"
+        ],
+        [
+          "Incorrect",
+          "7",
+          "0",
+          "0"
+        ],
+        [
+          "Omitted",
+          "20",
+          "8",
+          "5"
+        ],
+        [
+          "Abstained",
+          "0",
+          "24",
+          "0"
+        ]
+      ],
+      "top": 180,
+      "height": 310
+    },
+    "body": [
+      {
+        "text": "Other outcomes: partial 5 / 3 / 1; ambiguous 1 / 0 / 1\nTarget checks are incomplete and Codex-assisted.",
+        "top": 535,
+        "size": 22
+      }
+    ],
+    "notes": "60 seconds. Each condition has 40 checks: four per dataset. Six strict abstentions account for 24 target checks and are not successful descriptions. Zero incorrect labels applies only to selected targets; it is not proof every claim is true. Documentation assistance is source consistency because the reference documentation is also input. Median-income wording remains ambiguous; the highly cited inventor definition remains missing. No independent human or blind evaluation was performed. Source: evaluation/comparison.json and evaluation/annotations.json."
+  },
+  {
+    "title": "Dataset discovery",
+    "table": {
+      "values": [
+        [
+          "Top result success",
+          "CSV",
+          "Paper",
+          "Docs"
+        ],
+        [
+          "Description only",
+          "35.0%",
+          "32.5%",
+          "55.0%"
+        ],
+        [
+          "Title + description",
+          "67.5%",
+          "67.5%",
+          "70.0%"
+        ]
+      ],
+      "top": 200,
+      "height": 230
+    },
+    "body": [
+      {
+        "text": "Same BM25 searcher \u00b7 10 candidate datasets \u00b7 40 frozen requests\nTitles account for much of the apparent discovery gain.",
+        "top": 490,
+        "size": 23
+      }
+    ],
+    "notes": "70 seconds. These are assistant-authored development requests, four per table, written after inspecting the collection and earlier outputs. Each designates one intended table; they are not real search logs or an independent holdout. Search removes source citation identifiers and dimensions. Abstentions contribute no description text, and tied ranks receive expected credit. Description-only MRR is .502, .350 and .721. With titles it is .806, .765 and .808. Documentation does not win every metric: title-plus-description hit at 3 is .900 versus .950 for CSV. Sources: evaluation/search_queries.json and evaluation/search_results.json."
+  },
+  {
+    "title": "Reference similarity",
+    "table": {
+      "values": [
+        [
+          "Mean F1 / 10 tables",
+          "CSV",
+          "Paper",
+          "Docs"
+        ],
+        [
+          "ROUGE-1",
+          "0.340",
+          "0.127",
+          "0.451"
+        ],
+        [
+          "ROUGE-L",
+          "0.212",
+          "0.065",
+          "0.259"
+        ],
+        [
+          "BERTScore",
+          "0.584",
+          "0.221",
+          "0.610"
+        ]
+      ],
+      "top": 180,
+      "height": 280
+    },
+    "body": [
+      {
+        "text": "Similarity is not factual accuracy.\nMean cleaned length: 94.7 / 40.9 / 131.0 words.",
+        "top": 520,
+        "size": 24
+      }
+    ],
+    "notes": "50 seconds. References are assistant-reviewed corrections derived from documentation. The documented condition has access to that source information. Strict paper scores include six abstentions as zero; the remaining texts and different output lengths confound comparisons. ROUGE uses stemming. BERTScore uses pinned bert-base-uncased layer 9, no IDF and no baseline rescaling. Sources: evaluation/similarity_results.json; Lin 2004 https://aclanthology.org/W04-1013/; Zhang et al. 2020 https://arxiv.org/abs/1904.09675. Median saved durations were 59.9, 129.7 and 64.4 seconds; token coverage is incomplete, so no cost conclusion is claimed."
+  },
+  {
+    "title": "Controlled experiment and limitations",
+    "body": [
+      {
+        "text": "Prepared: 8 questions per dataset, same AutoDDG generator,\nsame model and 100-word target, 3 repeats per condition",
+        "top": 175,
+        "size": 24
+      },
+      {
+        "text": "Static Stata evidence is bound to 2 tables.\n66 description calls + 10 question calls await execution.",
+        "top": 350,
+        "size": 24
+      },
+      {
+        "text": "Current conclusion: table linkage matters; titles matter.\nA causal improvement claim still needs the matched results.",
+        "top": 530,
+        "size": 23
+      }
+    ],
+    "notes": "60 seconds. No new API-dependent experiment has run. The primary comparison is CSV versus question-retrieved paper context under gpt-4o-mini, temperature zero, the same saved semantic profile and 100-word target; actual length is recorded rather than enforced. Three repeats give 60 description calls. Six additional calls compare paper-plus-script evidence on two tables. Static scanning found 2,300 statements across 118 .do/.ado files, but did not execute Stata or recover complete lineage. The optional model judge is not independent human validation. Individual contribution credits and official submission dates still require confirmation. Sources: run_matched.py, experiments/inputs.json, replication/extraction_summary.json; official code https://github.com/michaelstepner/healthinequality-code/tree/ea86c0d2f8762c8738d1ee8ca506c21d5a1c4ef7."
+  }
+]

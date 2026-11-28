@@ -16,6 +16,9 @@ content=json.loads((OUT/'content.json').read_text())
 if hashlib.sha256((REPO/'evaluation/comparison.json').read_bytes()).hexdigest()!=content['expected_evaluation_sha256']:
     raise ValueError('Evaluation changed; review the report text before rebuilding')
 evaluation=json.loads((REPO/'evaluation/comparison.json').read_text())
+for name,expected in content.get('expected_supplement_sha256',{}).items():
+    if hashlib.sha256((REPO/'evaluation'/name).read_bytes()).hexdigest()!=expected:
+        raise ValueError('Supplementary evaluation changed; review report text')
 by_heading={};current=None;refs=[]
 for page in content['pages']:
     for block in page['blocks']:
@@ -34,7 +37,17 @@ tables={
 'results':(['Target outcome','CSV','Paper','Docs'],[[k.capitalize()]+[str(evaluation['totals'][c].get(k,0)) for c in ['csv_baseline','strict_paper_only','documentation_assisted']] for k in order],[1.55,.56,.60,.65],
 'Table 2  Target check outcomes out of 40'),
 'dataset_results':(['Dataset','CSV','Paper','Docs'],[[labels[d['dataset_id']]]+[str(d['conditions'][c]['labels'].get('supported',0)) for c in ['csv_baseline','strict_paper_only','documentation_assisted']] for d in evaluation['datasets']],[1.92,.46,.48,.50],
-'Table 3  Fully supported targets out of four per dataset')}
+'Table 5  Fully supported targets out of four per dataset')}
+search=json.loads((REPO/'evaluation/search_results.json').read_text())['summary']
+similarity=json.loads((REPO/'evaluation/similarity_results.json').read_text())['summary']
+short={'csv_baseline':'CSV','strict_paper_only':'Paper','documentation_assisted':'Docs'}
+tables['search']=(['Condition','Desc H@1','Title H@1'],[[short[c]]+[
+    f"{next(r for r in search if r['mode']==mode and r['condition']==c)['hit_at_1']:.3f}"
+    for mode in ['description_only','title_and_description']] for c in short],[1.06,1.15,1.15],
+    'Table 3  Dataset discovery hit rate at one')
+tables['similarity']=(['Condition','R1 F1','RL F1','BERT F1'],[[short[r['condition']]]+[
+    f"{r[k]:.3f}" for k in ['rouge1_f1','rougeL_f1','bertscore_f1']] for r in similarity],
+    [1.02,.75,.75,.84],'Table 4  Mean reference similarity across ten tables')
 
 doc=Document();first=doc.sections[0]
 first.page_width=Inches(8.5);first.page_height=Inches(11)
@@ -124,18 +137,23 @@ abstract=by_heading['Project summary'][0]['p']
 paragraph(abstract,prefix='Abstract:',small=True);md.extend(['## Abstract','',abstract,''])
 keywords='Dataset descriptions; AutoDDG; retrieval; table documentation; factual evaluation.'
 paragraph(keywords,prefix='Keywords:',small=True);md.extend(['**Keywords:** '+keywords,''])
-for number,old,new in [(1,'Research question','Introduction'),(2,'Datasets and source material','Data and sources'),
-(3,'Method','Method'),(4,'Evaluation design','Evaluation design'),(5,'Results','Results')]:
+for number,old,new in [(1,'Research question','Introduction'),(2,'Problem formulation','Problem formulation'),
+(3,'Related work','Related work'),(4,'Datasets and source material','Data and sources'),
+(5,'Method','Method')]:
     heading(f'{number} {new}');blocks(old)
+doc.add_paragraph('Prepared controlled experiment',style='Heading 2');md.extend(['### Prepared controlled experiment','']);blocks('Prepared controlled experiment')
+heading('6 Evaluation design');blocks('Evaluation design')
+heading('7 Results');blocks('Results')
 # Related findings remain within the Results section as compact subheadings.
-for name in ['What the added evidence clarified','What remains unresolved']:
+for name in ['What the added evidence clarified','What remains unresolved','Dataset discovery results','Reference similarity and efficiency']:
     doc.add_paragraph(name,style='Heading 2');md.extend(['### '+name,'']);blocks(name)
-heading('6 Discussion and limitations');blocks('Interpretation and limitations')
-heading('7 Conclusion');blocks('Conclusion')
-heading('8 Reproducibility');blocks('Reproducibility and project artifacts')
-paragraph('Table 3 reports fully supported targets out of four per dataset. CSV denotes the baseline, Paper the strict paper-only condition, and Docs the documentation-assisted condition. Partial credit and abstentions are not included in these fully supported counts.')
-md.extend(['Table 3 reports fully supported targets out of four per dataset. CSV denotes the baseline, Paper the strict paper-only condition, and Docs the documentation-assisted condition. Partial credit and abstentions are not included in these fully supported counts.',''])
+heading('8 Discussion and limitations');blocks('Interpretation and limitations')
+heading('9 Conclusion');blocks('Conclusion')
+heading('10 Reproducibility');blocks('Reproducibility and project artifacts')
+paragraph('Table 5 reports fully supported targets out of four per dataset. CSV denotes the baseline, Paper the strict paper-only condition, and Docs the documentation-assisted condition. Partial credit and abstentions are not included in these fully supported counts.')
+md.extend(['Table 5 reports fully supported targets out of four per dataset. CSV denotes the baseline, Paper the strict paper-only condition, and Docs the documentation-assisted condition. Partial credit and abstentions are not included in these fully supported counts.',''])
 table('dataset_results')
+heading('11 Team contributions and AI use');blocks('Team contributions and AI use')
 heading('References')
 for b in refs:
     p=doc.add_paragraph();p.paragraph_format.keep_together=True;p.paragraph_format.space_after=Pt(3);p.paragraph_format.left_indent=Inches(.16);p.paragraph_format.first_line_indent=Inches(-.16)

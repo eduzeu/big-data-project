@@ -16,6 +16,21 @@
           "p": "A CSV shows values and column names, but it often leaves out the definitions needed to interpret them. A field can represent a rate, a count, a rank, or a standard error. Geographic identifiers can describe context without defining the observation unit. Our question was whether retrieving evidence from the associated paper could resolve these ambiguities while preventing unsupported statements about a specific released table."
         },
         {
+          "heading": "Problem formulation"
+        },
+        {
+          "p": "Given a tabular dataset D, its sampled rows S and structural profile P, generate a concise natural-language description y that identifies the observation unit, important measures, populations, periods and qualifications. External evidence E may contain passages from the mapped research paper, explicitly linked analysis scripts, or table documentation. A claim is useful only if its meaning and applicability to this released table are supported. We evaluate targeted definition coverage, reference similarity and whether descriptions rank the intended dataset for a natural-language request. Documentation-assisted consistency is a separate task because its reference information is available during generation."
+        },
+        {
+          "heading": "Related work"
+        },
+        {
+          "p": "AutoDDG combines data-driven content summaries with LLM-derived semantics and description generation, and evaluates both intrinsic description quality and dataset retrieval [7]. Our project extends this setting with mapped research-paper evidence and explicit checks of table applicability. The strict review pipeline is a different generator architecture; the prepared matched experiment retains the original AutoDDG description generator to isolate the input-context change."
+        },
+        {
+          "p": "Retrieval-augmented generation combines a language generator with external retrieved evidence [8]. Our implementation uses sparse BM25 search rather than training the dense retriever used in that work. ROUGE measures lexical overlap [9], while BERTScore compares contextual token embeddings [10]. We report these as complementary reference-similarity measures; neither verifies a denominator or a variable definition by itself."
+        },
+        {
           "heading": "Datasets and source material"
         },
         {
@@ -26,11 +41,7 @@
         },
         {
           "p": "CSV files supplied the data in every condition. The table codebooks were excluded from CSV-only and paper-only generation, then deliberately added in the documentation-assisted condition. Stata files were not used as generation inputs. Folder labels and codebook table numbers occasionally disagreed, so numeric folder labels were not treated as authoritative definitions."
-        }
-      ]
-    },
-    {
-      "blocks": [
+        },
         {
           "heading": "Method"
         },
@@ -50,6 +61,15 @@
           "p": "The final renderer copies surviving claims verbatim and attaches source citations. There is no final writing model that can introduce new claims after approval. If no claim survives, the run records an explicit abstention. Schema and citation checks allow one repair attempt per stage. Failed attempts are preserved. Exact quotations and valid citation IDs establish provenance; the reviewers can still approve a mistaken interpretation."
         },
         {
+          "p": "We also scanned the official life-expectancy replication repository [12] at commit ea86c0d2f8762c8738d1ee8ca506c21d5a1c4ef7. A conservative static scanner extracted 2,300 statements from 118 .do/.ado files and retained file checksums and exact source line ranges. Explicit Online Table 11 and 15 export sections bind script evidence to two of our ten datasets. County-table helper definitions expose the adjusted/unadjusted fields and reshaping operations. This is source inspection, not Stata execution or complete variable-lineage reconstruction; macros and upstream dependencies remain unresolved. None of the previously evaluated descriptions used this new script context."
+        },
+        {
+          "heading": "Prepared controlled experiment"
+        },
+        {
+          "p": "A separate, unexecuted runner prepares eight LLM-generated questions per dataset using only columns, the saved ten-row sample and structural profile. Answers are supplied as retrieved, source-labeled passages rather than an uncited answer-generation step. The planned primary experiment reuses the same AutoDDG generator, gpt-4o-mini model, semantic profile, temperature zero and 100-word target in CSV-only and question-retrieved paper conditions. Three repeats per dataset give 60 primary description calls. Two script-bound tables add six paper-plus-script calls; question generation adds ten calls. The order is deterministically shuffled. Actual lengths, provider responses, token usage and timings will be preserved. Preparation and mocked tests do not constitute completed generation or evaluation results."
+        },
+        {
           "heading": "Evaluation design"
         },
         {
@@ -57,22 +77,24 @@
         },
         {
           "p": "Two documented cases with remaining issues received one fresh run each under unchanged generation code. Both previous outputs were retained, and the fresh outputs were selected regardless of their apparent quality. One verification run per case cannot estimate repeatability or output variance."
-        }
-      ]
-    },
-    {
-      "blocks": [
+        },
+        {
+          "p": "For dataset discovery, we froze 40 assistant-authored development requests, four per table, before running the new search experiment. The requests were written after the collection and previous outputs had been inspected; they are not independent or held out. Each request designates one intended table, rather than an exhaustive set of relevant datasets. A common BM25 searcher ranks all ten candidates in description-only and title-plus-description settings. Citation identifiers and deterministic dimension prefixes are removed; abstaining descriptions contribute no text. Zero-score candidates are not returned, and equal-score ties receive expected reciprocal-rank and top-k credit. We report hit rate at 1 and 3, mean reciprocal rank (MRR), and nDCG at 3."
+        },
+        {
+          "p": "ROUGE-1, ROUGE-2 and ROUGE-L F1 use stemming and the ten assistant-reviewed reference corrections, excluding their source/status footers. BERTScore uses bert-base-uncased at pinned model revision 86b5e0934494bd15c9632b12f734a8a67f723594, layer 9, without IDF weighting or baseline rescaling. All inputs fit its 512-token limit. Abstentions receive zero similarity and remain in the ten-dataset mean. These references were derived from table documentation, so their agreement with documentation-assisted outputs remains source consistency. Different output lengths also affect the comparison."
+        },
         {
           "heading": "Results"
         },
         {
-          "p": "All ten revised cases completed after the preserved formatting failures were resolved. The stricter paper-only condition produced semantic claims for four datasets and abstained for six. The documented condition produced drafts for all ten. All 35 local tests passed. These tests cover execution and integrity, including input matching, evidence IDs, final rendering, and evaluation labels; they do not establish that every claim is true."
+          "p": "All ten revised cases completed after the preserved formatting failures were resolved. The stricter paper-only condition produced semantic claims for four datasets and abstained for six. The documented condition produced drafts for all ten. All 44 local tests passed, including the new search and mocked matched-generator checks. These tests cover execution and integrity, including input matching, evidence IDs, final rendering, and evaluation labels; they do not establish that every claim is true."
         },
         {
           "table": "results"
         },
         {
-          "p": "Each row totals 40 target checks. The 24 paper-only abstentions correspond to six datasets with four targets each. Supported means that the full target definition is clearly expressed. Partial means that valid content is incomplete. An omitted definition is not counted as incorrect, and a withheld description is not counted as a successful semantic description. The zero incorrect entries in the revised rows apply only to these selected targets, not to all generated claims."
+          "p": "Each condition column totals 40 target checks. The 24 paper-only abstentions correspond to six datasets with four targets each. Supported means that the full target definition is clearly expressed. Partial means that valid content is incomplete. An omitted definition is not counted as incorrect, and a withheld description is not counted as a successful semantic description. The zero incorrect entries in the revised conditions apply only to these selected targets, not to all generated claims."
         },
         {
           "heading": "What the added evidence clarified"
@@ -91,11 +113,28 @@
         },
         {
           "p": "Coverage also remains uneven. The documented outputs omit five targets and express one only partially. The stricter paper-only condition clearly expresses five targets, expresses three partially, and omits eight in its non-abstaining outputs. Its cautious behavior reduces unsupported detail at the cost of leaving much of the table unexplained."
-        }
-      ]
-    },
-    {
-      "blocks": [
+        },
+        {
+          "heading": "Dataset discovery results"
+        },
+        {
+          "table": "search"
+        },
+        {
+          "p": "In description-only search, hit rate at 1 was 0.350 for CSV, 0.325 for strict paper-only and 0.550 for documentation assistance; MRR was 0.502, 0.350 and 0.721. With the same dataset titles added to every condition, hit rate at 1 became 0.675, 0.675 and 0.700, with MRR 0.806, 0.765 and 0.808. Thus titles account for much of the apparent discovery gain. Documentation assistance did not improve every metric: its title-plus-description hit rate at 3 was 0.900 versus 0.950 for CSV. The strict condition suffered from six abstentions. These small, post-development results demonstrate the implemented utility test, not general search superiority or an isolated retrieval effect."
+        },
+        {
+          "heading": "Reference similarity and efficiency"
+        },
+        {
+          "table": "similarity"
+        },
+        {
+          "p": "The documentation-assisted outputs had higher mean reference similarity, but also averaged 131.0 words after cleaning versus 94.7 for the CSV baseline. Strict paper-only outputs averaged 40.9 words across all ten datasets because six abstained. Higher lexical or embedding similarity cannot establish that every stated definition is correct. The unresolved median-income and highly cited inventor cases remain part of the factual findings."
+        },
+        {
+          "p": "Median recorded per-dataset duration was 59.9 seconds for CSV, 129.7 seconds for strict paper-only and 64.4 seconds for documentation assistance. Selected strict runs recorded 357,282 prompt tokens and 145,469 completion tokens; selected documented runs recorded 332,251 and 86,541. Baseline provider usage was not retained. These totals exclude earlier failed/unselected runs, mix models and include review work. Serial duration sums are not batch wall time. We therefore do not estimate a dollar cost or claim comparative efficiency."
+        },
         {
           "heading": "Interpretation and limitations"
         },
@@ -106,19 +145,25 @@
           "p": "The comparison does not isolate the causal effect of retrieval. Models, prompts, review stages, retrieved context, and output lengths changed together. The documented condition also receives additional information. Its agreement with those same documents is a source-consistency result, not held-out accuracy. The targeted checks are incomplete and correlated, the datasets were inspected during development, and the annotations were produced with AI assistance. No statistical significance claim or general performance estimate follows from these counts."
         },
         {
-          "p": "The main operational finding is that explicit table linkage and conservative review make uncertainty visible, but can also suppress useful content. Automatic reviews still miss subtle errors about ranked entities and statistical aggregation. A stronger follow-up evaluation would use unseen datasets, independent human annotations, repeated runs, matched output budgets, and separate experiments for retrieval, review, and documentation access. Stata context remains a possible additional condition rather than a completed part of this evaluation."
+          "p": "The main operational finding is that explicit table linkage and conservative review make uncertainty visible, but can also suppress useful content. Automatic reviews still miss subtle errors about ranked entities and statistical aggregation. A stronger follow-up evaluation would use unseen datasets, independent human annotations, repeated runs, matched output budgets, and separate experiments for retrieval, review, and documentation access. Static Stata context is now extracted for two tables, but its effect and the matched context comparison remain unmeasured. The single-model evaluation runner prepared for future outputs hides condition labels from its requests; output style may still reveal them. It is not independent human validation."
         },
         {
           "heading": "Conclusion"
         },
         {
-          "p": "We built a reproducible pipeline that compares CSV-only AutoDDG descriptions with evidence-supported alternatives. Table documentation enabled much fuller expression of the selected definitions, while the paper-only path frequently withheld uncertain claims. The results show the value of linking evidence to the released table and preserving unresolved meanings explicitly. They also show why citations, successful execution, and model approval must be checked separately from factual correctness."
+          "p": "We built a reproducible pipeline that compares CSV-only AutoDDG descriptions with evidence-supported alternatives. Table documentation enabled much fuller expression of the selected definitions, while the paper-only path frequently withheld uncertain claims. The results show the value of linking evidence to the released table and preserving unresolved meanings explicitly. They also show why citations, successful execution, and model approval must be checked separately from factual correctness. The completed development search experiment shows that documentation-assisted text helps more in description-only search than when informative titles are already available. The controlled generation experiment is prepared and must run before any matched-comparison conclusion is added."
         },
         {
           "heading": "Reproducibility and project artifacts"
         },
         {
-          "p": "The repository preserves separate runners for the baseline, strict paper-only, and documented conditions. Run records contain input and code hashes, samples, profiles, source passages, requests, responses, decisions, and descriptions. evaluate_outputs.py reproduces the comparison without new API calls from evaluation/rubric.json and evaluation/annotations.json. The comparison JSON and side-by-side report identify every selected output. The ten reviewed reference descriptions are stored separately from generated drafts. Reproduction commands and artifact locations are documented in the project README and report directory."
+          "p": "The repository preserves separate runners for the baseline, strict paper-only, and documented conditions. Run records contain input and code hashes, samples, profiles, source passages, requests, responses, decisions, and descriptions. evaluate_outputs.py reproduces the comparison without new API calls from evaluation/rubric.json and evaluation/annotations.json. The comparison JSON and side-by-side report identify every selected output. The ten reviewed reference descriptions are stored separately from generated drafts. Reproduction commands and artifact locations are documented in the project README and report directory. The team repository is https://github.com/eduzeu/big-data-project, with this work on feature/final-project-completion [11]. Versioned comparison text, frozen search queries, references, model-input snapshots and metric outputs permit offline metric reproduction. Full CSV profile regeneration and new provider runs are distinct workflows. The acquisition manifest retains its historical unverified flags; experiments/data_validation.json records the later CSV checks without rewriting that provenance."
+        },
+        {
+          "heading": "Team contributions and AI use"
+        },
+        {
+          "p": "Codex assisted implementation, debugging, source inspection, evaluation scripts, development annotations and manuscript preparation. The stored baseline artifacts verify the baseline task, but the individual allocation of completed team work has not yet been confirmed. A verified member-by-member contribution statement remains required before final submission; planned assignments are not treated as completed contributions."
         },
         {
           "heading": "References"
@@ -152,9 +197,44 @@
           "ref": 6,
           "text": "VIDA NYU AutoDDG. Source pinned to commit f286ac697bdb0a199eac1ce0778401f30341b4bb. Project results and evaluation are recorded separately in this repository.",
           "url": "https://github.com/VIDA-NYU/AutoDDG/tree/f286ac697bdb0a199eac1ce0778401f30341b4bb"
+        },
+        {
+          "ref": 7,
+          "text": "Zhang, H., Liu, Y., Hung, W.-L., Santos, A., and Freire, J. AutoDDG Automated Dataset Description Generation using Large Language Models. arXiv 2502.01050, 2025.",
+          "url": "https://arxiv.org/abs/2502.01050"
+        },
+        {
+          "ref": 8,
+          "text": "Lewis, P., et al. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. NeurIPS, 2020.",
+          "url": "https://arxiv.org/abs/2005.11401"
+        },
+        {
+          "ref": 9,
+          "text": "Lin, C.-Y. ROUGE A Package for Automatic Evaluation of Summaries. Text Summarization Branches Out, pp. 74-81, 2004.",
+          "url": "https://aclanthology.org/W04-1013/"
+        },
+        {
+          "ref": 10,
+          "text": "Zhang, T., Kishore, V., Wu, F., Weinberger, K. Q., and Artzi, Y. BERTScore Evaluating Text Generation with BERT. ICLR, 2020.",
+          "url": "https://arxiv.org/abs/1904.09675"
+        },
+        {
+          "ref": 11,
+          "text": "Team ILuvData. Research-oriented dataset descriptions. Project implementation, saved evaluation and reproduction instructions. Branch feature/final-project-completion.",
+          "url": "https://github.com/eduzeu/big-data-project/tree/feature/final-project-completion"
+        },
+        {
+          "ref": 12,
+          "text": "Stepner, M., et al. Health Inequality Project replication code. Source pinned to commit ea86c0d2f8762c8738d1ee8ca506c21d5a1c4ef7.",
+          "url": "https://github.com/michaelstepner/healthinequality-code/tree/ea86c0d2f8762c8738d1ee8ca506c21d5a1c4ef7"
         }
       ]
     }
   ],
-  "expected_evaluation_sha256": "a61247cc1eb7fb6f2d63be80b89097d456b708e178801f7831109a9022dd2c50"
+  "expected_evaluation_sha256": "a61247cc1eb7fb6f2d63be80b89097d456b708e178801f7831109a9022dd2c50",
+  "expected_supplement_sha256": {
+    "search_results.json": "9eec03a9481dcf7dff13936c8a708346a739238dc41ebbf2e199e7df04ea13bf",
+    "similarity_results.json": "f7f68fd6ab1e1d41e1d30ab86eaa3dc4d7f62d12607109779036127401a9e1f0",
+    "efficiency_results.json": "d479fb0c4c75f2b850108b37f575d6646fcc9e3ea3c80695eb07e0ec6e8ea5d3"
+  }
 }

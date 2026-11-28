@@ -274,3 +274,6 @@ secrets*.json
 
 # Downloaded research papers and extracted full text stay local.
 papers/local/
+
+# Raw replication source and static extraction stay local.
+replication/local/

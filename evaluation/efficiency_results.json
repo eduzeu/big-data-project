@@ -1,0 +1,279 @@
+{
+  "summary": [
+    {
+      "condition": "csv_baseline",
+      "timed_datasets": 10,
+      "median_seconds": 59.86113943750388,
+      "sum_serial_seconds": 713.0031218340009,
+      "datasets_with_provider_usage": 0,
+      "recorded_prompt_tokens": 0,
+      "recorded_completion_tokens": 0
+    },
+    {
+      "condition": "strict_paper_only",
+      "timed_datasets": 10,
+      "median_seconds": 129.6883677295118,
+      "sum_serial_seconds": 1281.4992645421007,
+      "datasets_with_provider_usage": 10,
+      "recorded_prompt_tokens": 357282,
+      "recorded_completion_tokens": 145469
+    },
+    {
+      "condition": "documentation_assisted",
+      "timed_datasets": 10,
+      "median_seconds": 64.35386941648903,
+      "sum_serial_seconds": 699.6101389999385,
+      "datasets_with_provider_usage": 10,
+      "recorded_prompt_tokens": 332251,
+      "recorded_completion_tokens": 86541
+    }
+  ],
+  "per_dataset": [
+    {
+      "dataset_id": "inventors_college",
+      "condition": "csv_baseline",
+      "seconds": 27.70636141700379,
+      "recorded_provider_calls": 0,
+      "prompt_tokens": null,
+      "completion_tokens": null
+    },
+    {
+      "dataset_id": "inventors_college",
+      "condition": "strict_paper_only",
+      "seconds": 156.96103491602116,
+      "recorded_provider_calls": 3,
+      "prompt_tokens": 18816,
+      "completion_tokens": 17897
+    },
+    {
+      "dataset_id": "inventors_college",
+      "condition": "documentation_assisted",
+      "seconds": 66.58303070798866,
+      "recorded_provider_calls": 4,
+      "prompt_tokens": 24015,
+      "completion_tokens": 8779
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "condition": "csv_baseline",
+      "seconds": 202.19261758400535,
+      "recorded_provider_calls": 0,
+      "prompt_tokens": null,
+      "completion_tokens": null
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "condition": "strict_paper_only",
+      "seconds": 197.3309084160137,
+      "recorded_provider_calls": 3,
+      "prompt_tokens": 80320,
+      "completion_tokens": 20231
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "condition": "documentation_assisted",
+      "seconds": 81.7285751249874,
+      "recorded_provider_calls": 3,
+      "prompt_tokens": 76114,
+      "completion_tokens": 10276
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "condition": "csv_baseline",
+      "seconds": 47.89782912499504,
+      "recorded_provider_calls": 0,
+      "prompt_tokens": null,
+      "completion_tokens": null
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "condition": "strict_paper_only",
+      "seconds": 69.48458629200468,
+      "recorded_provider_calls": 2,
+      "prompt_tokens": 22293,
+      "completion_tokens": 8078
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "condition": "documentation_assisted",
+      "seconds": 58.62772625000798,
+      "recorded_provider_calls": 3,
+      "prompt_tokens": 28601,
+      "completion_tokens": 7469
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "condition": "csv_baseline",
+      "seconds": 103.12511187499331,
+      "recorded_provider_calls": 0,
+      "prompt_tokens": null,
+      "completion_tokens": null
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "condition": "strict_paper_only",
+      "seconds": 142.01012300001457,
+      "recorded_provider_calls": 3,
+      "prompt_tokens": 47768,
+      "completion_tokens": 15723
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "condition": "documentation_assisted",
+      "seconds": 76.20131320800283,
+      "recorded_provider_calls": 3,
+      "prompt_tokens": 44120,
+      "completion_tokens": 9475
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "condition": "csv_baseline",
+      "seconds": 15.304256749994238,
+      "recorded_provider_calls": 0,
+      "prompt_tokens": null,
+      "completion_tokens": null
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "condition": "strict_paper_only",
+      "seconds": 127.73130116701941,
+      "recorded_provider_calls": 4,
+      "prompt_tokens": 26839,
+      "completion_tokens": 14600
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "condition": "documentation_assisted",
+      "seconds": 42.611492541996995,
+      "recorded_provider_calls": 3,
+      "prompt_tokens": 10670,
+      "completion_tokens": 5721
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "condition": "csv_baseline",
+      "seconds": 82.4888439589995,
+      "recorded_provider_calls": 0,
+      "prompt_tokens": null,
+      "completion_tokens": null
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "condition": "strict_paper_only",
+      "seconds": 124.77640091700596,
+      "recorded_provider_calls": 3,
+      "prompt_tokens": 37020,
+      "completion_tokens": 14397
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "condition": "documentation_assisted",
+      "seconds": 62.12470812498941,
+      "recorded_provider_calls": 3,
+      "prompt_tokens": 31574,
+      "completion_tokens": 7772
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "condition": "csv_baseline",
+      "seconds": 106.88049154100008,
+      "recorded_provider_calls": 0,
+      "prompt_tokens": null,
+      "completion_tokens": null
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "condition": "strict_paper_only",
+      "seconds": 181.122835999995,
+      "recorded_provider_calls": 3,
+      "prompt_tokens": 42891,
+      "completion_tokens": 21750
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "condition": "documentation_assisted",
+      "seconds": 119.78013775,
+      "recorded_provider_calls": 3,
+      "prompt_tokens": 41308,
+      "completion_tokens": 13702
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "condition": "csv_baseline",
+      "seconds": 32.04151287500281,
+      "recorded_provider_calls": 0,
+      "prompt_tokens": null,
+      "completion_tokens": null
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "condition": "strict_paper_only",
+      "seconds": 92.48167604202172,
+      "recorded_provider_calls": 3,
+      "prompt_tokens": 33974,
+      "completion_tokens": 10639
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "condition": "documentation_assisted",
+      "seconds": 41.50286245797179,
+      "recorded_provider_calls": 4,
+      "prompt_tokens": 27091,
+      "completion_tokens": 5672
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "condition": "csv_baseline",
+      "seconds": 23.54164695799409,
+      "recorded_provider_calls": 0,
+      "prompt_tokens": null,
+      "completion_tokens": null
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "condition": "strict_paper_only",
+      "seconds": 57.954963500000304,
+      "recorded_provider_calls": 2,
+      "prompt_tokens": 13187,
+      "completion_tokens": 6190
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "condition": "documentation_assisted",
+      "seconds": 88.64491720899241,
+      "recorded_provider_calls": 3,
+      "prompt_tokens": 17701,
+      "completion_tokens": 10166
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "condition": "csv_baseline",
+      "seconds": 71.82444975001272,
+      "recorded_provider_calls": 0,
+      "prompt_tokens": null,
+      "completion_tokens": null
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "condition": "strict_paper_only",
+      "seconds": 131.6454342920042,
+      "recorded_provider_calls": 3,
+      "prompt_tokens": 34174,
+      "completion_tokens": 15964
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "condition": "documentation_assisted",
+      "seconds": 61.805375625001034,
+      "recorded_provider_calls": 3,
+      "prompt_tokens": 31057,
+      "completion_tokens": 7509
+    }
+  ],
+  "limitations": [
+    "Selected saved successful/abstaining outputs only; excluded earlier failed runs and unselected retries are not billed here.",
+    "Baseline usage was not recorded; absence is not zero tokens.",
+    "Sum of serial per-dataset durations is not elapsed batch wall time; workloads and models differ.",
+    "No dollar cost estimate: incomplete baseline usage and cached/reasoning-token accounting prevent a defensible total."
+  ]
+}

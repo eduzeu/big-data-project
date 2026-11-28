@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/michaelstepner/healthinequality-code",
+  "commit": "ea86c0d2f8762c8738d1ee8ca506c21d5a1c4ef7",
+  "landing_url": "https://opportunityinsights.org/paper/lifeexpectancy/",
+  "scripts_scanned": 118,
+  "static_statements": 2300,
+  "limitations": [
+    "Static source inspection only; no Stata execution, complete lineage reconstruction or microdata verification.",
+    "Only two of ten dataset exports are explicitly bound. Other datasets have no script context in this collection.",
+    "Raw expressions preserve macros and loops; do not infer final values or definitions without resolving their dependencies."
+  ]
+}
