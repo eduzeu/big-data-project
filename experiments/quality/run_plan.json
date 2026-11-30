@@ -1,0 +1,70 @@
+{
+  "destination": "https://api.openai.com/v1/chat/completions",
+  "material": "Public Opportunity Insights aggregate tables: CSV samples and profiles, mapped papers and paired public table documentation; generated descriptions and frozen evaluation checks. No course documents, messages, private team documents or raw microdata.",
+  "models": "gpt-4.1, gpt-4o-mini, gpt-5.1",
+  "planned_generation_calls": 140,
+  "planned_evaluation_calls": 120,
+  "maximum_calls_including_one_validation_repair_per_stage": 520,
+  "datasets": [
+    {
+      "dataset_id": "inventors_college",
+      "documentation": "Inventors-Codebook-Table-3.pdf",
+      "source_characters": 19815,
+      "sample_rows": 10
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "documentation": "Inventors-Codebook-Table-1.pdf",
+      "source_characters": 47848,
+      "sample_rows": 10
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "documentation": "Codebook-for-Table-10.pdf",
+      "source_characters": 29497,
+      "sample_rows": 10
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "documentation": "Codebook-for-Table-2.pdf",
+      "source_characters": 31882,
+      "sample_rows": 10
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "documentation": "health_ineq_online_table_15_readme.pdf",
+      "source_characters": 33279,
+      "sample_rows": 10
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "documentation": "health_ineq_online_table_11_readme.pdf",
+      "source_characters": 47987,
+      "sample_rows": 10
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "documentation": "table_1.pdf",
+      "source_characters": 31912,
+      "sample_rows": 10
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "documentation": "table_4.pdf",
+      "source_characters": 21380,
+      "sample_rows": 10
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "documentation": "Codebook-MRC-Table-1.pdf",
+      "source_characters": 22421,
+      "sample_rows": 10
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "documentation": "Codebook-MRC-Table-10.pdf",
+      "source_characters": 28046,
+      "sample_rows": 10
+    }
+  ]
+}
