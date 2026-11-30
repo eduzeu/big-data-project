@@ -30,6 +30,18 @@ but no Stata analysis has been executed. The paper and slides still need the
 completed matched results incorporated. Individual team credits and the final
 submission deadline still need confirmation. See [submission checklist](SUBMISSION_CHECKLIST.md).
 
+## Source-reviewed revisions without new API calls
+
+The [ten revised descriptions](revisions/manual_v1/REVISED_DESCRIPTIONS.md) and
+[manual comparison](revisions/manual_v1/REPORT.md) correct definitions directly
+from the original table documentation. Fully supported coverage is 6/40 for the
+original ten CSV-only baselines and 40/40 for these targeted editorial revisions.
+The baseline recheck downgrades one earlier date-range judgment from supported
+to partial; the old evaluation is preserved. These edits and scores were made
+by the same assistant on known development targets. They do not demonstrate an
+improvement of the automated model or independent accuracy. No paid API calls
+were made for this revision. The proposed paid quality experiment was not run.
+
 ## Reproduce saved metrics without an API key
 
 Use Python 3.11. The dependency versions were checked on macOS ARM64; other

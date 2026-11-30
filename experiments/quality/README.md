@@ -1,8 +1,9 @@
 # Direct description quality experiment
 
-Status: implementation and inputs prepared; no new API calls have been made.
-Automatic approval review requires explicit authorization for this paid run's
-payload and OpenAI API destination. `run_plan.json` records the concrete scope.
+Status: the paid experiment was not run. The user selected free source-reviewed
+editorial revisions instead; see ../../revisions/manual_v1/REPORT.md. The code and
+prepared inputs are retained for provenance. `run_plan.json` describes the
+unexecuted API proposal. No new API calls were made.
 
 The source-first generator extracts an evidence ledger, writes approximately
 100 words using only that ledger, and checks every final sentence against the
