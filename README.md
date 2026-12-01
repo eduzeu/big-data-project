@@ -30,6 +30,17 @@ but no Stata analysis has been executed. The paper and slides still need the
 completed matched results incorporated. Individual team credits and the final
 submission deadline still need confirmation. See [submission checklist](SUBMISSION_CHECKLIST.md).
 
+## Free local prototype and new-table tests
+
+The [local codebook prototype](local_prototype/README.md) runs without any model
+or paid API. Six additional tables were tested across two frozen versions.
+The first test exposed wrong PDF row bindings. The conservative second version
+produced five supported excerpts on two further tables but covered only 3/8
+semantic targets. [Read the full findings and failures](local_prototype/REPORT.md).
+These new tests use a local schema-only comparator, not newly generated AutoDDG
+baselines. Do not report the manual revisions or exact-copy provenance as proof
+of automated accuracy.
+
 ## Source-reviewed revisions without new API calls
 
 The [ten revised descriptions](revisions/manual_v1/REVISED_DESCRIPTIONS.md) and

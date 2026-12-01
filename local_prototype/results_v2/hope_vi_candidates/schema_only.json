@@ -1,0 +1,43 @@
+{
+  "version": "2.0",
+  "method": "csv_only",
+  "csv_filename": "HOPEVI_Candidate_Neighborhoods_For_Connection_Based_Revitalization.csv",
+  "csv_sha256": "3796b3d096031005dd9c8641324e3dc94dd43dc9ffb9365c46387b509482be9b",
+  "rows": 1333,
+  "columns": [
+    "tract_code_2010",
+    "tract_code_2020",
+    "lat",
+    "lon",
+    "city",
+    "state",
+    "msa_name",
+    "opportunity_gap",
+    "upward_mobility",
+    "poverty_rate_2020",
+    "median_household_income_2020"
+  ],
+  "word_budget": 120,
+  "paid_api_calls": 0,
+  "model_calls": 0,
+  "network_calls": 0,
+  "code_sha256": "0a1afca5c1f9e7615fc673a7227fcf2400780ae75c24d492a256d5521a318e48",
+  "dimension_prefix": "This dataset contains 1,333 rows and 11 columns.",
+  "description": "This dataset contains 1,333 rows and 11 columns. Columns include tract_code_2010, tract_code_2020, lat, lon, city, state, msa_name, opportunity_gap, upward_mobility, poverty_rate_2020, median_household_income_2020.",
+  "excerpts": [],
+  "matched_columns": [],
+  "unresolved_columns": [
+    "tract_code_2010",
+    "tract_code_2020",
+    "lat",
+    "lon",
+    "city",
+    "state",
+    "msa_name",
+    "opportunity_gap",
+    "upward_mobility",
+    "poverty_rate_2020",
+    "median_household_income_2020"
+  ],
+  "limitation": "Schema-only local comparator: lists observed fields without inferring their meanings. It is not AutoDDG."
+}

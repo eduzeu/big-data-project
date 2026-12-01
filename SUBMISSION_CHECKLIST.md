@@ -19,3 +19,5 @@ presentation remains editable and contains the seven-minute speaker notes. No
 report, slides, messages or course submissions have been sent to the instructor.
 
 The free manual review is complete in revisions/manual_v1. Its targeted source-reviewed edits are separate from automated model outputs; do not report their 40/40 coverage as model accuracy. The paid source-first quality experiment was not run.
+
+The free local prototype has been tested on six additional tables in two frozen versions. See local_prototype/REPORT.md. Retain the first-version binding errors and the second-version incomplete coverage; no paid AutoDDG baselines were generated for these new tables.

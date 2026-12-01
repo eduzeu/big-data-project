@@ -1,0 +1,66 @@
+{
+  "version": "2.0",
+  "method": "codebook_extractive",
+  "csv_filename": "HOPEVI_Candidate_Neighborhoods_For_Connection_Based_Revitalization.csv",
+  "csv_sha256": "3796b3d096031005dd9c8641324e3dc94dd43dc9ffb9365c46387b509482be9b",
+  "rows": 1333,
+  "columns": [
+    "tract_code_2010",
+    "tract_code_2020",
+    "lat",
+    "lon",
+    "city",
+    "state",
+    "msa_name",
+    "opportunity_gap",
+    "upward_mobility",
+    "poverty_rate_2020",
+    "median_household_income_2020"
+  ],
+  "word_budget": 120,
+  "paid_api_calls": 0,
+  "model_calls": 0,
+  "network_calls": 0,
+  "code_sha256": "0a1afca5c1f9e7615fc673a7227fcf2400780ae75c24d492a256d5521a318e48",
+  "dimension_prefix": "This dataset contains 1,333 rows and 11 columns.",
+  "description": "This dataset contains 1,333 rows and 11 columns.\n\nThere is one row per Census tract.\n\nThis dataset contains 1,333 low-income, low -opportunity Census tracts that are surrounded by higher-opportunity neighborhoods and therefore candidates for connection-based revitalization.",
+  "excerpts": [
+    {
+      "kind": "context",
+      "page": 1,
+      "quote": "There is one row per Census tract.",
+      "matched_columns": [],
+      "evidence_id": "E1",
+      "score": 9
+    },
+    {
+      "kind": "context",
+      "page": 1,
+      "quote": "This dataset contains 1,333 low-income, low -opportunity Census tracts that are surrounded by higher-opportunity neighborhoods and therefore candidates for connection-based revitalization.",
+      "matched_columns": [],
+      "evidence_id": "E2",
+      "score": 3
+    }
+  ],
+  "documentation_filename": "HOPEVI_Candidate_Neighborhoods_For_Connection_Based_Revitalization_Codebook.pdf",
+  "documentation_sha256": "9151c3626fd36284f1f76febbb382874c84dede6577057f4ac0c64c82814022d",
+  "page_text_sha256": {
+    "1": "e0e7699a4611ec779f409736b33b4b03bedc57c307feaad5454ac4f7ef3a3a96"
+  },
+  "candidate_count": 2,
+  "matched_columns": [],
+  "unresolved_columns": [
+    "tract_code_2010",
+    "tract_code_2020",
+    "lat",
+    "lon",
+    "city",
+    "state",
+    "msa_name",
+    "opportunity_gap",
+    "upward_mobility",
+    "poverty_rate_2020",
+    "median_household_income_2020"
+  ],
+  "limitation": "Verbatim excerpts, not an LLM paraphrase. Exact text does not establish applicability; ambiguity, stale documentation or layout errors can remain. Unmapped fields are unresolved, not necessarily absent from the documentation."
+}

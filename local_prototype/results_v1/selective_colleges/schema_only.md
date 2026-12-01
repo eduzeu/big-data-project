@@ -1,0 +1,1 @@
+This dataset contains 1,946 rows and 81 columns. Columns include super_opeid, name, par_income_bin, par_income_lab, attend, stderr_attend, attend_level, attend_sat, stderr_attend_sat, attend_level_sat, rel_apply, stderr_rel_apply.

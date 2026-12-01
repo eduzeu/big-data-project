@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "method": "csv_only",
+  "csv_filename": "avg_student_loan_balance_2020_cz.csv",
+  "csv_sha256": "23f7acccee37f4e26d229beff3953ac0d8545792527988c650fac9b7b390bb55",
+  "rows": 15712,
+  "columns": [
+    "par_cz",
+    "kid_race",
+    "par_pctile",
+    "shrunk_xkid_stubalance2020",
+    "cz_name"
+  ],
+  "word_budget": 120,
+  "paid_api_calls": 0,
+  "model_calls": 0,
+  "network_calls": 0,
+  "code_sha256": "4cc460c08f652a1255d9eb50ee63a0c78707c6657d1b0b49774bbcb4725463ed",
+  "dimension_prefix": "This dataset contains 15,712 rows and 5 columns.",
+  "description": "This dataset contains 15,712 rows and 5 columns. Columns include par_cz, kid_race, par_pctile, shrunk_xkid_stubalance2020, cz_name.",
+  "excerpts": [],
+  "matched_columns": [],
+  "unresolved_columns": [
+    "par_cz",
+    "kid_race",
+    "par_pctile",
+    "shrunk_xkid_stubalance2020",
+    "cz_name"
+  ],
+  "limitation": "Schema-only local comparator: lists observed fields without inferring their meanings. It is not AutoDDG."
+}

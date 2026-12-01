@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "method": "codebook_extractive",
+  "csv_filename": "avg_credit_score_2020_cty.csv",
+  "csv_sha256": "7c7441f9fdffe988a94c72b078998de933a27cbe2b2fac74d30457b126d008bb",
+  "rows": 58940,
+  "columns": [
+    "par_state",
+    "par_county",
+    "kid_race",
+    "par_pctile",
+    "shrunk_xkid_vscore2020",
+    "county_name"
+  ],
+  "word_budget": 120,
+  "paid_api_calls": 0,
+  "model_calls": 0,
+  "network_calls": 0,
+  "code_sha256": "4cc460c08f652a1255d9eb50ee63a0c78707c6657d1b0b49774bbcb4725463ed",
+  "dimension_prefix": "This dataset contains 58,940 rows and 6 columns.",
+  "description": "This dataset contains 58,940 rows and 6 columns.\n\nEach row in these datasets represents a unique combination of county (or commuting zone), child race, and parental income percentile.",
+  "excerpts": [
+    {
+      "kind": "context",
+      "page": 1,
+      "quote": "Each row in these datasets represents a unique combination of county (or commuting zone), child race, and parental income percentile.",
+      "matched_columns": [],
+      "evidence_id": "E1",
+      "score": 12
+    }
+  ],
+  "documentation_filename": "CreditAccess_ReadMe.pdf",
+  "documentation_sha256": "1ead1d40d0899f1f63fc5c321d3a979caf1295a9175c5262be3d370fc1a4b024",
+  "page_text_sha256": {
+    "1": "44239c736518f114ff0a2f97002257db553a4fa018dafc42a5e920506f0fb890"
+  },
+  "candidate_count": 1,
+  "matched_columns": [],
+  "unresolved_columns": [
+    "par_state",
+    "par_county",
+    "kid_race",
+    "par_pctile",
+    "shrunk_xkid_vscore2020",
+    "county_name"
+  ],
+  "limitation": "Verbatim excerpts, not an LLM paraphrase. Exact text does not establish applicability; ambiguity, stale documentation or layout errors can remain. Unmapped fields are unresolved, not necessarily absent from the documentation."
+}

@@ -1,0 +1,1 @@
+This dataset contains 15 rows and 553 columns. Columns include cohort, kfr_aian_female_p1, kfr_asian_female_p1, kfr_black_female_p1, kfr_hisp_female_p1, kfr_pooled_female_p1, kfr_white_female_p1, kfr_aian_male_p1, kfr_asian_male_p1, kfr_black_male_p1, kfr_hisp_male_p1, kfr_pooled_male_p1.
