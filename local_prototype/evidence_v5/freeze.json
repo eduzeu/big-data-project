@@ -1,0 +1,28 @@
+{
+  "version": "5.0",
+  "frozen_at_utc": "2026-12-01T22:34:50.744878+00:00",
+  "stage": "Before new-study discovery, download, document inspection and generation",
+  "modules": {
+    "evidence_pipeline_v5.py": "afb31af1f35297bda50e37dec29d2f95f852f2df537ae08ce4b9101010e5e2bf",
+    "fact_selection.py": "d50ea653993f30fa7ac99bc1edd15b93cd10b31ca2b52778ae205297d08e8138",
+    "structured_codebook_v3.py": "2b3d61da63b57da27fa266e5914de0c08cef629d2b1715988c83454f58727b72",
+    "local_codebook.py": "0a1afca5c1f9e7615fc673a7227fcf2400780ae75c24d492a256d5521a318e48",
+    "run_evidence_pipeline_v5.py": "14cf2dc92d329ec3aef6b2e2798893d18c90497494ee36bc79eb690198713d46"
+  },
+  "development": "The original project tables and all eight previously tested local tables; the v4 holdout is now development.",
+  "protocol": {
+    "new_studies": 2,
+    "table_selection": "Two public Opportunity Insights studies outside all prior development studies, with a machine-readable table and PDF documentation; keep acquisition failures.",
+    "conditions": [
+      "v4",
+      "extraction_only",
+      "selection_only",
+      "v5"
+    ],
+    "word_budget": 120,
+    "checks": "At least four source-based semantic checks per study, fixed before generating any condition. Review all four conditions against the same checks.",
+    "review": "Same-assistant source review, no independent/blind reviewer; copying and applicability assessed separately from target completeness.",
+    "no_adaptation": "Do not change extraction, selection or runner after inspecting new sources. Preserve failures.",
+    "cost": "No models or paid calls. Free public downloads only; socket creation disabled during generation."
+  }
+}

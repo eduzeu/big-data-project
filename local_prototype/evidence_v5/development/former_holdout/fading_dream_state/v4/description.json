@@ -1,0 +1,181 @@
+{
+  "version": "3.0-development",
+  "rows": 246,
+  "columns": [
+    "state_fips",
+    "state_name",
+    "cohort",
+    "cohort_mean"
+  ],
+  "description": "This dataset contains 246 rows and 4 columns.\n\nThis table reports the probability that a child earns more than their parents between ages 25-35 by state for child birth cohorts by decade in the range 1940-1980.\n\ncohort_mean: Mean probability for a child from a given birth cohort to earn more than their parents",
+  "word_budget": 120,
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "csv_sha256": "2f78be897f3eab2037baa44909ebe869e6d71f36861fcc08931f6ccdf33a9aef",
+  "documentation_sha256": "a4cb99812595ede1bedac739334e8f70b5210c9e7f840bfb4a430e61684340bf",
+  "code_sha256": "2b3d61da63b57da27fa266e5914de0c08cef629d2b1715988c83454f58727b72",
+  "records": [
+    {
+      "kind": "context",
+      "quote": "This table reports the probability that a child earns more than their parents between ages 25-35 by state for child birth cohorts by decade in the range 1940-1980.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        201.86
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E1"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Federal Information Processing Standard (FIPS) state code",
+      "page": 1,
+      "bbox": [
+        378.31,
+        215.78,
+        534.22,
+        243.14
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "state_fips",
+      "matched_columns": [
+        "state_fips"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E2"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Name of State",
+      "page": 1,
+      "bbox": [
+        378.31,
+        243.14,
+        534.22,
+        257.09
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "state_name",
+      "matched_columns": [
+        "state_name"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E3"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Child birth cohort",
+      "page": 1,
+      "bbox": [
+        378.31,
+        257.09,
+        534.22,
+        271.01
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "cohort",
+      "matched_columns": [
+        "cohort"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E4"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Mean probability for a child from a given birth cohort to earn more than their parents",
+      "page": 1,
+      "bbox": [
+        378.31,
+        271.01,
+        534.22,
+        311.81
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "cohort_mean",
+      "matched_columns": [
+        "cohort_mean"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E5"
+    }
+  ],
+  "selected_evidence": [
+    "E1",
+    "E5"
+  ],
+  "coverage": {
+    "row_unit": {
+      "available_evidence": [],
+      "selected_evidence": []
+    },
+    "time": {
+      "available_evidence": [
+        "E1",
+        "E4",
+        "E5"
+      ],
+      "selected_evidence": [
+        "E5",
+        "E4",
+        "E1"
+      ]
+    },
+    "groups": {
+      "available_evidence": [],
+      "selected_evidence": []
+    },
+    "units": {
+      "available_evidence": [],
+      "selected_evidence": []
+    },
+    "uncertainty": {
+      "available_evidence": [],
+      "selected_evidence": []
+    },
+    "measures": {
+      "available_evidence": [
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "selected_evidence": [
+        "E5",
+        "E4",
+        "E2",
+        "E3"
+      ]
+    }
+  },
+  "mapped_columns": [
+    "cohort",
+    "cohort_mean",
+    "state_fips",
+    "state_name"
+  ],
+  "unresolved_columns": [],
+  "warnings": [],
+  "limitation": "Development prototype. Category tags are lexical availability signals, not verified completeness. Physical cells improve row binding but do not establish source applicability. Aliases retain family context in metadata; excerpts do not reproduce every qualifier. No learned generation or independent accuracy assessment.",
+  "condition": "v4",
+  "available_but_unselected_roles": [],
+  "unselected_evidence": [
+    "E2",
+    "E3",
+    "E4"
+  ]
+}

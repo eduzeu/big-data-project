@@ -1,0 +1,274 @@
+{
+  "rows": 58940,
+  "columns": [
+    "par_state",
+    "par_county",
+    "kid_race",
+    "par_pctile",
+    "shrunk_xkid_vscore2020",
+    "county_name"
+  ],
+  "records": [
+    {
+      "kind": "context",
+      "quote": "Codebook: County- or CZ-Level Outcome Variables",
+      "page": 1,
+      "bbox": [
+        71.9,
+        69.979,
+        513.56,
+        87.395
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E1",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "Thiscodebookliststhevariablenamesandtheirdefinitionsusedincounty-orcommuting- zone-level datasets of child outcomes by parental income percentile and child race.",
+      "page": 1,
+      "bbox": [
+        71.9,
+        114.95,
+        540.406,
+        184.888
+      ],
+      "categories": [
+        "groups",
+        "units"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E2",
+      "selection_roles": [
+        "conditioning"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "Each file reports outcomes for children born between 1978 and 1985, measured in 2020.",
+      "page": 1,
+      "bbox": [
+        71.9,
+        114.95,
+        540.406,
+        184.888
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E3",
+      "selection_roles": [
+        "cohort_range",
+        "overview",
+        "population",
+        "sample",
+        "time"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "Each row in these datasets represents a unique combination of county (or commuting zone), child race, and parental income percentile.",
+      "page": 1,
+      "bbox": [
+        71.9,
+        114.95,
+        540.406,
+        184.888
+      ],
+      "categories": [
+        "row_unit",
+        "groups",
+        "units"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E4",
+      "selection_roles": [
+        "conditioning",
+        "row_unit"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "State FIPS code (2010 definition) (county files only)",
+      "page": 1,
+      "bbox": [
+        300.189,
+        222.689,
+        612,
+        237.135
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "par state",
+      "matched_columns": [
+        "par_state"
+      ],
+      "extraction": "typed_top_aligned_block",
+      "evidence_id": "E5",
+      "selection_roles": [
+        "geography_vintage"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "County FIPS code (2010 definition) (county files only)",
+      "page": 1,
+      "bbox": [
+        300.189,
+        237.135,
+        612,
+        251.581
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "par county",
+      "matched_columns": [
+        "par_county"
+      ],
+      "extraction": "typed_top_aligned_block",
+      "evidence_id": "E6",
+      "selection_roles": [
+        "geography_vintage"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Child\u2019s race (AIAN, Asian, Black, Hispanic, White)",
+      "page": 1,
+      "bbox": [
+        300.189,
+        266.027,
+        612,
+        280.472
+      ],
+      "categories": [
+        "groups",
+        "measures"
+      ],
+      "field_pattern": "kid race",
+      "matched_columns": [
+        "kid_race"
+      ],
+      "extraction": "typed_top_aligned_block",
+      "evidence_id": "E7",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Parental national income percentile (25, 50, 75, or -9 for average)",
+      "page": 1,
+      "bbox": [
+        300.189,
+        280.472,
+        612,
+        309.364
+      ],
+      "categories": [
+        "groups",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "par pctile",
+      "matched_columns": [
+        "par_pctile"
+      ],
+      "extraction": "typed_top_aligned_block",
+      "evidence_id": "E8",
+      "selection_roles": [
+        "coding",
+        "conditioning",
+        "definition"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Name of geography can be county or cz",
+      "page": 1,
+      "bbox": [
+        300.189,
+        309.364,
+        612,
+        329.8
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "[geo] name",
+      "matched_columns": [
+        "county_name"
+      ],
+      "extraction": "typed_top_aligned_block",
+      "evidence_id": "E9",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Average Vantage 4.0 Score in 2020",
+      "page": 1,
+      "bbox": [
+        300.189,
+        329.8,
+        612,
+        344.246
+      ],
+      "categories": [
+        "time",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "shrunk xkid vscore2020",
+      "matched_columns": [
+        "shrunk_xkid_vscore2020"
+      ],
+      "extraction": "typed_top_aligned_block",
+      "evidence_id": "E10",
+      "selection_roles": [
+        "credit",
+        "definition",
+        "units"
+      ]
+    }
+  ],
+  "mapped_columns": [
+    "county_name",
+    "kid_race",
+    "par_county",
+    "par_pctile",
+    "par_state",
+    "shrunk_xkid_vscore2020"
+  ],
+  "unresolved_columns": [],
+  "warnings": [],
+  "csv_sha256": "7c7441f9fdffe988a94c72b078998de933a27cbe2b2fac74d30457b126d008bb",
+  "documentation_sha256": "1ead1d40d0899f1f63fc5c321d3a979caf1295a9175c5262be3d370fc1a4b024",
+  "selected_evidence": [
+    "E3",
+    "E4",
+    "E5",
+    "E8",
+    "E10"
+  ],
+  "description": "This dataset contains 58,940 rows and 6 columns.\n\nEach file reports outcomes for children born between 1978 and 1985, measured in 2020.\n\nEach row in these datasets represents a unique combination of county (or commuting zone), child race, and parental income percentile.\n\npar state: State FIPS code (2010 definition) (county files only)\n\npar pctile: Parental national income percentile (25, 50, 75, or -9 for average)\n\nshrunk xkid vscore2020: Average Vantage 4.0 Score in 2020",
+  "condition": "v5",
+  "word_budget": 120,
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "available_but_unselected_roles": [],
+  "unselected_evidence": [
+    "E1",
+    "E2",
+    "E6",
+    "E7",
+    "E9"
+  ]
+}

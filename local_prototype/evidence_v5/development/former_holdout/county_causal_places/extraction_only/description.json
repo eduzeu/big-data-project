@@ -1,0 +1,838 @@
+{
+  "rows": 2873,
+  "columns": [
+    "cty1990",
+    "cty2000",
+    "county_name",
+    "cz_name",
+    "stateabbrv",
+    "pct_causal_p25_kr26",
+    "pct_causal_p75_kr26",
+    "pct_causal_p25_kr26_f",
+    "pct_causal_p75_kr26_f",
+    "pct_causal_p25_kr26_m",
+    "pct_causal_p75_kr26_m",
+    "pct_causal_kr26_p25_avg",
+    "pct_causal_kr26_p75_avg",
+    "pct_causal_p25_kir26",
+    "pct_causal_p75_kir26",
+    "pct_causal_p25_kir26_f",
+    "pct_causal_p75_kir26_f",
+    "pct_causal_p25_kir26_m",
+    "pct_causal_p75_kir26_m",
+    "pct_causal_kir26_p25_avg",
+    "pct_causal_kir26_p75_avg",
+    "pct_pt_causal_p25_km26",
+    "pct_pt_causal_p75_km26",
+    "cz",
+    "csa",
+    "csa_name"
+  ],
+  "records": [
+    {
+      "kind": "context",
+      "quote": "This table reports the percentage gain (or loss) in income at age 26 from spending one more year of childhood in each county in the U.S.",
+      "page": 1,
+      "bbox": [
+        71.9,
+        156.942,
+        515.143,
+        180.142
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E1",
+      "selection_roles": [
+        "overview",
+        "percentage",
+        "time"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "These causal exposure effects (referred to as \u201cpct_causal\u201d or \u201cpct_pt_causal\u201d in the codebook) are defined for 9 outcomes (referred to as \u201c[outcome]\u201d in the codebook):",
+      "page": 1,
+      "bbox": [
+        71.9,
+        200.442,
+        510.153,
+        223.642
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E2",
+      "selection_roles": [
+        "definition"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "1) kr26: Child\u2019s mean percentile rank in the national household income (i.e., including own earnings and spouse earnings) distribution at age 26. This is our preferred baseline measure.",
+      "page": 1,
+      "bbox": [
+        89.9,
+        239.442,
+        539.207,
+        262.642
+      ],
+      "categories": [
+        "time",
+        "groups",
+        "units"
+      ],
+      "matched_columns": [
+        "pct_causal_kr26_p25_avg",
+        "pct_causal_kr26_p75_avg",
+        "pct_causal_p25_kr26",
+        "pct_causal_p75_kr26"
+      ],
+      "extraction": "introductory_paragraph",
+      "documented_alias": "kr26",
+      "alias_bindings": [
+        {
+          "field_pattern": "pct_causal_kr26_[outcome]",
+          "matched_columns": [
+            "pct_causal_kr26_p25_avg",
+            "pct_causal_kr26_p75_avg"
+          ]
+        },
+        {
+          "field_pattern": "pct_causal_[percentile]_kr26",
+          "matched_columns": [
+            "pct_causal_p25_kr26",
+            "pct_causal_p75_kr26"
+          ]
+        }
+      ],
+      "evidence_id": "E3",
+      "selection_roles": [
+        "conditioning",
+        "definition",
+        "household_definition",
+        "income_household",
+        "time",
+        "units"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "2) kr26_f: Mean household income rank at age 26 for female children",
+      "page": 1,
+      "bbox": [
+        89.9,
+        264.41,
+        405.456,
+        275.61
+      ],
+      "categories": [
+        "time",
+        "units"
+      ],
+      "matched_columns": [
+        "pct_causal_p25_kr26_f",
+        "pct_causal_p75_kr26_f"
+      ],
+      "extraction": "introductory_paragraph",
+      "documented_alias": "kr26_f",
+      "alias_bindings": [
+        {
+          "field_pattern": "pct_causal_[percentile]_kr26_f",
+          "matched_columns": [
+            "pct_causal_p25_kr26_f",
+            "pct_causal_p75_kr26_f"
+          ]
+        }
+      ],
+      "evidence_id": "E4",
+      "selection_roles": [
+        "income_household",
+        "population",
+        "time",
+        "units"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "3) kr26_m: Mean household income rank at age 26 for male children",
+      "page": 1,
+      "bbox": [
+        89.9,
+        277.91,
+        402.332,
+        289.11
+      ],
+      "categories": [
+        "time",
+        "units"
+      ],
+      "matched_columns": [
+        "pct_causal_p25_kr26_m",
+        "pct_causal_p75_kr26_m"
+      ],
+      "extraction": "introductory_paragraph",
+      "documented_alias": "kr26_m",
+      "alias_bindings": [
+        {
+          "field_pattern": "pct_causal_[percentile]_kr26_m",
+          "matched_columns": [
+            "pct_causal_p25_kr26_m",
+            "pct_causal_p75_kr26_m"
+          ]
+        }
+      ],
+      "evidence_id": "E5",
+      "selection_roles": [
+        "income_household",
+        "population",
+        "time",
+        "units"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "4) kr26_avg: Mean household income rank at age 26 - average of the male and female estimates",
+      "page": 1,
+      "bbox": [
+        89.9,
+        291.322,
+        524.924,
+        302.522
+      ],
+      "categories": [
+        "time",
+        "units"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "documented_alias": "kr26_avg",
+      "unbound_alias": true,
+      "evidence_id": "E6",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "5) kir26: Child\u2019s mean individual income rank (i.e., including only own earnings) at age 26.",
+      "page": 1,
+      "bbox": [
+        89.9,
+        304.16,
+        494.518,
+        315.36
+      ],
+      "categories": [
+        "time",
+        "units"
+      ],
+      "matched_columns": [
+        "pct_causal_kir26_p25_avg",
+        "pct_causal_kir26_p75_avg",
+        "pct_causal_p25_kir26",
+        "pct_causal_p75_kir26"
+      ],
+      "extraction": "introductory_paragraph",
+      "documented_alias": "kir26",
+      "alias_bindings": [
+        {
+          "field_pattern": "pct_causal_kir26_[outcome]",
+          "matched_columns": [
+            "pct_causal_kir26_p25_avg",
+            "pct_causal_kir26_p75_avg"
+          ]
+        },
+        {
+          "field_pattern": "pct_causal_[percentile]_kir26",
+          "matched_columns": [
+            "pct_causal_p25_kir26",
+            "pct_causal_p75_kir26"
+          ]
+        }
+      ],
+      "evidence_id": "E7",
+      "selection_roles": [
+        "income_individual",
+        "individual_definition",
+        "time",
+        "units"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "6) kir26_f: Mean individual income rank at age 26 for female children",
+      "page": 1,
+      "bbox": [
+        89.9,
+        317.66,
+        404.415,
+        328.86
+      ],
+      "categories": [
+        "time",
+        "units"
+      ],
+      "matched_columns": [
+        "pct_causal_p25_kir26_f",
+        "pct_causal_p75_kir26_f"
+      ],
+      "extraction": "introductory_paragraph",
+      "documented_alias": "kir26_f",
+      "alias_bindings": [
+        {
+          "field_pattern": "pct_causal_[percentile]_kir26_f",
+          "matched_columns": [
+            "pct_causal_p25_kir26_f",
+            "pct_causal_p75_kir26_f"
+          ]
+        }
+      ],
+      "evidence_id": "E8",
+      "selection_roles": [
+        "income_individual",
+        "population",
+        "time",
+        "units"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "7) kir26_m: Mean individual income rank at age 26 for male children",
+      "page": 1,
+      "bbox": [
+        89.9,
+        331.16,
+        401.291,
+        342.36
+      ],
+      "categories": [
+        "time",
+        "units"
+      ],
+      "matched_columns": [
+        "pct_causal_p25_kir26_m",
+        "pct_causal_p75_kir26_m"
+      ],
+      "extraction": "introductory_paragraph",
+      "documented_alias": "kir26_m",
+      "alias_bindings": [
+        {
+          "field_pattern": "pct_causal_[percentile]_kir26_m",
+          "matched_columns": [
+            "pct_causal_p25_kir26_m",
+            "pct_causal_p75_kir26_m"
+          ]
+        }
+      ],
+      "evidence_id": "E9",
+      "selection_roles": [
+        "income_individual",
+        "population",
+        "time",
+        "units"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "8) kir26_avg: Mean individual income rank at age 26 - average of the male and female estimates",
+      "page": 1,
+      "bbox": [
+        89.9,
+        344.66,
+        523.883,
+        355.86
+      ],
+      "categories": [
+        "time",
+        "units"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "documented_alias": "kir26_avg",
+      "unbound_alias": true,
+      "evidence_id": "E10",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "9) km26: Being married at Age 26",
+      "page": 1,
+      "bbox": [
+        89.9,
+        358.16,
+        245.689,
+        369.36
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [
+        "pct_pt_causal_p25_km26",
+        "pct_pt_causal_p75_km26"
+      ],
+      "extraction": "introductory_paragraph",
+      "documented_alias": "km26",
+      "alias_bindings": [
+        {
+          "field_pattern": "pct_pt_causal_[percentile]_km26",
+          "matched_columns": [
+            "pct_pt_causal_p25_km26",
+            "pct_pt_causal_p75_km26"
+          ]
+        }
+      ],
+      "evidence_id": "E11",
+      "selection_roles": [
+        "time"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "We provide the causal exposure effect estimates at two percentiles of the parent national income distribution (referred to as \u201c[percentile]\u201d in the codebook):",
+      "page": 1,
+      "bbox": [
+        71.9,
+        389.442,
+        506.068,
+        412.642
+      ],
+      "categories": [
+        "groups",
+        "units"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E12",
+      "selection_roles": [
+        "conditioning",
+        "conditioning_reference",
+        "population"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "1) p25: Parents at the 25th percentile of the national household income distribution (among parents with children in the same birth cohort)",
+      "page": 1,
+      "bbox": [
+        89.9,
+        428.398,
+        507.004,
+        451.598
+      ],
+      "categories": [
+        "time",
+        "groups",
+        "units"
+      ],
+      "matched_columns": [
+        "pct_causal_p25_kir26",
+        "pct_causal_p25_kir26_f",
+        "pct_causal_p25_kir26_m",
+        "pct_causal_p25_kr26",
+        "pct_causal_p25_kr26_f",
+        "pct_causal_p25_kr26_m",
+        "pct_pt_causal_p25_km26"
+      ],
+      "extraction": "introductory_paragraph",
+      "documented_alias": "p25",
+      "alias_bindings": [
+        {
+          "field_pattern": "pct_causal_p25_[outcome]",
+          "matched_columns": [
+            "pct_causal_p25_kr26",
+            "pct_causal_p25_kr26_f",
+            "pct_causal_p25_kr26_m",
+            "pct_causal_p25_kir26",
+            "pct_causal_p25_kir26_f",
+            "pct_causal_p25_kir26_m"
+          ]
+        },
+        {
+          "field_pattern": "pct_pt_causal_p25_[outcome]",
+          "matched_columns": [
+            "pct_pt_causal_p25_km26"
+          ]
+        }
+      ],
+      "evidence_id": "E13",
+      "selection_roles": [
+        "conditioning",
+        "conditioning_reference",
+        "population",
+        "sample",
+        "time"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "2) p75: Parents at the 75th percentile of the national household income distribution (among parents with children in the same birth cohort)",
+      "page": 1,
+      "bbox": [
+        89.9,
+        452.442,
+        507.004,
+        475.642
+      ],
+      "categories": [
+        "time",
+        "groups",
+        "units"
+      ],
+      "matched_columns": [
+        "pct_causal_p75_kir26",
+        "pct_causal_p75_kir26_f",
+        "pct_causal_p75_kir26_m",
+        "pct_causal_p75_kr26",
+        "pct_causal_p75_kr26_f",
+        "pct_causal_p75_kr26_m",
+        "pct_pt_causal_p75_km26"
+      ],
+      "extraction": "introductory_paragraph",
+      "documented_alias": "p75",
+      "alias_bindings": [
+        {
+          "field_pattern": "pct_causal_p75_[outcome]",
+          "matched_columns": [
+            "pct_causal_p75_kr26",
+            "pct_causal_p75_kr26_f",
+            "pct_causal_p75_kr26_m",
+            "pct_causal_p75_kir26",
+            "pct_causal_p75_kir26_f",
+            "pct_causal_p75_kir26_m"
+          ]
+        },
+        {
+          "field_pattern": "pct_pt_causal_p75_[outcome]",
+          "matched_columns": [
+            "pct_pt_causal_p75_km26"
+          ]
+        }
+      ],
+      "evidence_id": "E14",
+      "selection_roles": [
+        "conditioning",
+        "conditioning_reference",
+        "population",
+        "sample",
+        "time"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "The causal estimates provided in this dataset are shrunk towards the predictions based on the outcome of permanent residents, as described on page 23 and Appendix D of \u201cThe Impacts of Neighborhoods on Intergenerational Mobility II\u201d.",
+      "page": 1,
+      "bbox": [
+        71.9,
+        489.41,
+        533.255,
+        527.61
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E15",
+      "selection_roles": [
+        "population",
+        "sample",
+        "shrinkage"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "County 1990 FIPS code",
+      "page": 1,
+      "bbox": [
+        286.5,
+        591.5,
+        542.5,
+        606.5
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "cty1990",
+      "matched_columns": [
+        "cty1990"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E16",
+      "selection_roles": [
+        "geography_vintage"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "County 2000 FIPS code",
+      "page": 1,
+      "bbox": [
+        286.5,
+        606.5,
+        542.5,
+        621.5
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "cty2000",
+      "matched_columns": [
+        "cty2000"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E17",
+      "selection_roles": [
+        "geography_vintage"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "County Name",
+      "page": 1,
+      "bbox": [
+        286.5,
+        621.5,
+        542.5,
+        636.5
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "county_name",
+      "matched_columns": [
+        "county_name"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E18",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "State Abbreviation",
+      "page": 1,
+      "bbox": [
+        286.5,
+        636.5,
+        542.5,
+        651.5
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "stateabbrv",
+      "matched_columns": [
+        "stateabbrv"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E19",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Causal exposure effects as percentage gains (or losses) in income at age 26 relative to the national mean",
+      "page": 1,
+      "bbox": [
+        286.5,
+        651.5,
+        542.5,
+        680.5
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "pct_causal_[percentile]_[outcome]",
+      "matched_columns": [
+        "pct_causal_p25_kr26",
+        "pct_causal_p75_kr26",
+        "pct_causal_p25_kr26_f",
+        "pct_causal_p75_kr26_f",
+        "pct_causal_p25_kr26_m",
+        "pct_causal_p75_kr26_m",
+        "pct_causal_kr26_p25_avg",
+        "pct_causal_kr26_p75_avg",
+        "pct_causal_p25_kir26",
+        "pct_causal_p75_kir26",
+        "pct_causal_p25_kir26_f",
+        "pct_causal_p75_kir26_f",
+        "pct_causal_p25_kir26_m",
+        "pct_causal_p75_kir26_m",
+        "pct_causal_kir26_p25_avg",
+        "pct_causal_kir26_p75_avg"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E20",
+      "selection_roles": [
+        "definition",
+        "denominator_reference",
+        "normalization",
+        "percentage",
+        "time"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Causal exposure effects as percentage points gains (or losses)",
+      "page": 1,
+      "bbox": [
+        286.5,
+        680.5,
+        542.5,
+        709.5
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "pct_pt_causal_[percentile]_[outcome]",
+      "matched_columns": [
+        "pct_pt_causal_p25_km26",
+        "pct_pt_causal_p75_km26"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E21",
+      "selection_roles": [
+        "definition",
+        "percentage_points"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Commuting Zone Code",
+      "page": 2,
+      "bbox": [
+        286.5,
+        71.5,
+        542.5,
+        86.5
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "cz",
+      "matched_columns": [
+        "cz"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E22",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Consolidated Statistical Area Code",
+      "page": 2,
+      "bbox": [
+        286.5,
+        86.5,
+        542.5,
+        101.5
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "csa",
+      "matched_columns": [
+        "csa"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E23",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Consolidated Statistical Area Name",
+      "page": 2,
+      "bbox": [
+        286.5,
+        101.5,
+        542.5,
+        116.5
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "csa_name",
+      "matched_columns": [
+        "csa_name"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E24",
+      "selection_roles": []
+    }
+  ],
+  "mapped_columns": [
+    "county_name",
+    "csa",
+    "csa_name",
+    "cty1990",
+    "cty2000",
+    "cz",
+    "pct_causal_kir26_p25_avg",
+    "pct_causal_kir26_p75_avg",
+    "pct_causal_kr26_p25_avg",
+    "pct_causal_kr26_p75_avg",
+    "pct_causal_p25_kir26",
+    "pct_causal_p25_kir26_f",
+    "pct_causal_p25_kir26_m",
+    "pct_causal_p25_kr26",
+    "pct_causal_p25_kr26_f",
+    "pct_causal_p25_kr26_m",
+    "pct_causal_p75_kir26",
+    "pct_causal_p75_kir26_f",
+    "pct_causal_p75_kir26_m",
+    "pct_causal_p75_kr26",
+    "pct_causal_p75_kr26_f",
+    "pct_causal_p75_kr26_m",
+    "pct_pt_causal_p25_km26",
+    "pct_pt_causal_p75_km26",
+    "stateabbrv"
+  ],
+  "unresolved_columns": [
+    "cz_name"
+  ],
+  "warnings": [
+    "An introductory alias could not be bound to any documented CSV family."
+  ],
+  "csv_sha256": "bfc6de161582e4c57964b7fbd04355f8a3cc40988e17e1ada97ad2fb22cbd4fc",
+  "documentation_sha256": "7ee487cc38efc2ea45a9b804caeb661a235202578ed4506927f766a3ad312549",
+  "selected_evidence": [
+    "E1",
+    "E4",
+    "E8",
+    "E13",
+    "E20"
+  ],
+  "description": "This dataset contains 2,873 rows and 26 columns.\n\nThis table reports the percentage gain (or loss) in income at age 26 from spending one more year of childhood in each county in the U.S.\n\n2) kr26_f: Mean household income rank at age 26 for female children\n\n6) kir26_f: Mean individual income rank at age 26 for female children\n\n1) p25: Parents at the 25th percentile of the national household income distribution (among parents with children in the same birth cohort)\n\npct_causal_[percentile]_[outcome]: Causal exposure effects as percentage gains (or losses) in income at age 26 relative to the national mean",
+  "condition": "extraction_only",
+  "word_budget": 120,
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "available_but_unselected_roles": [
+    "geography_vintage",
+    "household_definition",
+    "individual_definition",
+    "percentage_points",
+    "shrinkage"
+  ],
+  "unselected_evidence": [
+    "E2",
+    "E3",
+    "E5",
+    "E6",
+    "E7",
+    "E9",
+    "E10",
+    "E11",
+    "E12",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E21",
+    "E22",
+    "E23",
+    "E24"
+  ]
+}

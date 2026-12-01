@@ -1,0 +1,232 @@
+{
+  "manifest_sha256": "44a9990a5fb9cdf5ec7f83c8f2c420373e455780d69a7f59f2f50a0af0c875af",
+  "modules": {
+    "evidence_pipeline_v5.py": "afb31af1f35297bda50e37dec29d2f95f852f2df537ae08ce4b9101010e5e2bf",
+    "fact_selection.py": "d50ea653993f30fa7ac99bc1edd15b93cd10b31ca2b52778ae205297d08e8138",
+    "structured_codebook_v3.py": "2b3d61da63b57da27fa266e5914de0c08cef629d2b1715988c83454f58727b72",
+    "local_codebook.py": "0a1afca5c1f9e7615fc673a7227fcf2400780ae75c24d492a256d5521a318e48",
+    "run_evidence_pipeline_v5.py": "14cf2dc92d329ec3aef6b2e2798893d18c90497494ee36bc79eb690198713d46"
+  },
+  "results": [
+    {
+      "dataset_id": "credit_county",
+      "conditions": {
+        "v4": {
+          "words": 64,
+          "records": 8,
+          "verified_spans": 8,
+          "selected_evidence": [
+            "E1",
+            "E2",
+            "E6",
+            "E8"
+          ]
+        },
+        "extraction_only": {
+          "words": 64,
+          "records": 10,
+          "verified_spans": 10,
+          "selected_evidence": [
+            "E3",
+            "E4",
+            "E8",
+            "E10"
+          ]
+        },
+        "selection_only": {
+          "words": 74,
+          "records": 8,
+          "verified_spans": 8,
+          "selected_evidence": [
+            "E1",
+            "E2",
+            "E3",
+            "E6",
+            "E8"
+          ]
+        },
+        "v5": {
+          "words": 74,
+          "records": 10,
+          "verified_spans": 10,
+          "selected_evidence": [
+            "E3",
+            "E4",
+            "E5",
+            "E8",
+            "E10"
+          ]
+        }
+      },
+      "socket_attempts": 0,
+      "model_calls": 0,
+      "paid_api_calls": 0
+    },
+    {
+      "dataset_id": "student_loan_cz",
+      "conditions": {
+        "v4": {
+          "words": 64,
+          "records": 7,
+          "verified_spans": 7,
+          "selected_evidence": [
+            "E1",
+            "E2",
+            "E5",
+            "E7"
+          ]
+        },
+        "extraction_only": {
+          "words": 64,
+          "records": 9,
+          "verified_spans": 9,
+          "selected_evidence": [
+            "E3",
+            "E4",
+            "E7",
+            "E9"
+          ]
+        },
+        "selection_only": {
+          "words": 64,
+          "records": 7,
+          "verified_spans": 7,
+          "selected_evidence": [
+            "E1",
+            "E2",
+            "E5",
+            "E7"
+          ]
+        },
+        "v5": {
+          "words": 64,
+          "records": 9,
+          "verified_spans": 9,
+          "selected_evidence": [
+            "E3",
+            "E4",
+            "E7",
+            "E9"
+          ]
+        }
+      },
+      "socket_attempts": 0,
+      "model_calls": 0,
+      "paid_api_calls": 0
+    },
+    {
+      "dataset_id": "selective_colleges",
+      "conditions": {
+        "v4": {
+          "words": 116,
+          "records": 28,
+          "verified_spans": 28,
+          "selected_evidence": [
+            "E1",
+            "E16",
+            "E19",
+            "E23",
+            "E25",
+            "E28"
+          ]
+        },
+        "extraction_only": {
+          "words": 116,
+          "records": 30,
+          "verified_spans": 30,
+          "selected_evidence": [
+            "E1",
+            "E18",
+            "E21",
+            "E25",
+            "E27",
+            "E30"
+          ]
+        },
+        "selection_only": {
+          "words": 118,
+          "records": 28,
+          "verified_spans": 28,
+          "selected_evidence": [
+            "E1",
+            "E14",
+            "E17",
+            "E19"
+          ]
+        },
+        "v5": {
+          "words": 118,
+          "records": 30,
+          "verified_spans": 30,
+          "selected_evidence": [
+            "E1",
+            "E16",
+            "E19",
+            "E21"
+          ]
+        }
+      },
+      "socket_attempts": 0,
+      "model_calls": 0,
+      "paid_api_calls": 0
+    },
+    {
+      "dataset_id": "gender_childhood_cz",
+      "conditions": {
+        "v4": {
+          "words": 114,
+          "records": 15,
+          "verified_spans": 15,
+          "selected_evidence": [
+            "E1",
+            "E4",
+            "E12",
+            "E13"
+          ]
+        },
+        "extraction_only": {
+          "words": 114,
+          "records": 27,
+          "verified_spans": 27,
+          "selected_evidence": [
+            "E2",
+            "E5",
+            "E12",
+            "E15",
+            "E24",
+            "E25"
+          ]
+        },
+        "selection_only": {
+          "words": 114,
+          "records": 15,
+          "verified_spans": 15,
+          "selected_evidence": [
+            "E1",
+            "E4",
+            "E12",
+            "E13"
+          ]
+        },
+        "v5": {
+          "words": 117,
+          "records": 27,
+          "verified_spans": 27,
+          "selected_evidence": [
+            "E2",
+            "E5",
+            "E12",
+            "E13",
+            "E15",
+            "E17",
+            "E18",
+            "E25"
+          ]
+        }
+      },
+      "socket_attempts": 0,
+      "model_calls": 0,
+      "paid_api_calls": 0
+    }
+  ]
+}

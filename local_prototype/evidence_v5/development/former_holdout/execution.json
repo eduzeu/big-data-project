@@ -1,0 +1,112 @@
+{
+  "manifest_sha256": "945d35b60e6781d2edeacd90ba6ca1c8b9be6591f90ffb044f2858cacde9cc07",
+  "modules": {
+    "evidence_pipeline_v5.py": "afb31af1f35297bda50e37dec29d2f95f852f2df537ae08ce4b9101010e5e2bf",
+    "fact_selection.py": "d50ea653993f30fa7ac99bc1edd15b93cd10b31ca2b52778ae205297d08e8138",
+    "structured_codebook_v3.py": "2b3d61da63b57da27fa266e5914de0c08cef629d2b1715988c83454f58727b72",
+    "local_codebook.py": "0a1afca5c1f9e7615fc673a7227fcf2400780ae75c24d492a256d5521a318e48",
+    "run_evidence_pipeline_v5.py": "14cf2dc92d329ec3aef6b2e2798893d18c90497494ee36bc79eb690198713d46"
+  },
+  "results": [
+    {
+      "dataset_id": "fading_dream_state",
+      "conditions": {
+        "v4": {
+          "words": 53,
+          "records": 5,
+          "verified_spans": 5,
+          "selected_evidence": [
+            "E1",
+            "E5"
+          ]
+        },
+        "extraction_only": {
+          "words": 53,
+          "records": 5,
+          "verified_spans": 5,
+          "selected_evidence": [
+            "E1",
+            "E5"
+          ]
+        },
+        "selection_only": {
+          "words": 53,
+          "records": 5,
+          "verified_spans": 5,
+          "selected_evidence": [
+            "E1",
+            "E5"
+          ]
+        },
+        "v5": {
+          "words": 53,
+          "records": 5,
+          "verified_spans": 5,
+          "selected_evidence": [
+            "E1",
+            "E5"
+          ]
+        }
+      },
+      "socket_attempts": 0,
+      "model_calls": 0,
+      "paid_api_calls": 0
+    },
+    {
+      "dataset_id": "county_causal_places",
+      "conditions": {
+        "v4": {
+          "words": 100,
+          "records": 11,
+          "verified_spans": 11,
+          "selected_evidence": [
+            "E1",
+            "E2",
+            "E7"
+          ]
+        },
+        "extraction_only": {
+          "words": 99,
+          "records": 24,
+          "verified_spans": 24,
+          "selected_evidence": [
+            "E1",
+            "E4",
+            "E8",
+            "E13",
+            "E20"
+          ]
+        },
+        "selection_only": {
+          "words": 115,
+          "records": 11,
+          "verified_spans": 11,
+          "selected_evidence": [
+            "E1",
+            "E2",
+            "E3",
+            "E7",
+            "E8"
+          ]
+        },
+        "v5": {
+          "words": 117,
+          "records": 24,
+          "verified_spans": 24,
+          "selected_evidence": [
+            "E1",
+            "E4",
+            "E7",
+            "E13",
+            "E16",
+            "E20",
+            "E21"
+          ]
+        }
+      },
+      "socket_attempts": 0,
+      "model_calls": 0,
+      "paid_api_calls": 0
+    }
+  ]
+}
