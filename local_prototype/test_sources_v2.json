@@ -1,0 +1,38 @@
+[
+  {
+    "dataset_id": "hope_vi_candidates",
+    "project": "hope_vi",
+    "csv_filename": "HOPEVI_Candidate_Neighborhoods_For_Connection_Based_Revitalization.csv",
+    "csv_sha256": "3796b3d096031005dd9c8641324e3dc94dd43dc9ffb9365c46387b509482be9b",
+    "data": {
+      "filename": "HOPEVI_Candidate_Neighborhoods_For_Connection_Based_Revitalization.csv",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2026/01/HOPEVI_Candidate_Neighborhoods_For_Connection_Based_Revitalization.csv",
+      "bytes": 154476,
+      "sha256": "3796b3d096031005dd9c8641324e3dc94dd43dc9ffb9365c46387b509482be9b"
+    },
+    "documentation": {
+      "filename": "HOPEVI_Candidate_Neighborhoods_For_Connection_Based_Revitalization_Codebook.pdf",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2026/01/HOPEVI_Candidate_Neighborhoods_For_Connection_Based_Revitalization_Codebook.pdf",
+      "bytes": 63261,
+      "sha256": "9151c3626fd36284f1f76febbb382874c84dede6577057f4ac0c64c82814022d"
+    }
+  },
+  {
+    "dataset_id": "changing_opportunity_national",
+    "project": "changing_opportunity",
+    "csv_filename": "Table_5_national_estimates_by_cohort_primary_outcomes.csv",
+    "csv_sha256": "b47755ef1875424bf1f0f3089d258fab6c70141a174a34ecd5546dade298d721",
+    "data": {
+      "filename": "Table_5_national_estimates_by_cohort_primary_outcomes.csv",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2024/07/Table_5_national_estimates_by_cohort_primary_outcomes.csv",
+      "bytes": 85179,
+      "sha256": "b47755ef1875424bf1f0f3089d258fab6c70141a174a34ecd5546dade298d721"
+    },
+    "documentation": {
+      "filename": "ChangingOpportunity_Codebook_Table_5_National_Estimates_by_Cohort_Primary.pdf",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2024/07/ChangingOpportunity_Codebook_Table_5_National_Estimates_by_Cohort_Primary.pdf",
+      "bytes": 118663,
+      "sha256": "48dd33392bd79af60aad66596014587245a9597a87c95a55cbd8170e40891230"
+    }
+  }
+]
