@@ -1,0 +1,24 @@
+{
+  "stage": "Version 2 frozen after diagnosing version-1 failures on the first four tables, before fetching the two additional test documents or tables.",
+  "generator_sha256": "0a1afca5c1f9e7615fc673a7227fcf2400780ae75c24d492a256d5521a318e48",
+  "word_budget": 120,
+  "test_selection": [
+    {
+      "dataset_id": "hope_vi_candidates",
+      "project": "hope_vi",
+      "registry_csv_link": 91,
+      "registry_doc_link": 93
+    },
+    {
+      "dataset_id": "changing_opportunity_national",
+      "project": "changing_opportunity",
+      "registry_csv_link": 137,
+      "registry_doc_link": 139
+    }
+  ],
+  "development": "Original ten tables plus the four version-1 test tables, which are no longer unseen for version 2.",
+  "baseline": "Same conservative local schema-only comparator; not AutoDDG.",
+  "source_registry": "https://opportunityinsights.org/data/",
+  "paid_api_calls": 0,
+  "model_calls": 0
+}

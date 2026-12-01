@@ -11,9 +11,16 @@ class LocalCodebookTests(unittest.TestCase):
     def test_ambiguous_merged_pdf_cells_are_not_joined(self):
         self.assertEqual(field_rows('field     category        Race-Adjusted, Q1',['field'],1),[])
 
-    def test_wrapped_definition_preserves_text(self):
+    def test_wrapped_definition_is_left_unresolved(self):
         result=field_rows('amount     Mean annual household income\n                measured before taxes.\nother      Unused field definition',['amount'],1)
-        self.assertEqual(result[0]['quote'],'Mean annual household income measured before taxes.')
+        self.assertEqual(result,[])
+
+    def test_typed_row_allows_spaces_in_pdf_variable_names(self):
+        result=field_rows('shrunk    xkid    score2020        Num      Average numerical score in 2020',['shrunk_xkid_score2020'],1)
+        self.assertEqual(result[0]['matched_columns'],['shrunk_xkid_score2020'])
+
+    def test_a_truncated_definition_is_not_rendered(self):
+        self.assertEqual(field_rows('rate        Mean income for the population in-',['rate'],1),[])
 
     def test_unmatched_row_cannot_contaminate_previous_field(self):
         result=field_rows('a          Mean annual income in dollars\nb          Mean annual spending in dollars',['a'],1)

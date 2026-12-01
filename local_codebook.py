@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 import re
 
-VERSION='1.0'
+VERSION='2.0'
 
 
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -37,10 +37,13 @@ def field_rows(text,columns,page):
     records=[];current=None
     for line in text.splitlines():
         cells=re.split(r'\s{2,}',line.strip()) if line.strip() else []
+        typed=re.match(r'^\s*(.*?)\s{2,}(?:Num|String|Char|Numeric)\s{2,}(.+)$',line)
+        if typed:cells=[typed.group(1),typed.group(2)]
         if not cells:continue
         key=cells[0]
         identifier=bool(re.fullmatch(r'[A-Za-z][A-Za-z0-9_\[\].*()-]*',key))
-        matches=column_matches(key,columns) if identifier else []
+        matches=column_matches(key,columns)
+        identifier=identifier or bool(matches)
         if identifier and len(cells)>=2:
             if current:records.append(current)
             current=None
@@ -55,10 +58,9 @@ def field_rows(text,columns,page):
             # paragraph or another unmatched row ends the current definition.
             indent=len(line)-len(line.lstrip())
             if indent>=12 and not re.search(r'\b(?:Variable Name|Description|Codebook|Reference)\b',line):
-                if len(cells)>1:
-                    current=None
-                else:
-                    current['parts'].append(norm(line));current['raw_lines'].append(line)
+                # A following unanchored line may belong to a vertically centered
+                # neighboring field. Fail closed instead of joining it.
+                current=None
             else:records.append(current);current=None
     if current:records.append(current)
     result=[]
@@ -67,6 +69,8 @@ def field_rows(text,columns,page):
         raw='\n'.join(record.pop('raw_lines'))
         # All retained words must be present in the corresponding physical lines.
         if not 2<=len(quote.split())<=70:continue
+        if re.search(r'[-:]$',quote) or re.search(r'\b(?:only|and|or|for|in|of|the|with|to|as|by)$',quote,re.I):continue
+        if not re.match(r'^(?:mean|median|average|total|fraction|share|percent|standard error|number|count|indicator|calculated|expected|annual|absolute|relative|unweighted|test-score|(?:[a-z]+ )?population)\b',quote,re.I):continue
         if len(quote.split())<5 and not re.match(r'^(?:mean|median|share|fraction|percent|total|average|number|count|indicator)\b',quote,re.I):continue
         if re.search(r'(?:standard error of|expectancy by)\s+(?:race-?adjusted|unadjusted)',quote,re.I):continue
         record.update(quote=quote,source_lines=raw)
@@ -84,7 +88,7 @@ def intro_sentences(text,page):
         body.append(line)
     text=norm(' '.join(body))
     # Discard a title by beginning at an explicit prose cue when one exists.
-    match=re.search(r'\b(?:This (?:table|dataset|data set|file)|We (?:report|measure|define|provide)|There is one|Each (?:row|observation))\b',text)
+    match=re.search(r'\b(?:This (?:table|dataset|data set|file|codebook)|Each file|We (?:report|measure|define|provide)|There is one|Each (?:row|observation))\b',text)
     if match:text=text[match.start():]
     sentences=re.split(r'(?<=[.!?])\s+(?=[A-Z])',text)
     result=[]
@@ -94,7 +98,7 @@ def intro_sentences(text,page):
         if not sentence.endswith(('.', '!', '?')):continue
         if re.search(r'\b(?:References?|Disclosure Review Board|http|copyright|contact|funding)\b',sentence,re.I):continue
         if re.search(r'\b(?:Tables\s+\d|these tables|Table\s+\d[a-z]?\s+(?:and|or))\b',sentence,re.I):continue
-        if not re.search(r'\b(?:table|dataset|row|observation|income|percent|rate|rank|age|year|sample|population|county|counties|college|standard error|median|mean|measure|cohort|estimates?|adjusted|unadjusted|uncertainty)\b',sentence,re.I):continue
+        if not re.search(r'\b(?:table|dataset|row|observation|income|percent|rate|rank|age|year|sample|population|county|counties|college|standard error|median|mean|measure|cohort|estimates?|adjusted|unadjusted|uncertainty|born|outcomes?)\b',sentence,re.I):continue
         result.append(dict(kind='context',page=page,quote=sentence,matched_columns=[]))
     return result
 
