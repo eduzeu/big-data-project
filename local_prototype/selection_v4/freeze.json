@@ -1,0 +1,28 @@
+{
+  "version": "4.0",
+  "frozen_at_utc": "2026-12-01T22:19:34.166802+00:00",
+  "status": "Frozen before discovering, downloading or inspecting new test documents.",
+  "modules": {
+    "fact_selection.py": "d50ea653993f30fa7ac99bc1edd15b93cd10b31ca2b52778ae205297d08e8138",
+    "structured_codebook_v3.py": "2b3d61da63b57da27fa266e5914de0c08cef629d2b1715988c83454f58727b72",
+    "local_codebook.py": "0a1afca5c1f9e7615fc673a7227fcf2400780ae75c24d492a256d5521a318e48",
+    "run_fact_selection.py": "5ed03d88e1a5f82254fc2c21a41fe145695cff8680a5590d9fb5794ef78b603a"
+  },
+  "development_datasets": [
+    "credit_county",
+    "student_loan_cz",
+    "selective_colleges",
+    "gender_childhood_cz",
+    "hope_vi_candidates",
+    "changing_opportunity_national"
+  ],
+  "protocol": {
+    "new_tables": 2,
+    "selection": "Two public Opportunity Insights studies outside the development studies; prefer a machine-readable table and PDF codebook. Availability failures will be retained in the log.",
+    "comparator": "Frozen v3 selector with identical parser, documents, CSV and 120-word maximum.",
+    "checks": "Write at least four source-based checks per dataset, from documentation before generating either output. Keep checks and generation separate.",
+    "review": "Same-assistant source review, not blinded or independent. Supported, partial, omitted, contradicted or ambiguous. Quote verification alone does not establish entailment.",
+    "adaptation": "No changes to parser, selector or weights after opening test documentation. Any fixes require a future development cycle and new test data.",
+    "cost": "No models, paid APIs or external generation; only free public source downloads. Socket creation blocked during generation."
+  }
+}
