@@ -68,3 +68,7 @@ added after generation and include all failures, omissions and ambiguities.
 ## Structured parser development
 
 A separate local parser now uses physical PDF cell boundaries and explicit outcome dictionaries. See [development findings and run instructions](STRUCTURED_DEVELOPMENT.md). Its six development tables reuse the earlier test sets; these results are not a fresh holdout or evidence of beating AutoDDG. Frozen v1/v2 code and results remain unchanged.
+
+## Fact selection and unseen-study evaluation
+
+The frozen v4 selector restores useful facts on the six development tables. On two unseen studies it retains 5/10 fully supported targeted checks versus 7/10 for v3, so it is not an overall improvement on this test. Read the [complete comparison and reproduction steps](selection_v4/REPORT.md). Both conditions run locally with no paid calls.

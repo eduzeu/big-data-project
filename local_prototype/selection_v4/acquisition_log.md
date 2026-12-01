@@ -1,6 +1,6 @@
 # Unseen-study acquisition log
 
-The parser and selector were frozen in commit `75f5d5f` before opening these test documents. The two studies were chosen from the official Opportunity Insights data library after the freeze; they are separate from the eleven studies used by the original ten tables and the later six development tables. Here “unseen” refers to this project's implementation/evaluation history, not to possible model pretraining exposure.
+The parser and selector were frozen in commit `75f5d5f` before opening these test documents. The two studies were chosen from the official Opportunity Insights data library after the freeze; they are separate from the studies represented by the original ten tables and the later six development tables. Here “unseen” refers to this project's implementation/evaluation history, not to possible model pretraining exposure.
 
 The initial county Excel acquisition produced presentation labels (`Online Data Table II`, `Unnamed: ...`) rather than machine-readable variables. Inspection found title/notes rows and multi-level headers. That conversion was rejected before either description was generated. The published Stata release was substituted and converted with pandas, preserving actual variable names without hand-mapping columns. The initial acquisition hashes and dimensions remain in `initial_excel_sources.json`. No candidate was dropped after seeing generation quality.
 

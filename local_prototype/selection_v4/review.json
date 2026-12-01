@@ -1,0 +1,34 @@
+{
+  "method": "Source-based review by the same assistant that developed the selector. Checks were committed before generation; not blinded or independently rated. Only ten targeted checks are scored.",
+  "reviews": [
+    {
+      "dataset_id": "fading_dream_state",
+      "checks": [
+        {"id":"state_cohort_unit","v3":"supported","v4":"supported","reason":"Both include E1, which specifies states and birth cohorts."},
+        {"id":"absolute_mobility","v3":"supported","v4":"supported","reason":"Both include E1 and E5: probability of earning more than parents."},
+        {"id":"outcome_ages","v3":"supported","v4":"supported","reason":"E1 specifies ages 25–35 in both descriptions."},
+        {"id":"cohort_coverage","v3":"supported","v4":"supported","reason":"E1 specifies decade cohorts 1940–1980 in both descriptions."}
+      ],
+      "selected_excerpt_review": {
+        "v3":{"supported":["E5","E4","E1","E2","E3"],"other":[]},
+        "v4":{"supported":["E1","E5"],"other":[]}
+      }
+    },
+    {
+      "dataset_id": "county_causal_places",
+      "checks": [
+        {"id":"county_geography","v3":"supported","v4":"partial","reason":"Both mention counties in E1. Only v3 retains E3/E4 distinguishing 1990 and 2000 county FIPS codes.","v4_failure_stage":"selection"},
+        {"id":"exposure_effect","v3":"supported","v4":"supported","reason":"Both retain E1: income effect at age 26 of an additional childhood year in a county."},
+        {"id":"parent_conditioning","v3":"omitted","v4":"omitted","reason":"Neither conveys p25/p75 definitions or same-birth-cohort parent reference group. The source paragraph is not among extracted records; field placeholders alone are not definitions.","v4_failure_stage":"extraction"},
+        {"id":"income_concepts","v3":"partial","v4":"partial","reason":"Both retain E2, including household own-plus-spousal income at age 26, but omit the individual-income definition. The latter is not extracted.","v4_failure_stage":"extraction"},
+        {"id":"percentage_units","v3":"supported","v4":"partial","reason":"v3 retains E7 and E8: percentage gains relative to national mean and percentage-point gains. v4 retains E7 but drops E8 even though it fits in the remaining word allowance.","v4_failure_stage":"selection"},
+        {"id":"shrinkage","v3":"omitted","v4":"omitted","reason":"Neither mentions shrinkage toward permanent-resident outcome predictions. This paragraph is absent from the extracted records.","v4_failure_stage":"extraction"}
+      ],
+      "selected_excerpt_review": {
+        "v3":{"supported":["E2","E7","E8","E1","E3","E4"],"other":[]},
+        "v4":{"supported":["E1","E2","E7"],"other":[]}
+      }
+    }
+  ],
+  "interpretation": "v4 retains fewer fully supported targeted facts on these two unseen studies. Correct copied excerpts do not imply complete descriptions. No unsupported or contradicted selected claims were identified in this limited review, which does not establish an overall zero error rate."
+}

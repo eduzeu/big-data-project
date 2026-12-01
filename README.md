@@ -41,6 +41,15 @@ These new tests use a local schema-only comparator, not newly generated AutoDDG
 baselines. Do not report the manual revisions or exact-copy provenance as proof
 of automated accuracy.
 
+## Fact selection: new unseen-study test
+
+A frozen local selector was tested on two previously unused studies with the
+same parser and 120-word cap. It improves several known development descriptions
+but retains only 5/10 fully supported targeted checks on the unseen tables,
+versus 7/10 for the previous selector. This is a regression, not proof of beating
+AutoDDG. [Results, failures and free reproduction steps](local_prototype/selection_v4/REPORT.md)
+are saved on **feature/structured-codebook-parser**. No paid calls were made.
+
 ## Source-reviewed revisions without new API calls
 
 The [ten revised descriptions](revisions/manual_v1/REVISED_DESCRIPTIONS.md) and
