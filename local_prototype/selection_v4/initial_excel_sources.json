@@ -1,0 +1,60 @@
+[
+  {
+    "dataset_id": "fading_dream_state",
+    "project": "The Fading American Dream",
+    "csv_filename": "table2_state_absmob_by_cohort.csv",
+    "csv_sha256": "2f78be897f3eab2037baa44909ebe869e6d71f36861fcc08931f6ccdf33a9aef",
+    "data": {
+      "filename": "table2_state_absmob_by_cohort.xlsx",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2018/04/table2_state_absmob_by_cohort.xlsx",
+      "sha256": "e474de58d622ad97cad1110803441b94454da4763f7a76feb111137f52dc3370",
+      "bytes": 8207
+    },
+    "documentation": {
+      "filename": "Online-Table-2-Readme.pdf",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2018/04/Online-Table-2-Readme.pdf",
+      "sha256": "a4cb99812595ede1bedac739334e8f70b5210c9e7f840bfb4a430e61684340bf",
+      "bytes": 290684
+    },
+    "conversion": {
+      "sheet_index": 0,
+      "header_row": 0,
+      "index": false,
+      "versions": {
+        "pandas": "3.1.1",
+        "openpyxl": "3.1.5"
+      }
+    },
+    "rows": 246,
+    "columns": 4
+  },
+  {
+    "dataset_id": "county_causal_places",
+    "project": "The Impacts of Neighborhoods on Intergenerational Mobility",
+    "csv_filename": "online_table2-2.csv",
+    "csv_sha256": "5440b7bf6661198b4c41680899f33cc5521628695ca7ff752a525c163a25d459",
+    "data": {
+      "filename": "online_table2-2.xlsx",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2018/04/online_table2-2.xlsx",
+      "sha256": "7b0ceabb4f5a7914e34690c4d4cb8b2103e6fecb2f466aa296109df640923a8d",
+      "bytes": 919416
+    },
+    "documentation": {
+      "filename": "online_table2-2.pdf",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2018/04/online_table2-2.pdf",
+      "sha256": "7ee487cc38efc2ea45a9b804caeb661a235202578ed4506927f766a3ad312549",
+      "bytes": 45590
+    },
+    "conversion": {
+      "sheet_index": 0,
+      "header_row": 0,
+      "index": false,
+      "versions": {
+        "pandas": "3.1.1",
+        "openpyxl": "3.1.5"
+      }
+    },
+    "rows": 2884,
+    "columns": 27
+  }
+]

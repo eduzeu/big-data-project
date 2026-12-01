@@ -1,0 +1,14 @@
+[
+  {
+    "dataset_id": "fading_dream_state",
+    "study": "The Fading American Dream",
+    "data_url": "https://opportunityinsights.org/wp-content/uploads/2018/04/table2_state_absmob_by_cohort.xlsx",
+    "documentation_url": "https://opportunityinsights.org/wp-content/uploads/2018/04/Online-Table-2-Readme.pdf"
+  },
+  {
+    "dataset_id": "county_causal_places",
+    "study": "The Impacts of Neighborhoods on Intergenerational Mobility",
+    "data_url": "https://opportunityinsights.org/wp-content/uploads/2018/04/online_table2-2.dta",
+    "documentation_url": "https://opportunityinsights.org/wp-content/uploads/2018/04/online_table2-2.pdf"
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "stage": "Source-derived checks written before generating v3 or v4 outputs for the two new studies",
+  "labels": {
+    "supported": "Description conveys every required part of the check accurately.",
+    "partial": "Description conveys some required parts accurately and omits others.",
+    "omitted": "Description conveys none of the required semantic fact; a field name alone is insufficient.",
+    "contradicted": "Description makes a claim inconsistent with the source.",
+    "ambiguous": "Applicability or wording prevents a confident support decision."
+  },
+  "checks": [
+    {
+      "dataset_id": "fading_dream_state",
+      "id": "state_cohort_unit",
+      "required": "Observations concern states and child birth cohorts, rather than individual children.",
+      "source": "Online-Table-2-Readme.pdf page 1: introduction and cohort field."
+    },
+    {
+      "dataset_id": "fading_dream_state",
+      "id": "absolute_mobility",
+      "required": "Outcome is a probability that children earn more than their parents, not a percentile rank or mean earnings level.",
+      "source": "Online-Table-2-Readme.pdf page 1: introduction and cohort_mean definition."
+    },
+    {
+      "dataset_id": "fading_dream_state",
+      "id": "outcome_ages",
+      "required": "The child-versus-parent comparison is described as occurring between ages 25 and 35.",
+      "source": "Online-Table-2-Readme.pdf page 1: introduction."
+    },
+    {
+      "dataset_id": "fading_dream_state",
+      "id": "cohort_coverage",
+      "required": "Child birth cohorts are represented by decade from 1940 through 1980.",
+      "source": "Online-Table-2-Readme.pdf page 1: introduction."
+    },
+    {
+      "dataset_id": "county_causal_places",
+      "id": "county_geography",
+      "required": "County geography with separately documented 1990 and 2000 county FIPS identifiers.",
+      "source": "online_table2-2.pdf page 1: introduction and cty1990/cty2000 definitions."
+    },
+    {
+      "dataset_id": "county_causal_places",
+      "id": "exposure_effect",
+      "required": "Causal income effect at child age 26 of one additional year of childhood exposure in a county.",
+      "source": "online_table2-2.pdf page 1: first introductory paragraph."
+    },
+    {
+      "dataset_id": "county_causal_places",
+      "id": "parent_conditioning",
+      "required": "Estimates condition on parent income at the 25th and 75th percentiles of national household income among parents of children in the same birth cohort.",
+      "source": "online_table2-2.pdf page 1: p25 and p75 introductory definitions."
+    },
+    {
+      "dataset_id": "county_causal_places",
+      "id": "income_concepts",
+      "required": "Household income includes own and spousal earnings; individual income includes own earnings only; these outcomes are measured at age 26.",
+      "source": "online_table2-2.pdf page 1: kr26 and kir26 outcome definitions."
+    },
+    {
+      "dataset_id": "county_causal_places",
+      "id": "percentage_units",
+      "required": "Distinguishes pct_causal percentage income gains relative to the national mean from pct_pt_causal percentage-point gains or losses.",
+      "source": "online_table2-2.pdf page 1: the two causal field-family definitions."
+    },
+    {
+      "dataset_id": "county_causal_places",
+      "id": "shrinkage",
+      "required": "Released estimates are shrunk toward predictions based on permanent-resident outcomes.",
+      "source": "online_table2-2.pdf page 1: final introductory paragraph before Codebook."
+    }
+  ],
+  "review_limit": "Same assistant develops and reviews; targeted source consistency, no independent or blind assessment. Ten checks are not an exhaustive accuracy/completeness benchmark."
+}
