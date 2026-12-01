@@ -1,0 +1,7 @@
+{
+  "generator_sha256": "4cc460c08f652a1255d9eb50ee63a0c78707c6657d1b0b49774bbcb4725463ed",
+  "evaluation_sha256": "0437cf570e45effabf26f895a533f88fc2d660087faf015623785cddfa078fbd",
+  "stage": "Before first test generation",
+  "model_calls": 0,
+  "paid_api_calls": 0
+}

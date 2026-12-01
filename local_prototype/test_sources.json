@@ -1,0 +1,82 @@
+[
+  {
+    "dataset_id": "credit_county",
+    "project": "credit_access",
+    "data": {
+      "filename": "avg_credit_score_2020_cty.csv",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2025/07/avg_credit_score_2020_cty.csv",
+      "sha256": "7c7441f9fdffe988a94c72b078998de933a27cbe2b2fac74d30457b126d008bb",
+      "bytes": 1987602
+    },
+    "documentation": {
+      "filename": "CreditAccess_ReadMe.pdf",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2025/07/CreditAccess_ReadMe.pdf",
+      "sha256": "1ead1d40d0899f1f63fc5c321d3a979caf1295a9175c5262be3d370fc1a4b024",
+      "bytes": 50575
+    },
+    "csv_filename": "avg_credit_score_2020_cty.csv",
+    "csv_sha256": "7c7441f9fdffe988a94c72b078998de933a27cbe2b2fac74d30457b126d008bb"
+  },
+  {
+    "dataset_id": "student_loan_cz",
+    "project": "credit_access",
+    "data": {
+      "filename": "avg_student_loan_balance_2020_cz.csv",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2025/07/avg_student_loan_balance_2020_cz.csv",
+      "sha256": "23f7acccee37f4e26d229beff3953ac0d8545792527988c650fac9b7b390bb55",
+      "bytes": 618234
+    },
+    "documentation": {
+      "filename": "CreditAccess_ReadMe.pdf",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2025/07/CreditAccess_ReadMe.pdf",
+      "sha256": "1ead1d40d0899f1f63fc5c321d3a979caf1295a9175c5262be3d370fc1a4b024",
+      "bytes": 50575
+    },
+    "csv_filename": "avg_student_loan_balance_2020_cz.csv",
+    "csv_sha256": "23f7acccee37f4e26d229beff3953ac0d8545792527988c650fac9b7b390bb55"
+  },
+  {
+    "dataset_id": "selective_colleges",
+    "project": "selective_admissions",
+    "data": {
+      "filename": "CollegeAdmissions_Data.csv",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2023/07/CollegeAdmissions_Data.csv",
+      "sha256": "b1d33fdddbd8342104709ea567a557218d9001c570e2c3834cccf60478c9c53f",
+      "bytes": 1122338
+    },
+    "documentation": {
+      "filename": "CollegeAdmissions_Codebook.pdf",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2023/07/CollegeAdmissions_Codebook.pdf",
+      "sha256": "ba60dbb0f561c420da461c4b20c743ab84e5af8f9bf05f117028ed23955cba13",
+      "bytes": 51857
+    },
+    "csv_filename": "CollegeAdmissions_Data.csv",
+    "csv_sha256": "b1d33fdddbd8342104709ea567a557218d9001c570e2c3834cccf60478c9c53f"
+  },
+  {
+    "dataset_id": "gender_childhood_cz",
+    "project": "childhood_gender_gaps",
+    "data": {
+      "filename": "gender_cz.xls",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2018/04/gender_cz.xls",
+      "sha256": "74280e61fe22aac9501c948879ce2bb7f6cf04ef4ee219ddfc0c48aee622f475",
+      "bytes": 1582080
+    },
+    "documentation": {
+      "filename": "gender_cz_readme.pdf",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2018/04/gender_cz_readme.pdf",
+      "sha256": "87c45915d05465baa473743da0537cedaccf3a37952109baa56008f8071fb338",
+      "bytes": 232572
+    },
+    "conversion": {
+      "method": "pandas.read_excel, first worksheet, first row as header, no row filtering; to_csv(index=False)",
+      "pandas_version": "3.1.1",
+      "xlrd_version": "2.0.2",
+      "sheet": "gender_cz.csv",
+      "csv_filename": "gender_cz.csv",
+      "csv_sha256": "2cdc6027614d2035d4162faeb187c9010b3e183c1c2f686b1e25f28493e9fc91"
+    },
+    "csv_filename": "gender_cz.csv",
+    "csv_sha256": "2cdc6027614d2035d4162faeb187c9010b3e183c1c2f686b1e25f28493e9fc91"
+  }
+]
