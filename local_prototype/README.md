@@ -64,3 +64,7 @@ judgments in `review.json`. It does not decide factual truth by matching strings
 The pre-generation target definitions and their exact source excerpts are stored
 in `evaluation_plan.json` and `evaluation_plan_v2.json`. Assessment labels were
 added after generation and include all failures, omissions and ambiguities.
+
+## Structured parser development
+
+A separate local parser now uses physical PDF cell boundaries and explicit outcome dictionaries. See [development findings and run instructions](STRUCTURED_DEVELOPMENT.md). Its six development tables reuse the earlier test sets; these results are not a fresh holdout or evidence of beating AutoDDG. Frozen v1/v2 code and results remain unchanged.

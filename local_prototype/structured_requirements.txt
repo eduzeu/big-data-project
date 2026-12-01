@@ -1,0 +1,6 @@
+# Frozen earlier parsers depend on pypdf; the new parser adds pdfplumber.
+pypdf==6.21.4
+pdfplumber==0.11.8
+pdfminer.six==20251107
+pandas==3.1.1
+xlrd==2.0.2
