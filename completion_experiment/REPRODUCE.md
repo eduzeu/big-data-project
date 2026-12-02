@@ -4,12 +4,16 @@ Run commands from the repository root. The final local experiment, the small-mod
 
 ## Saved-output evaluation
 
+Use the `feature/local-rag-completion` branch (or its pinned commit), not the older default branch. The summaries and figures below reuse saved generations and do not run a model or make paid calls.
+
 Install the pinned dependencies in a fresh Python 3.11 environment (a compatible PyTorch build may be needed on another platform):
 
 ```bash
 python -m pip install -r completion_experiment/requirements.txt
 python -m unittest test_completion_experiment test_prepare_grounded_rag
 python summarize_rag_audit.py
+python summarize_completion.py
+python build_completion_artifacts.py
 ```
 
 `rag_evaluation/annotations.json` and `source_targets.json` contain the source ratings and evidence for the original 60 descriptions. The summary script validates identities and recomputes fixed labels; it does not independently judge their truth. Supplying `--source-root /path/to/data/validation_sources` additionally verifies source PDF hashes and all quotation/page matches. The source acquisition mappings are in `experiments/data_validation.json` and `papers/manifest.json`.

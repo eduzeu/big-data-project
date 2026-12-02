@@ -20,6 +20,9 @@ evidence, two have downstream-only code, and two Atlas packages were not acquire
 Adding code on the same six eligible tables **regresses** support (17/24 → 13/24).
 The complete per-variable-lineage proposal is therefore explicitly narrowed.
 
+See the [guidelines/readiness check](completion_experiment/GUIDELINES_CHECK.md)
+for verified requirements and remaining authoring tasks.
+
 Start with the [writing packet](completion_experiment/WRITING_PACKET.md),
 [proposal alignment](completion_experiment/PROPOSAL_ALIGNMENT.md),
 [all final output ratings](completion_experiment/SOURCE_REVIEW.md), and
