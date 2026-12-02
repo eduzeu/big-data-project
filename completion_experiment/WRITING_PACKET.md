@@ -1,6 +1,6 @@
 # Paper and slides preparation packet
 
-The technical study and saved-output evaluation are complete within the documented scope. Start with `REPORT.md`, not earlier extractive/manual-retention experiments. Keep the original and local model experiments separate.
+The technical study and saved-output evaluation are complete within the documented scope. The updated six-page manuscript is in ../report/ (Word, PDF and Markdown); individual contributions remain deferred by the user. Start with `REPORT.md`, not earlier extractive/manual-retention experiments. Keep the original and local model experiments separate.
 
 ## Research question
 
@@ -55,4 +55,4 @@ Problem and question → pipeline → experimental controls → codebook result 
 
 ## Remaining author work
 
-Write the paper and slides around these results; verify references and confirm real team contributions. Do not attribute the assistant's source ratings to a student or claim independent human review. If the team later obtains Atlas code or independent ratings, treat them as a new documented addition rather than retroactively rewriting this experiment's provenance.
+The paper has been updated around these results. Finalize verified team contributions when the user is ready, review the manuscript, and build the slides. Do not attribute the assistant's source ratings to a student or claim independent human review. If the team later obtains Atlas code or independent ratings, treat them as a new documented addition rather than retroactively rewriting this experiment's provenance.

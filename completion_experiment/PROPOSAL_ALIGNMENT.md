@@ -14,7 +14,7 @@ This study follows the selected Project 2 direction: enrich AutoDDG with scienti
 | Hosted LLM judge | No fresh hosted judge calls | Replaced by transparent source-based assistant ratings to respect no-paid-call constraint |
 | Improved codebook condition | Actual local generation on ten tables, semantic-removal ablation and six-table code test | Completed; previous preparation-only status superseded |
 | Reproducibility | Pinned models/environment, immutable inputs and outputs, hashes, source excerpts, fixed labels, summary/replay scripts, checks and paper-ready tables/figures | Completed for saved-output evaluation and local replay; external source access/hardware limits documented |
-| Paper and slides | Results packet, figures, tables, examples, claims/limitations and method notes | Ready to write; final paper/slides not produced in this task |
+| Paper and slides | Results packet, figures, tables, examples, claims/limitations and method notes | Paper updated in ../report/ with final results; contribution credits pending; slides still need updating |
 
 ## Claims the paper may make
 

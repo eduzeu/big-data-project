@@ -18,8 +18,8 @@ Reviewed against the official Project 2 description and Fall 2026 guidelines sup
 | Recover construction using replication code | REPLICATION_FINDINGS.md; source/lineage catalogs; six-table ablation | Partially meets original breadth; full per-variable lineage remains unmet |
 | Reproducible results and GitHub instructions | REPRODUCE.md; pinned dependencies/model; saved requests/outputs/labels; replay scripts; verification records | Saved-output replay verified from a clean file export using the existing environment; fresh environment/model replay not newly tested here |
 | Three-person team and actual contributions | Team proposal records three members | Actual contribution statement still needs author confirmation; do not turn assigned roles into invented completed work |
-| Research-paper format | Existing report draft exists | Final report still needs updating/verification against the latest results |
-| Introduction, problem formulation, related work, methods/design, results, cited references | WRITING_PACKET.md supplies the plan and evidence | These are the suggested outline; final prose/citations remain authoring work |
+| Research-paper format | Existing report draft exists | Updated six-page manuscript verified with latest results; contribution credits remain deferred |
+| Introduction, problem formulation, related work, methods/design, results, cited references | WRITING_PACKET.md supplies the plan and evidence | Covered in the updated manuscript, including numbered references and source checks |
 | LaTeX/ACM format | Guideline recommends but does not require it | Optional in the official guidelines; user's two-column preference should be followed in final authoring |
 | GitHub link in report | https://github.com/eduzeu/big-data-project/tree/feature/local-rag-completion | Include the feature branch/pinned commit so readers see the actual results |
 | Presentation covers problem, approach, findings and limitations | WRITING_PACKET.md; figures and tables | Materials ready; final presentation still needs updating |
@@ -49,7 +49,7 @@ See readiness_verification.json for the clean-export receipt. The full earlier s
 
 ## Readiness conclusion
 
-The repository has the technical evidence and assets needed to write the final report and slides. It is **not yet certified submission-ready**: the final documents, citations, actual team contributions and presentation requirements must be completed/checked during authoring. The project's chosen direction is met; the original full-lineage promise is a documented scope limit, not a completed feature.
+The repository has the technical evidence and assets needed to write the final report and slides. It is **not yet certified submission-ready**: actual team contributions remain deferred and the presentation requirements still need final authoring/checks. The six-page paper and its numbered citations are updated and visually verified. The project's chosen direction is met; the original full-lineage promise is a documented scope limit, not a completed feature.
 
 ## What a codebook is
 

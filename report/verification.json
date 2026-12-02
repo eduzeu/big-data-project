@@ -1,0 +1,16 @@
+{
+  "pages": 6,
+  "two_column_body": true,
+  "all_explicit_text_colors_black": true,
+  "tables": 5,
+  "figures": 1,
+  "numbered_references": 17,
+  "all_references_cited": true,
+  "every_page_visually_inspected": true,
+  "contributions": "deferred by user; explicitly pending",
+  "source_result_hashes_checked_by_builder": true,
+  "paid_calls": 0,
+  "docx_sha256": "b067acc6f2451857184939c74797d2db1c393433b05d47f867451a24c86ca0c6",
+  "pdf_sha256": "524ca39ad821392a3532462128083abcc6ba54d7758d3cfb260814fb833146c0",
+  "pdf_text_color_check": "OOXML and visual inspection only"
+}

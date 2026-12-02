@@ -67,9 +67,8 @@ model, semantic profile, temperature and target word count fixed. Eight question
 per dataset drive paper retrieval. Three repeats give 60 primary descriptions,
 plus six script-assisted descriptions on two tables and ten question calls.
 Static script evidence has been extracted from 118 official .do/.ado files,
-but no Stata analysis has been executed. The paper and slides still need the
-completed matched results incorporated. Individual team credits and the final
-submission deadline still need confirmation. See [submission checklist](SUBMISSION_CHECKLIST.md).
+but no Stata analysis has been executed. The paper is updated with the completed experiments; the slides still need the
+completed matched results incorporated. Individual team credits remain deferred for confirmation. See [submission checklist](SUBMISSION_CHECKLIST.md).
 
 ## Free local prototype and new-table tests
 
@@ -130,6 +129,7 @@ metrics without the private Drive folder or the original full CSV files.
 - [Recorded timing and token coverage](evaluation/efficiency_results.json)
 - [Scientific manuscript](report/PROJECT_REPORT.md)
 - [Editable Word manuscript](report/Dataset_Description_Project_Report.docx)
+- [PDF manuscript](report/Dataset_Description_Project_Report.pdf)
 - [Presentation PDF](presentation/Project_Presentation.pdf)
 
 These references and queries were created during development with AI assistance.

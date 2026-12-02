@@ -1,58 +1,33 @@
-# Project write-up
+# Updated scientific paper
 
-[Read the report](PROJECT_REPORT.md) or open
-[the editable Word version](Dataset_Description_Project_Report.docx).
-The Word report is five pages in a two-column conference-style layout, uses
-black text, and has no personal name or completion date. It covers the research question, ten datasets, three conditions,
-retrieval and review methods, evaluation, results, limitations, and references.
+The paper incorporates the completed original-model experiment and the final local source-grounding study:
 
-The results describe a focused development comparison. Codebook agreement in the
-documented condition is source consistency because the codebooks were generation
-inputs. The report includes the remaining median-income ambiguity and missing
-highly cited inventor definition. A course-requirements review identified remaining proposal components. Related work, problem formulation, the team
-repository link, discovery results and similarity metrics are now included.
-The matched API experiment has now completed; see
-[evaluation results](../evaluation/MATCHED_EXPERIMENT_REPORT.md). This manuscript
-still describes it as prepared and needs those results incorporated. Verified
-individual contribution credits remain pending. This is a development
-draft, not a submission-ready final report. The layout is not an official ACM template.
+- [Editable Word manuscript](Dataset_Description_Project_Report.docx)
+- [PDF manuscript](Dataset_Description_Project_Report.pdf)
+- [Markdown text](PROJECT_REPORT.md)
 
-## Recompute the evaluation
+The verified rendering is six pages, with a full-width title and a native flowing two-column body, Times New Roman, black text and black reference hyperlinks. It contains five result/source tables, one grayscale scientific figure and 17 numbered references. The layout is conference-style, not an official ACM template; the course guidelines recommend but do not require that template.
 
-Run from the project root with the preserved local results in place:
+## Content and findings
 
-```bash
-python evaluate_outputs.py \
-  --baseline-root results/dataset_validation \
-  --results-root results/description_accuracy \
-  --fresh-root results/step3-verification \
-  --output results/paired_evaluation
-```
+The original AutoDDG matched comparison includes 60 primary descriptions: support 13/120 → 19/120 but contradictions 19/120 → 24/120 with paper context. The separate local study includes 46 descriptions: paper → codebook support 7/40 → 22/40 and contradictions 10/40 → 2/40. Semantic removal has mixed effects; static code regresses on the same six eligible tables (17/24 → 13/24 supported). The paper keeps the two models separate and documents assistant ratings, known-case evaluation, residual errors and limited code lineage.
 
-This uses saved outputs and annotations and makes no generation API calls.
-Raw run artifacts and downloaded source documents remain local; they are not
-included in the public repository.
+The selected Opportunity Insights external-information direction is explicit. Earlier extraction, review and fact-retention prototypes are described as exploratory and excluded from the main scores. The historical six secondary script generations are not pooled with the 60 primary outputs. Source limitations and reproducibility conditions remain explicit.
 
-## Rebuild the Word report
+**Individual contribution credits remain pending at the user's request.** The paper states this rather than inventing completed assignments. Add verified member-by-member contributions before submission. Slides are a separate artifact and have not been updated by this manuscript task.
 
-Use a Python environment with the dependencies in `report/requirements.txt`:
+## Rebuild
+
+From the repository root, in a Python environment with the dependencies below:
 
 ```bash
 python -m pip install -r report/requirements.txt
+python report/build_figure.py
 python report/build_report.py
 ```
 
-`content.json` holds the report prose. Tables are populated from
-`evaluation/comparison.json`. The builder checks the evaluation checksum and
-stops if the results have changed, so the narrative must be reviewed before it
-can be rebuilt against a different evaluation. The generated Markdown and Word
-versions share the same prose and tables. Recheck pagination after layout edits.
+The builder reads `content.json` and populates tables directly from the original/local summaries and validated inventory. It checks all saved result hashes before writing. If results change, review the prose and update the expected hashes deliberately. `PROJECT_REPORT.md` and the Word version share the same content and tables.
 
-## Evidence behind the report
+The supplied PDF was exported using the bundled LibreOffice renderer and checked page by page. A fresh Word/LibreOffice PDF export should be inspected again because font substitution or pagination may differ on another machine. Render images are internal, not required for reproducing the manuscript text. `verification.json` records the checked output hashes, native two-column setting, black text, table/figure counts and reference checks.
 
-- `evaluation/rubric.json` defines the 40 targeted checks.
-- `evaluation/annotations.json` contains the Codex-assisted judgments and rationales.
-- `evaluation/comparison.json` records selected outputs and provenance.
-- `papers/manifest.json` identifies the paper versions and dataset mappings.
-- `papers/reviewed_descriptions/` contains corrected reference text, kept separate
-  from generated results and model-performance counts.
+See `../completion_experiment/REPRODUCE.md` for result reproduction; rebuilding the paper does not generate new descriptions or call a paid model.
