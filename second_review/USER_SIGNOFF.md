@@ -1,22 +1,16 @@
 # Your review sign-off
 
-Current status: **Pending confirmation.**
+Current status: **Report review confirmed by the user on December 2, 2026.**
 
-The assistant's source check is complete. No review is currently attributed to you, and no independent human review is marked completed.
+The user confirmed “yeah just did” after receiving the review report and sign-off links. This records review of the report/summary and recommendations. The exact scope of additional source checks was not specified.
 
-After reading/checking the material, record only the scope you actually completed:
+- [x] Report/summary review confirmed.
+- [ ] Full original-versus-draft case review — not separately confirmed.
+- [ ] Source PDF findings rechecked — not separately confirmed.
+- [ ] CSV observations/statistics rechecked — not separately confirmed.
 
-- [ ] I read the summary and recommendations.
-- [ ] I reviewed the original-versus-draft case descriptions.
-- [ ] I checked the cited findings against the source PDFs.
-- [ ] I checked the relevant CSV observations/statistics.
+Unconfirmed means the scope has not been recorded; it does not assert that the work was not performed. This confirmation is not recorded as an independent source-verification result, and it does not imply acceptance of every annotation.
 
-Cases/source pages checked:
+[Confirmation record](USER_CONFIRMATION.json) · [Original pending sign-off snapshot](signoff_history/initial_pending.md)
 
-Corrections or disagreements:
-
-Findings I accept:
-
-Review confirmation:
-
-A summary-only confirmation should not be described as an independent source verification. Save any completed sign-off as a new confirmation record so the original assistant review and pending status remain traceable.
+The earlier assistant annotations and validation files retain their original pending-status snapshot. This separate confirmation updates the review history without rewriting those evaluated artifacts.
