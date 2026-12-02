@@ -1,0 +1,21 @@
+{
+  "dataset_id": "college_access_mobility",
+  "condition": "codebook",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 10653,
+  "output_tokens": 320,
+  "hit_token_limit": true,
+  "seconds": 9.392777666998882,
+  "words": 181,
+  "request_sha256": "dd51b48d9ad732d120d4927f9feec68cb0217c9f002a6affecf733a1628db36b",
+  "description_sha256": "245e2bf4dd893c5b4390acb5e46cdb3826e4bbd353b11728c1d9c2b6e39e9b6f",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 320
+}

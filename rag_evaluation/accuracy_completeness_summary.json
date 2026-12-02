@@ -1,0 +1,633 @@
+{
+  "scope": "Four fixed semantic targets per description; 120 target opportunities per condition. Not exhaustive claim precision or independent human evaluation.",
+  "rater": "Codex assistant source-based assessment; not independent human review",
+  "counts": {
+    "csv": {
+      "supported": 13,
+      "incorrect": 19,
+      "omitted": 55,
+      "partial": 32,
+      "ambiguous": 1
+    },
+    "paper": {
+      "supported": 19,
+      "incorrect": 24,
+      "omitted": 47,
+      "ambiguous": 2,
+      "partial": 28
+    }
+  },
+  "paired_description_coverage": {
+    "same_fully_supported": 24,
+    "more_fully_supported": 6
+  },
+  "target_transitions": {
+    "supported -> supported": 13,
+    "incorrect -> incorrect": 16,
+    "omitted -> omitted": 44,
+    "omitted -> incorrect": 6,
+    "incorrect -> ambiguous": 2,
+    "partial -> incorrect": 2,
+    "partial -> supported": 6,
+    "partial -> omitted": 1,
+    "partial -> partial": 23,
+    "omitted -> partial": 5,
+    "ambiguous -> omitted": 1,
+    "incorrect -> omitted": 1
+  },
+  "per_dataset": [
+    {
+      "dataset_id": "inventors_college",
+      "csv": {
+        "supported": 3,
+        "incorrect": 3,
+        "omitted": 6
+      },
+      "paper": {
+        "supported": 3,
+        "incorrect": 3,
+        "omitted": 6
+      }
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "csv": {
+        "incorrect": 5,
+        "omitted": 7
+      },
+      "paper": {
+        "incorrect": 7,
+        "omitted": 3,
+        "ambiguous": 2
+      }
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "csv": {
+        "partial": 6,
+        "omitted": 4,
+        "incorrect": 1,
+        "supported": 1
+      },
+      "paper": {
+        "incorrect": 3,
+        "supported": 3,
+        "omitted": 5,
+        "partial": 1
+      }
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "csv": {
+        "partial": 9,
+        "omitted": 3
+      },
+      "paper": {
+        "partial": 6,
+        "omitted": 3,
+        "supported": 3
+      }
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "csv": {
+        "partial": 6,
+        "omitted": 6
+      },
+      "paper": {
+        "partial": 6,
+        "omitted": 6
+      }
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "csv": {
+        "incorrect": 6,
+        "partial": 3,
+        "omitted": 3
+      },
+      "paper": {
+        "incorrect": 8,
+        "partial": 3,
+        "omitted": 1
+      }
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "csv": {
+        "omitted": 9,
+        "partial": 3
+      },
+      "paper": {
+        "omitted": 7,
+        "partial": 4,
+        "supported": 1
+      }
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "csv": {
+        "incorrect": 3,
+        "omitted": 5,
+        "supported": 3,
+        "ambiguous": 1
+      },
+      "paper": {
+        "incorrect": 3,
+        "partial": 2,
+        "omitted": 4,
+        "supported": 3
+      }
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "csv": {
+        "supported": 3,
+        "omitted": 5,
+        "partial": 3,
+        "incorrect": 1
+      },
+      "paper": {
+        "supported": 3,
+        "omitted": 6,
+        "partial": 3
+      }
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "csv": {
+        "supported": 3,
+        "omitted": 7,
+        "partial": 2
+      },
+      "paper": {
+        "supported": 3,
+        "omitted": 6,
+        "partial": 3
+      }
+    }
+  ],
+  "per_repeat": {
+    "1": {
+      "csv": {
+        "supported": 4,
+        "incorrect": 6,
+        "omitted": 19,
+        "partial": 11
+      },
+      "paper": {
+        "supported": 6,
+        "incorrect": 8,
+        "omitted": 16,
+        "ambiguous": 1,
+        "partial": 9
+      }
+    },
+    "2": {
+      "csv": {
+        "supported": 4,
+        "incorrect": 7,
+        "omitted": 17,
+        "partial": 12
+      },
+      "paper": {
+        "supported": 6,
+        "incorrect": 7,
+        "omitted": 16,
+        "ambiguous": 1,
+        "partial": 10
+      }
+    },
+    "3": {
+      "csv": {
+        "supported": 5,
+        "incorrect": 6,
+        "omitted": 19,
+        "partial": 9,
+        "ambiguous": 1
+      },
+      "paper": {
+        "supported": 7,
+        "incorrect": 9,
+        "omitted": 15,
+        "partial": 9
+      }
+    }
+  },
+  "source_quote_checks": [
+    {
+      "target_id": "inventors_college:1",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "inventors_college:1",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "inventors_college:2",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "inventors_college:2",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "inventors_college:3",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "inventors_college:3",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "inventors_college:4",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "inventors_college:4",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "inventors_childhood_cz:1",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "inventors_childhood_cz:1",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "inventors_childhood_cz:2",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "inventors_childhood_cz:2",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "inventors_childhood_cz:2",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "inventors_childhood_cz:3",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "inventors_childhood_cz:3",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "inventors_childhood_cz:4",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "atlas_county_covariates:1",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "atlas_county_covariates:2",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "atlas_county_covariates:2",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "atlas_county_covariates:2",
+      "page": 3,
+      "quote_verified": true
+    },
+    {
+      "target_id": "atlas_county_covariates:3",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "atlas_county_covariates:3",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "atlas_county_covariates:3",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "atlas_county_covariates:4",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "atlas_county_outcomes:1",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "atlas_county_outcomes:1",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "atlas_county_outcomes:2",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "atlas_county_outcomes:3",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "atlas_county_outcomes:3",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "atlas_county_outcomes:3",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "atlas_county_outcomes:4",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "atlas_county_outcomes:4",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "atlas_county_outcomes:4",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "life_national_mortality:1",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "life_national_mortality:2",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "life_national_mortality:2",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "life_national_mortality:3",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "life_national_mortality:3",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "life_national_mortality:4",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "life_national_mortality:4",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "life_county_expectancy:1",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "life_county_expectancy:1",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "life_county_expectancy:1",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "life_county_expectancy:2",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "life_county_expectancy:3",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "life_county_expectancy:3",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "life_county_expectancy:4",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "life_county_expectancy:4",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_national_statistics:1",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_national_statistics:1",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_national_statistics:2",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_national_statistics:2",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_national_statistics:3",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_national_statistics:3",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_national_statistics:4",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_national_statistics:4",
+      "page": 3,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_national_statistics:4",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_national_statistics:4",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_national_statistics:4",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_cz_income:1",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_cz_income:1",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_cz_income:2",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_cz_income:2",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_cz_income:3",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_cz_income:3",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_cz_income:4",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_cz_income:4",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "race_cz_income:4",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "college_access_mobility:1",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "college_access_mobility:1",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "college_access_mobility:1",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "college_access_mobility:2",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "college_access_mobility:3",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "college_access_mobility:3",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "college_access_mobility:4",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "college_access_mobility:4",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "college_characteristics:1",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "college_characteristics:1",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "target_id": "college_characteristics:2",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "college_characteristics:2",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "college_characteristics:3",
+      "page": 2,
+      "quote_verified": true
+    },
+    {
+      "target_id": "college_characteristics:4",
+      "page": 2,
+      "quote_verified": true
+    }
+  ],
+  "input_sha256": {
+    "rag_evaluation/annotations.json": "a2a02e0a08a992499f406d81e31d0f1f39b04eb8f87b0cb70981d1731441eb24",
+    "rag_evaluation/source_targets.json": "3b4d7cc8401d15911ccaf0ae5fd6796de5f6935608f050b4175a45d3e242a82b"
+  }
+}

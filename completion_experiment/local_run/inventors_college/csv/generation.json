@@ -1,0 +1,21 @@
+{
+  "dataset_id": "inventors_college",
+  "condition": "csv",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 3134,
+  "output_tokens": 233,
+  "hit_token_limit": false,
+  "seconds": 6.632855666997784,
+  "words": 122,
+  "request_sha256": "300b14bea945b46af6abf85914f5be9050a419e3728dc2087aaf5208803dd0ea",
+  "description_sha256": "ae0f697cff4fab3c1c94064c6404b107b12463f7906dbd1c7b60726e671ef2cb",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 320
+}

@@ -1,0 +1,21 @@
+{
+  "dataset_id": "inventors_childhood_cz",
+  "condition": "codebook_code",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 31731,
+  "output_tokens": 122,
+  "hit_token_limit": false,
+  "seconds": 24.590582915996492,
+  "words": 97,
+  "request_sha256": "e358fd1855c7cdd4f44f4b90001b8c6a78912a54b0a079f7dbe8746232cb0a13",
+  "description_sha256": "91ef686845cc88c24da7c97a809ff9f94092e97d59dfe30124dee2bb2d0e77b4",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 512
+}

@@ -1,0 +1,21 @@
+{
+  "dataset_id": "inventors_childhood_cz",
+  "condition": "paper",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 31016,
+  "output_tokens": 116,
+  "hit_token_limit": false,
+  "seconds": 30.777410582999437,
+  "words": 99,
+  "request_sha256": "558830f49cee2ee7dc56b1676ab670b8fd164466393f6a2fc348d9c61b924563",
+  "description_sha256": "ba2f0bb6d9d41a459ecd20be1c3b8e88fcc062c8452ae0b9cb01ba6bdbacb54d",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 512
+}

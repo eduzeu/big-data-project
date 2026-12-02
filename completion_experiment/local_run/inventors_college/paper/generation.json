@@ -1,0 +1,21 @@
+{
+  "dataset_id": "inventors_college",
+  "condition": "paper",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 7999,
+  "output_tokens": 320,
+  "hit_token_limit": true,
+  "seconds": 8.390783999999258,
+  "words": 154,
+  "request_sha256": "e3883d4746cbea28bd1b603e87bc26e700a7bb9054c7860f28f71b8c5a5ae24d",
+  "description_sha256": "fe99a5fb416c60f596657d0a1234024d19158787155fca4758e95e2b0ac86c57",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 320
+}

@@ -1,0 +1,21 @@
+{
+  "dataset_id": "atlas_county_outcomes",
+  "condition": "csv",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 16752,
+  "output_tokens": 263,
+  "hit_token_limit": false,
+  "seconds": 19.527902333000384,
+  "words": 142,
+  "request_sha256": "c32544bed40584b52f5c9ec38a5cda579407eefd59ccf60da0e0edcd486de559",
+  "description_sha256": "0ca8cab6b705d5d1028b9bc5b5e99f209267fef8664ae7b4d56dff8e832d13b0",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 512
+}

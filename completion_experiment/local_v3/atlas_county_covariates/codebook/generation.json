@@ -1,0 +1,21 @@
+{
+  "dataset_id": "atlas_county_covariates",
+  "condition": "codebook",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 15783,
+  "output_tokens": 168,
+  "hit_token_limit": false,
+  "seconds": 13.911351499999,
+  "words": 112,
+  "request_sha256": "527d46b64ff2b101ad1ed8fa20b903f815e2b7849d8a078ddfa784d3d2c7916c",
+  "description_sha256": "63b5dd8b5afaa982ca3dddb1b2365a3ab28033b4bbe6f3fabab4e563e8ef24a8",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 512
+}

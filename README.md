@@ -3,7 +3,45 @@
 This project extends [AutoDDG](https://arxiv.org/abs/2502.01050) with evidence from
 research papers and table documentation. It uses ten Opportunity Insights tables
 associated with five research projects. Code and results for the current work
-are on **feature/final-project-completion**.
+are on several feature branches; the final follow-up is on **feature/local-rag-completion**.
+
+## Final local source-grounding study
+
+The [completed experiment](completion_experiment/REPORT.md) includes **46 actual
+local generations**, source-based accuracy/completeness ratings, semantic-profile
+and static-code ablations, reproduction scripts, tables and figures. No new paid
+calls were made. In the same local model, adding codebooks changes fully supported
+targets **7/40 → 22/40** and incorrect targets **10/40 → 2/40** versus paper-only.
+These are selected semantic targets on known tables, not overall factual accuracy
+or an independently reviewed benchmark. Additional errors remain.
+
+Static code was audited across ten table cases: six have construction/assembly
+evidence, two have downstream-only code, and two Atlas packages were not acquired.
+Adding code on the same six eligible tables **regresses** support (17/24 → 13/24).
+The complete per-variable-lineage proposal is therefore explicitly narrowed.
+
+Start with the [writing packet](completion_experiment/WRITING_PACKET.md),
+[proposal alignment](completion_experiment/PROPOSAL_ALIGNMENT.md),
+[all final output ratings](completion_experiment/SOURCE_REVIEW.md), and
+[reproduction instructions](completion_experiment/REPRODUCE.md).
+This local Qwen experiment is separate from the original AutoDDG model below.
+
+## Matched RAG accuracy and completeness comparison
+
+The [completed source-based evaluation](rag_evaluation/REPORT.md) assesses all
+60 saved automatic descriptions (10 tables × 2 conditions × 3 repeats), separately
+from reviewed revisions and older unmatched experiments. Fully supported semantic
+targets increase from **13/120 to 19/120**, but incorrect targets also increase
+from **19/120 to 24/120**. This is a small targeted coverage gain, **not demonstrated
+factual accuracy improvement**. Labels are assistant source judgments, not an
+independent human evaluation. No new paid calls were made.
+
+See the [paired review](rag_evaluation/TARGET_REVIEW.md),
+[annotations](rag_evaluation/annotations.json),
+[source evidence](rag_evaluation/source_targets.json), and
+[reproduction instructions](rag_evaluation/REPORT.md#reproduction-and-limits).
+The historical results below are different experiments and should not be pooled
+with this matched comparison.
 
 ## Current results and status
 

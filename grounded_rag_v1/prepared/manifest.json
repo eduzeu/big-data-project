@@ -1,0 +1,68 @@
+{
+  "condition": "paper_plus_table_documentation_v1",
+  "new_paid_calls": 0,
+  "generated_descriptions": 0,
+  "source_policy": "Table documentation defines fields; papers contextual only; unverified LLM semantics excluded.",
+  "datasets": [
+    {
+      "dataset_id": "inventors_college",
+      "all_documentation_pages_retained": true,
+      "documentation_words": 531,
+      "evidence_sha256": "f49d74c07f071c7dbec6be7f6f87009b9c2793a8858148fad938564a9927cdf4"
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "all_documentation_pages_retained": true,
+      "documentation_words": 709,
+      "evidence_sha256": "39d36d4b7acb473aa5f323068fe0c550ea104b4c5e464ab617e01ce3dc09aaad"
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "all_documentation_pages_retained": true,
+      "documentation_words": 725,
+      "evidence_sha256": "9079c621fcf5b8868bd298518d3cecaf08223b7c428488a056efbcab3ab06134"
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "all_documentation_pages_retained": true,
+      "documentation_words": 524,
+      "evidence_sha256": "e96128e33d48cb507aa5ec3e859b7156ce90b8060d0aa34e9d4e41194c8a94df"
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "all_documentation_pages_retained": true,
+      "documentation_words": 134,
+      "evidence_sha256": "adb6e3dbf19127681a46ead9d829fbdc72ba93eb51b14b49be5e1d24243d8604"
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "all_documentation_pages_retained": true,
+      "documentation_words": 252,
+      "evidence_sha256": "dcf74a28d0dc2d74f5be48ec5fd39107491b8d1cfff2715671f24f6efd4d4c5f"
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "all_documentation_pages_retained": true,
+      "documentation_words": 834,
+      "evidence_sha256": "7e5643df72e880274ca37abb58001dcdd3b7226d6ca40e292bdf2df2fa4e135c"
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "all_documentation_pages_retained": true,
+      "documentation_words": 515,
+      "evidence_sha256": "273aba8337eff925fc0ade1b59fe0680b0897286c0d60d63e7771b3c667d89f1"
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "all_documentation_pages_retained": true,
+      "documentation_words": 570,
+      "evidence_sha256": "7d60137b127c1377ec743835f7afca7985da72826a435cec8069084cfddc8f2b"
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "all_documentation_pages_retained": true,
+      "documentation_words": 608,
+      "evidence_sha256": "dd96050d1f8ed71228628cdca3f217a74c49d3cc43cad94d72c0d1df36b1cc34"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "replication_audit_rebuilt_identically": true,
+  "lexical_lineage_rebuilt_identically": true,
+  "original_source_quotes_verified": 82,
+  "final_generations_hash_verified": 46,
+  "source_judgments": 184,
+  "tests_passed": 125,
+  "new_paid_calls": 0,
+  "independent_human_review": false,
+  "scope": "Software/provenance checks do not verify semantic truth of assistant annotations."
+}

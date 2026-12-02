@@ -1,0 +1,307 @@
+{
+  "scope": "Similarity to assistant-reviewed source-derived prose; not factuality or an independent gold reference. Documentation-assisted conditions see sources that informed these references.",
+  "per_dataset": [
+    {
+      "dataset_id": "inventors_college",
+      "condition": "csv",
+      "rouge1_f1": 0.3168316831683168,
+      "rouge2_f1": 0.049999999999999996,
+      "rougeL_f1": 0.17821782178217824
+    },
+    {
+      "dataset_id": "inventors_college",
+      "condition": "paper",
+      "rouge1_f1": 0.3282051282051282,
+      "rouge2_f1": 0.05181347150259068,
+      "rougeL_f1": 0.14358974358974358
+    },
+    {
+      "dataset_id": "inventors_college",
+      "condition": "codebook",
+      "rouge1_f1": 0.49193548387096775,
+      "rouge2_f1": 0.13821138211382114,
+      "rougeL_f1": 0.22580645161290325
+    },
+    {
+      "dataset_id": "inventors_college",
+      "condition": "codebook_nosem",
+      "rouge1_f1": 0.5821596244131455,
+      "rouge2_f1": 0.17061611374407581,
+      "rougeL_f1": 0.27230046948356806
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "condition": "csv",
+      "rouge1_f1": 0.16037735849056603,
+      "rouge2_f1": 0.0380952380952381,
+      "rougeL_f1": 0.1132075471698113
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "condition": "paper",
+      "rouge1_f1": 0.3139013452914798,
+      "rouge2_f1": 0.06334841628959276,
+      "rougeL_f1": 0.16143497757847536
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "condition": "codebook",
+      "rouge1_f1": 0.3451327433628318,
+      "rouge2_f1": 0.08035714285714285,
+      "rougeL_f1": 0.18584070796460175
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "condition": "codebook_nosem",
+      "rouge1_f1": 0.3,
+      "rouge2_f1": 0.08080808080808081,
+      "rougeL_f1": 0.17
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "condition": "csv",
+      "rouge1_f1": 0.3374485596707819,
+      "rouge2_f1": 0.08298755186721991,
+      "rougeL_f1": 0.205761316872428
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "condition": "paper",
+      "rouge1_f1": 0.24186046511627904,
+      "rouge2_f1": 0.03755868544600939,
+      "rougeL_f1": 0.13023255813953485
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "condition": "codebook",
+      "rouge1_f1": 0.3580786026200873,
+      "rouge2_f1": 0.07929515418502203,
+      "rougeL_f1": 0.16593886462882096
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "condition": "codebook_nosem",
+      "rouge1_f1": 0.3362068965517241,
+      "rouge2_f1": 0.0782608695652174,
+      "rougeL_f1": 0.18965517241379315
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "condition": "csv",
+      "rouge1_f1": 0.18430034129692832,
+      "rouge2_f1": 0.034364261168384876,
+      "rougeL_f1": 0.12286689419795221
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "condition": "paper",
+      "rouge1_f1": 0.2796610169491525,
+      "rouge2_f1": 0.05128205128205129,
+      "rougeL_f1": 0.1694915254237288
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "condition": "codebook",
+      "rouge1_f1": 0.43859649122807015,
+      "rouge2_f1": 0.17699115044247787,
+      "rougeL_f1": 0.2894736842105263
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "condition": "codebook_nosem",
+      "rouge1_f1": 0.38793103448275856,
+      "rouge2_f1": 0.1217391304347826,
+      "rougeL_f1": 0.20689655172413796
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "condition": "csv",
+      "rouge1_f1": 0.4806866952789699,
+      "rouge2_f1": 0.1212121212121212,
+      "rougeL_f1": 0.27467811158798283
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "condition": "paper",
+      "rouge1_f1": 0.3668122270742358,
+      "rouge2_f1": 0.06167400881057268,
+      "rougeL_f1": 0.1834061135371179
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "condition": "codebook",
+      "rouge1_f1": 0.4666666666666667,
+      "rouge2_f1": 0.21008403361344538,
+      "rougeL_f1": 0.30833333333333335
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "condition": "codebook_nosem",
+      "rouge1_f1": 0.453125,
+      "rouge2_f1": 0.20472440944881887,
+      "rougeL_f1": 0.328125
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "condition": "csv",
+      "rouge1_f1": 0.41747572815533984,
+      "rouge2_f1": 0.0784313725490196,
+      "rougeL_f1": 0.20388349514563106
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "condition": "paper",
+      "rouge1_f1": 0.34400000000000003,
+      "rouge2_f1": 0.08064516129032259,
+      "rougeL_f1": 0.16000000000000003
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "condition": "codebook",
+      "rouge1_f1": 0.3219512195121951,
+      "rouge2_f1": 0.059113300492610835,
+      "rougeL_f1": 0.1951219512195122
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "condition": "codebook_nosem",
+      "rouge1_f1": 0.3389830508474576,
+      "rouge2_f1": 0.08547008547008547,
+      "rougeL_f1": 0.19491525423728814
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "condition": "csv",
+      "rouge1_f1": 0.23728813559322032,
+      "rouge2_f1": 0.059829059829059825,
+      "rougeL_f1": 0.15254237288135594
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "condition": "paper",
+      "rouge1_f1": 0.2358490566037736,
+      "rouge2_f1": 0.0380952380952381,
+      "rougeL_f1": 0.1320754716981132
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "condition": "codebook",
+      "rouge1_f1": 0.3333333333333333,
+      "rouge2_f1": 0.07758620689655173,
+      "rougeL_f1": 0.19658119658119658
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "condition": "codebook_nosem",
+      "rouge1_f1": 0.2821576763485477,
+      "rouge2_f1": 0.06694560669456066,
+      "rougeL_f1": 0.15767634854771784
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "condition": "csv",
+      "rouge1_f1": 0.24107142857142858,
+      "rouge2_f1": 0.036036036036036036,
+      "rougeL_f1": 0.15178571428571427
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "condition": "paper",
+      "rouge1_f1": 0.3055555555555556,
+      "rouge2_f1": 0.056074766355140186,
+      "rougeL_f1": 0.16666666666666666
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "condition": "codebook",
+      "rouge1_f1": 0.42201834862385323,
+      "rouge2_f1": 0.12962962962962962,
+      "rougeL_f1": 0.2201834862385321
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "condition": "codebook_nosem",
+      "rouge1_f1": 0.45967741935483875,
+      "rouge2_f1": 0.15447154471544716,
+      "rougeL_f1": 0.2661290322580645
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "condition": "csv",
+      "rouge1_f1": 0.2704626334519573,
+      "rouge2_f1": 0.035842293906810034,
+      "rougeL_f1": 0.1423487544483986
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "condition": "paper",
+      "rouge1_f1": 0.3813953488372094,
+      "rouge2_f1": 0.06572769953051642,
+      "rougeL_f1": 0.17674418604651163
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "condition": "codebook",
+      "rouge1_f1": 0.46696035242290745,
+      "rouge2_f1": 0.11555555555555555,
+      "rougeL_f1": 0.2378854625550661
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "condition": "codebook_nosem",
+      "rouge1_f1": 0.4691358024691358,
+      "rouge2_f1": 0.15767634854771784,
+      "rougeL_f1": 0.2798353909465021
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "condition": "csv",
+      "rouge1_f1": 0.3322475570032573,
+      "rouge2_f1": 0.05245901639344262,
+      "rougeL_f1": 0.16938110749185667
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "condition": "paper",
+      "rouge1_f1": 0.3010752688172043,
+      "rouge2_f1": 0.05054151624548737,
+      "rougeL_f1": 0.14336917562724014
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "condition": "codebook",
+      "rouge1_f1": 0.3046875,
+      "rouge2_f1": 0.07874015748031495,
+      "rougeL_f1": 0.171875
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "condition": "codebook_nosem",
+      "rouge1_f1": 0.35555555555555557,
+      "rouge2_f1": 0.0746268656716418,
+      "rougeL_f1": 0.17777777777777778
+    }
+  ],
+  "summary": {
+    "csv": {
+      "rouge1_f1": 0.29781901206807665,
+      "rouge2_f1": 0.05892569510573322,
+      "rougeL_f1": 0.1714673135863309
+    },
+    "paper": {
+      "rouge1_f1": 0.3098315412450018,
+      "rouge2_f1": 0.05567610148475215,
+      "rougeL_f1": 0.15670104183071323
+    },
+    "codebook": {
+      "rouge1_f1": 0.3949360741640913,
+      "rouge2_f1": 0.11455637132665722,
+      "rougeL_f1": 0.21970401383444926
+    },
+    "codebook_nosem": {
+      "rouge1_f1": 0.39649320600231636,
+      "rouge2_f1": 0.11953390551004284,
+      "rougeL_f1": 0.22433109973888493
+    }
+  }
+}

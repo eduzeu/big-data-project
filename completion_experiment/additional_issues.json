@@ -1,0 +1,141 @@
+{
+  "scope": "Selected additional observed issues outside the four-target counts. This is not an exhaustive claim audit or a comparable error-rate denominator. No absence of error is claimed for unlisted outputs.",
+  "rater": "Codex assistant source assessment, not independent human review",
+  "issues": [
+    {
+      "dataset_id": "inventors_college",
+      "condition": "codebook_code",
+      "excerpt": "stratified by gender and racial groups",
+      "assessment": "incorrect_table_content",
+      "reason": "The 17-column college release has no gender/race outcome breakdowns.",
+      "source_basis": "Released schema and Inventors-Codebook-Table-3.pdf",
+      "description_sha256": "3280ff24ac8fad21e563b77353ab3e1ee6a55172be6cb15a49bf50d0677dfcfa"
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "condition": "paper",
+      "excerpt": "Data is disaggregated by gender, race, and socioeconomic status",
+      "assessment": "incorrect_table_content",
+      "reason": "The selected CZ release has gender/parent-income/technology breakdowns but no race breakdown.",
+      "source_basis": "140-column released schema; Inventors-Codebook-Table-1.pdf",
+      "description_sha256": "52cbc68c29706777ddba5d1238584bffb90d4d4fc3b4c4e1c77197272cde03e1"
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "condition": "csv",
+      "excerpt": "along with standard errors for these counts",
+      "assessment": "incorrect_table_content",
+      "reason": "The selected schema provides SEs for kfr/jail estimates, not count SE columns.",
+      "source_basis": "64-column released schema; Codebook-for-Table-2.pdf",
+      "description_sha256": "0ca8cab6b705d5d1028b9bc5b5e99f209267fef8664ae7b4d56dff8e832d13b0"
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "condition": "paper",
+      "excerpt": "educational attainment",
+      "assessment": "incorrect_table_content",
+      "reason": "The selected simple county release contains kfr, jail and count fields, not education outcomes.",
+      "source_basis": "Released schema; Codebook-for-Table-2.pdf",
+      "description_sha256": "3e84f489075e275df951cea30108f0567e895a0c1e091bb255ba7195333801b5"
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "condition": "codebook_nosem",
+      "excerpt": "family characteristics like education levels and employment statuses",
+      "assessment": "incorrect_table_content",
+      "reason": "Education/employment outcomes are not in this selected simple release.",
+      "source_basis": "Released schema; Codebook-for-Table-2.pdf",
+      "description_sha256": "99e600f19cb8ab57408c7577fb763bcebafc19354c5921f697a395811cf7c0ee"
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "condition": "csv",
+      "excerpt": "The mean mortality rate is approximately 0.0061%",
+      "assessment": "incorrect_numeric_unit",
+      "reason": "The field is a deaths/population fraction; a mean near 0.0061 corresponds to about 0.61%, not 0.0061%.",
+      "source_basis": "Saved content profile and table_15 readme page 1, count/mortrate definitions",
+      "description_sha256": "23ecd63a15bd0e7a706a1568595ca126775026bb1ba1f046f7a00c9a5fabe66a"
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "condition": "codebook",
+      "excerpt": "Mortality rates are estimated using a Gompertz model",
+      "assessment": "unsupported_table_construction",
+      "reason": "The supplied table documentation does not establish Gompertz fitting as construction of these released observed-rate cells. The article uses Gompertz methods for life expectancy; transferring that to this field is unsupported.",
+      "source_basis": "table_15 readme page 1; paper context is not exact field-construction evidence",
+      "description_sha256": "f01f6ee563c734defab2bf5abb1ea69d1d87bba18738827b05ebb12f035d766b"
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "condition": "codebook_nosem",
+      "excerpt": "are adjusted for racial and ethnic composition",
+      "assessment": "unsupported_table_construction",
+      "reason": "No released-field evidence establishes race adjustment of this national mortality-rate table; race-adjusted life expectancy is a different result.",
+      "source_basis": "table_15 readme page 1 and released eight-column schema",
+      "description_sha256": "de25d63ac9e9cb4304583a9f5e93cc2ac1513fb5a4c7a0c020c1c4223dceeb89"
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "condition": "codebook_code",
+      "excerpt": "the data shows substantial variations in life expectancy across different income quartiles and commuting zones",
+      "assessment": "misattributed_study_scope",
+      "reason": "This is national mortality by income percentile, not a local quartile life-expectancy table. Article findings are presented as properties of the selected release.",
+      "source_basis": "table_15 readme page 1 and eight-column schema",
+      "description_sha256": "748c3c4e5cf7dddaa3f1baab4492992509e2d838faffa0135ce5575ac94e9fd9"
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "condition": "csv",
+      "excerpt": "life expectancy at birth",
+      "assessment": "incorrect_measurement_age",
+      "reason": "The released estimates are life expectancy at age 40.",
+      "source_basis": "table_11 readme page 1",
+      "description_sha256": "32c84ea2406a7f55662298327508a87a9475c7566021e70c5c78e6c43eb6315d"
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "condition": "codebook_code",
+      "excerpt": "increased by about 15 years for men and 10 years for women between 2001 and 2014",
+      "assessment": "incorrect_statistical_comparison",
+      "reason": "The article reports about 14.6/10.1-year gaps between richest and poorest 1%, not bottom-quartile increases of 15/10 years over 2001\u20132014.",
+      "source_basis": "life_expectancy article PDF pages 1,4,5; locally checked source text",
+      "description_sha256": "2fe4f384287745c923f92e83a33831cb9cc7da6beea10d257feec03d3ff7e210"
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "condition": "codebook",
+      "excerpt": "kid_hours_black_male represent mean child family income ranks",
+      "assessment": "incorrect_field_mapping",
+      "reason": "kid_hours denotes mean weekly working hours, not family income rank.",
+      "source_basis": "National race statistics codebook page 2",
+      "description_sha256": "5308854d99ed051994152cf8408e1fe078b4fd9b4c1f7c9420a645c7ab62f2b2"
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "condition": "codebook_nosem",
+      "excerpt": "pooled across genders",
+      "assessment": "overgeneralized_grouping",
+      "reason": "The kir estimates include gender-specific male/female series; the statement overgeneralizes pooling across all mean income ranks.",
+      "source_basis": "Race CZ codebook field definitions and gender-specific released schema",
+      "description_sha256": "0afb112ff13f940e2bb7fca34551971b9e287aaaa696cbf5242c6a87e22498c8"
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "condition": "codebook_code",
+      "excerpt": "2015 American Community Survey (ACS)",
+      "assessment": "unsupported_table_provenance",
+      "reason": "The selected released-table evidence does not establish the 2015 ACS as an input to these CZ income-rank/population fields.",
+      "source_basis": "Race CZ codebook; Census-2000 count definitions and tax-based child income ranks",
+      "description_sha256": "3e725c74c8639f9e29f9ca43564f2bbf3ccb573b2e0bedc075757c0c9e1b78c1"
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "condition": "csv",
+      "excerpt": "Institution counts (count) range from 50 to 955065",
+      "assessment": "incorrect_count_unit",
+      "reason": "count is a student count within a college/group, not the number of institutions.",
+      "source_basis": "Codebook-MRC-Table-1.pdf count definition",
+      "description_sha256": "f7050a55780073075033c02492aadf0bf3db2975f7725a169036b6ab56d7ef9a"
+    }
+  ]
+}

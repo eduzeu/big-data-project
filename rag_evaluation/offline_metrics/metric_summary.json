@@ -1,0 +1,343 @@
+{
+  "primary_descriptions": 60,
+  "matched_pairs": 30,
+  "datasets": 10,
+  "repeats": 3,
+  "queries": 40,
+  "search": {
+    "description_only:csv": {
+      "hit_at_1": {
+        "mean": 0.4,
+        "repeat_sample_std": 0.06614378277661476,
+        "per_repeat": [
+          0.325,
+          0.425,
+          0.45
+        ]
+      },
+      "hit_at_3": {
+        "mean": 0.5833333333333334,
+        "repeat_sample_std": 0.05773502691896256,
+        "per_repeat": [
+          0.55,
+          0.55,
+          0.65
+        ]
+      },
+      "mrr": {
+        "mean": 0.5436590608465608,
+        "repeat_sample_std": 0.043818588237595636,
+        "per_repeat": [
+          0.4967559523809523,
+          0.550674603174603,
+          0.5835466269841271
+        ]
+      },
+      "ndcg_at_3": {
+        "mean": 0.5069418045833367,
+        "repeat_sample_std": 0.055245445811451604,
+        "per_repeat": [
+          0.4571394630357187,
+          0.49731973151785935,
+          0.5663662191964323
+        ]
+      }
+    },
+    "description_only:paper": {
+      "hit_at_1": {
+        "mean": 0.45,
+        "repeat_sample_std": 0.10897247358851685,
+        "per_repeat": [
+          0.525,
+          0.325,
+          0.5
+        ]
+      },
+      "hit_at_3": {
+        "mean": 0.7333333333333333,
+        "repeat_sample_std": 0.0381881307912987,
+        "per_repeat": [
+          0.7,
+          0.725,
+          0.775
+        ]
+      },
+      "mrr": {
+        "mean": 0.6284755291005291,
+        "repeat_sample_std": 0.0571240679996687,
+        "per_repeat": [
+          0.6677678571428571,
+          0.5629464285714285,
+          0.6547123015873015
+        ]
+      },
+      "ndcg_at_3": {
+        "mean": 0.6189436986607204,
+        "repeat_sample_std": 0.046228421132959926,
+        "per_repeat": [
+          0.6321394630357187,
+          0.5675521699107238,
+          0.6571394630357187
+        ]
+      }
+    },
+    "title_and_description:csv": {
+      "hit_at_1": {
+        "mean": 0.675,
+        "repeat_sample_std": 0.1089724735885168,
+        "per_repeat": [
+          0.55,
+          0.75,
+          0.725
+        ]
+      },
+      "hit_at_3": {
+        "mean": 0.9333333333333333,
+        "repeat_sample_std": 0.014433756729740593,
+        "per_repeat": [
+          0.95,
+          0.925,
+          0.925
+        ]
+      },
+      "mrr": {
+        "mean": 0.8053968253968253,
+        "repeat_sample_std": 0.05834117820589503,
+        "per_repeat": [
+          0.7380357142857142,
+          0.8398214285714285,
+          0.8383333333333333
+        ]
+      },
+      "ndcg_at_3": {
+        "mean": 0.8281704548214339,
+        "repeat_sample_std": 0.03654034749990147,
+        "per_repeat": [
+          0.7860056822321508,
+          0.8505929753571457,
+          0.8479127068750051
+        ]
+      }
+    },
+    "title_and_description:paper": {
+      "hit_at_1": {
+        "mean": 0.7833333333333333,
+        "repeat_sample_std": 0.08779711460710618,
+        "per_repeat": [
+          0.875,
+          0.7,
+          0.775
+        ]
+      },
+      "hit_at_3": {
+        "mean": 0.9666666666666667,
+        "repeat_sample_std": 0.014433756729740658,
+        "per_repeat": [
+          0.975,
+          0.95,
+          0.975
+        ]
+      },
+      "mrr": {
+        "mean": 0.8699999999999999,
+        "repeat_sample_std": 0.05587529517694845,
+        "per_repeat": [
+          0.9270833333333333,
+          0.8154166666666665,
+          0.8674999999999999
+        ]
+      },
+      "ndcg_at_3": {
+        "mean": 0.8891840566369079,
+        "repeat_sample_std": 0.046764956071613364,
+        "per_repeat": [
+          0.9348197315178594,
+          0.8413662191964322,
+          0.8913662191964322
+        ]
+      }
+    }
+  },
+  "similarity": {
+    "csv": {
+      "candidate_words": 95.73333333333333,
+      "candidate_characters": 680.2333333333333,
+      "rouge1_f1": 0.33071053520585675,
+      "rouge2_f1": 0.09130397430225907,
+      "rougeL_f1": 0.200591090637757,
+      "bertscore_f1": 0.5791248738765716
+    },
+    "paper": {
+      "candidate_words": 93.86666666666666,
+      "candidate_characters": 690.9333333333333,
+      "rouge1_f1": 0.3472557617690581,
+      "rouge2_f1": 0.11698883198272401,
+      "rougeL_f1": 0.21062894693730327,
+      "bertscore_f1": 0.5892221351464589
+    }
+  },
+  "bertscore": {
+    "status": "recomputed_offline",
+    "model": "google-bert/bert-base-uncased",
+    "revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "num_layers": 9,
+    "device": "cpu",
+    "idf": false,
+    "rescale_with_baseline": false
+  },
+  "paired_dataset_hit_at_1": [
+    {
+      "mode": "description_only",
+      "dataset_id": "inventors_college",
+      "csv": 0.5,
+      "paper": 0.4166666666666667,
+      "delta": -0.08333333333333331
+    },
+    {
+      "mode": "description_only",
+      "dataset_id": "inventors_childhood_cz",
+      "csv": 0.0,
+      "paper": 0.08333333333333333,
+      "delta": 0.08333333333333333
+    },
+    {
+      "mode": "description_only",
+      "dataset_id": "atlas_county_covariates",
+      "csv": 0.5,
+      "paper": 0.5,
+      "delta": 0.0
+    },
+    {
+      "mode": "description_only",
+      "dataset_id": "atlas_county_outcomes",
+      "csv": 0.25,
+      "paper": 0.3333333333333333,
+      "delta": 0.08333333333333331
+    },
+    {
+      "mode": "description_only",
+      "dataset_id": "life_national_mortality",
+      "csv": 0.9166666666666666,
+      "paper": 0.9166666666666666,
+      "delta": 0.0
+    },
+    {
+      "mode": "description_only",
+      "dataset_id": "life_county_expectancy",
+      "csv": 0.6666666666666666,
+      "paper": 0.5833333333333334,
+      "delta": -0.08333333333333326
+    },
+    {
+      "mode": "description_only",
+      "dataset_id": "race_national_statistics",
+      "csv": 0.0,
+      "paper": 0.3333333333333333,
+      "delta": 0.3333333333333333
+    },
+    {
+      "mode": "description_only",
+      "dataset_id": "race_cz_income",
+      "csv": 0.5,
+      "paper": 0.4166666666666667,
+      "delta": -0.08333333333333331
+    },
+    {
+      "mode": "description_only",
+      "dataset_id": "college_access_mobility",
+      "csv": 0.5,
+      "paper": 0.8333333333333334,
+      "delta": 0.33333333333333337
+    },
+    {
+      "mode": "description_only",
+      "dataset_id": "college_characteristics",
+      "csv": 0.16666666666666666,
+      "paper": 0.08333333333333333,
+      "delta": -0.08333333333333333
+    },
+    {
+      "mode": "title_and_description",
+      "dataset_id": "inventors_college",
+      "csv": 0.5833333333333334,
+      "paper": 0.5,
+      "delta": -0.08333333333333337
+    },
+    {
+      "mode": "title_and_description",
+      "dataset_id": "inventors_childhood_cz",
+      "csv": 0.6666666666666666,
+      "paper": 1.0,
+      "delta": 0.33333333333333337
+    },
+    {
+      "mode": "title_and_description",
+      "dataset_id": "atlas_county_covariates",
+      "csv": 0.5,
+      "paper": 0.5,
+      "delta": 0.0
+    },
+    {
+      "mode": "title_and_description",
+      "dataset_id": "atlas_county_outcomes",
+      "csv": 0.9166666666666666,
+      "paper": 1.0,
+      "delta": 0.08333333333333337
+    },
+    {
+      "mode": "title_and_description",
+      "dataset_id": "life_national_mortality",
+      "csv": 1.0,
+      "paper": 1.0,
+      "delta": 0.0
+    },
+    {
+      "mode": "title_and_description",
+      "dataset_id": "life_county_expectancy",
+      "csv": 0.75,
+      "paper": 0.6666666666666666,
+      "delta": -0.08333333333333337
+    },
+    {
+      "mode": "title_and_description",
+      "dataset_id": "race_national_statistics",
+      "csv": 0.5,
+      "paper": 0.8333333333333334,
+      "delta": 0.33333333333333337
+    },
+    {
+      "mode": "title_and_description",
+      "dataset_id": "race_cz_income",
+      "csv": 0.5,
+      "paper": 0.9166666666666666,
+      "delta": 0.41666666666666663
+    },
+    {
+      "mode": "title_and_description",
+      "dataset_id": "college_access_mobility",
+      "csv": 0.75,
+      "paper": 0.8333333333333334,
+      "delta": 0.08333333333333337
+    },
+    {
+      "mode": "title_and_description",
+      "dataset_id": "college_characteristics",
+      "csv": 0.5833333333333334,
+      "paper": 0.5833333333333334,
+      "delta": 0.0
+    }
+  ],
+  "inputs": {
+    "evaluation/matched_comparison_repeat_1.json": "2f8796255abb659f81543696998ccf38831c292d25b4cce722d8c448515dd5d3",
+    "evaluation/matched_comparison_repeat_2.json": "846beecdddbb579d67c9c4815de4271f07bd9fbe0abab361e8383fdaf96a258a",
+    "evaluation/matched_comparison_repeat_3.json": "de382cc61517fc23261fd3486f389b3f22a92573dd1ec07cf0a27971675b557b"
+  },
+  "query_sha256": "0afa32987c598b38f8e9e523f0af27500c6190a6537cecadd69d1eebf7dc9bc2",
+  "versions": {
+    "rouge-score": "0.1.2",
+    "bert-score": "0.3.13",
+    "torch": "2.15.0",
+    "transformers": "4.57.6"
+  },
+  "limitation": "Matched automatic generations only. Ten known datasets/five papers; authored development queries and references; provider repeats are not independent datasets. Similarity/search are not factual accuracy."
+}

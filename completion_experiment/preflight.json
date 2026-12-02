@@ -1,0 +1,278 @@
+[
+  {
+    "dataset": "college_characteristics",
+    "condition": "paper",
+    "input_tokens": 13581,
+    "with_output_reservation": 14093
+  },
+  {
+    "dataset": "college_characteristics",
+    "condition": "codebook_nosem",
+    "input_tokens": 13721,
+    "with_output_reservation": 14233
+  },
+  {
+    "dataset": "college_characteristics",
+    "condition": "csv",
+    "input_tokens": 9725,
+    "with_output_reservation": 10237
+  },
+  {
+    "dataset": "college_characteristics",
+    "condition": "codebook",
+    "input_tokens": 15011,
+    "with_output_reservation": 15523
+  },
+  {
+    "dataset": "college_access_mobility",
+    "condition": "paper",
+    "input_tokens": 7997,
+    "with_output_reservation": 8509
+  },
+  {
+    "dataset": "college_access_mobility",
+    "condition": "codebook_nosem",
+    "input_tokens": 8742,
+    "with_output_reservation": 9254
+  },
+  {
+    "dataset": "college_access_mobility",
+    "condition": "csv",
+    "input_tokens": 3193,
+    "with_output_reservation": 3705
+  },
+  {
+    "dataset": "college_access_mobility",
+    "condition": "codebook",
+    "input_tokens": 8968,
+    "with_output_reservation": 9480
+  },
+  {
+    "dataset": "race_cz_income",
+    "condition": "paper",
+    "input_tokens": 7720,
+    "with_output_reservation": 8232
+  },
+  {
+    "dataset": "race_cz_income",
+    "condition": "codebook_nosem",
+    "input_tokens": 8184,
+    "with_output_reservation": 8696
+  },
+  {
+    "dataset": "race_cz_income",
+    "condition": "codebook_code",
+    "input_tokens": 9797,
+    "with_output_reservation": 10309
+  },
+  {
+    "dataset": "race_cz_income",
+    "condition": "csv",
+    "input_tokens": 4193,
+    "with_output_reservation": 4705
+  },
+  {
+    "dataset": "race_cz_income",
+    "condition": "codebook",
+    "input_tokens": 8712,
+    "with_output_reservation": 9224
+  },
+  {
+    "dataset": "atlas_county_covariates",
+    "condition": "paper",
+    "input_tokens": 14245,
+    "with_output_reservation": 14757
+  },
+  {
+    "dataset": "atlas_county_covariates",
+    "condition": "codebook_nosem",
+    "input_tokens": 14792,
+    "with_output_reservation": 15304
+  },
+  {
+    "dataset": "atlas_county_covariates",
+    "condition": "csv",
+    "input_tokens": 9363,
+    "with_output_reservation": 9875
+  },
+  {
+    "dataset": "atlas_county_covariates",
+    "condition": "codebook",
+    "input_tokens": 15783,
+    "with_output_reservation": 16295
+  },
+  {
+    "dataset": "race_national_statistics",
+    "condition": "paper",
+    "input_tokens": 17153,
+    "with_output_reservation": 17665
+  },
+  {
+    "dataset": "race_national_statistics",
+    "condition": "codebook_nosem",
+    "input_tokens": 17273,
+    "with_output_reservation": 17785
+  },
+  {
+    "dataset": "race_national_statistics",
+    "condition": "codebook_code",
+    "input_tokens": 18800,
+    "with_output_reservation": 19312
+  },
+  {
+    "dataset": "race_national_statistics",
+    "condition": "csv",
+    "input_tokens": 13461,
+    "with_output_reservation": 13973
+  },
+  {
+    "dataset": "race_national_statistics",
+    "condition": "codebook",
+    "input_tokens": 18714,
+    "with_output_reservation": 19226
+  },
+  {
+    "dataset": "life_county_expectancy",
+    "condition": "paper",
+    "input_tokens": 21011,
+    "with_output_reservation": 21523
+  },
+  {
+    "dataset": "life_county_expectancy",
+    "condition": "codebook_nosem",
+    "input_tokens": 21384,
+    "with_output_reservation": 21896
+  },
+  {
+    "dataset": "life_county_expectancy",
+    "condition": "codebook_code",
+    "input_tokens": 22691,
+    "with_output_reservation": 23203
+  },
+  {
+    "dataset": "life_county_expectancy",
+    "condition": "csv",
+    "input_tokens": 10593,
+    "with_output_reservation": 11105
+  },
+  {
+    "dataset": "life_county_expectancy",
+    "condition": "codebook",
+    "input_tokens": 22242,
+    "with_output_reservation": 22754
+  },
+  {
+    "dataset": "inventors_childhood_cz",
+    "condition": "paper",
+    "input_tokens": 29581,
+    "with_output_reservation": 30093
+  },
+  {
+    "dataset": "inventors_childhood_cz",
+    "condition": "codebook_nosem",
+    "input_tokens": 28901,
+    "with_output_reservation": 29413
+  },
+  {
+    "dataset": "inventors_childhood_cz",
+    "condition": "codebook_code",
+    "input_tokens": 31731,
+    "with_output_reservation": 32243
+  },
+  {
+    "dataset": "inventors_childhood_cz",
+    "condition": "csv",
+    "input_tokens": 25886,
+    "with_output_reservation": 26398
+  },
+  {
+    "dataset": "inventors_childhood_cz",
+    "condition": "codebook",
+    "input_tokens": 30830,
+    "with_output_reservation": 31342
+  },
+  {
+    "dataset": "atlas_county_outcomes",
+    "condition": "paper",
+    "input_tokens": 20658,
+    "with_output_reservation": 21170
+  },
+  {
+    "dataset": "atlas_county_outcomes",
+    "condition": "codebook_nosem",
+    "input_tokens": 20132,
+    "with_output_reservation": 20644
+  },
+  {
+    "dataset": "atlas_county_outcomes",
+    "condition": "csv",
+    "input_tokens": 16752,
+    "with_output_reservation": 17264
+  },
+  {
+    "dataset": "atlas_county_outcomes",
+    "condition": "codebook",
+    "input_tokens": 21670,
+    "with_output_reservation": 22182
+  },
+  {
+    "dataset": "life_national_mortality",
+    "condition": "paper",
+    "input_tokens": 12040,
+    "with_output_reservation": 12552
+  },
+  {
+    "dataset": "life_national_mortality",
+    "condition": "codebook_nosem",
+    "input_tokens": 12156,
+    "with_output_reservation": 12668
+  },
+  {
+    "dataset": "life_national_mortality",
+    "condition": "codebook_code",
+    "input_tokens": 12357,
+    "with_output_reservation": 12869
+  },
+  {
+    "dataset": "life_national_mortality",
+    "condition": "csv",
+    "input_tokens": 1688,
+    "with_output_reservation": 2200
+  },
+  {
+    "dataset": "life_national_mortality",
+    "condition": "codebook",
+    "input_tokens": 12316,
+    "with_output_reservation": 12828
+  },
+  {
+    "dataset": "inventors_college",
+    "condition": "paper",
+    "input_tokens": 6599,
+    "with_output_reservation": 7111
+  },
+  {
+    "dataset": "inventors_college",
+    "condition": "codebook_nosem",
+    "input_tokens": 7299,
+    "with_output_reservation": 7811
+  },
+  {
+    "dataset": "inventors_college",
+    "condition": "codebook_code",
+    "input_tokens": 8238,
+    "with_output_reservation": 8750
+  },
+  {
+    "dataset": "inventors_college",
+    "condition": "csv",
+    "input_tokens": 3169,
+    "with_output_reservation": 3681
+  },
+  {
+    "dataset": "inventors_college",
+    "condition": "codebook",
+    "input_tokens": 7535,
+    "with_output_reservation": 8047
+  }
+]

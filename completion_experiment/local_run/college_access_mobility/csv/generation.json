@@ -1,0 +1,21 @@
+{
+  "dataset_id": "college_access_mobility",
+  "condition": "csv",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 3158,
+  "output_tokens": 277,
+  "hit_token_limit": false,
+  "seconds": 13.090446874997724,
+  "words": 144,
+  "request_sha256": "a64c5606ffa480fbf06579a02c39f9c64cb5deb93e70dc776ab95b8679a7153e",
+  "description_sha256": "9174e759ea4c441cf384f1d9f696ed229a6cf2733c3f452c8ef3d5d6de7b6b86",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 320
+}

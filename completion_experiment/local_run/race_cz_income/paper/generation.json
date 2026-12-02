@@ -1,0 +1,21 @@
+{
+  "dataset_id": "race_cz_income",
+  "condition": "paper",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 9131,
+  "output_tokens": 320,
+  "hit_token_limit": true,
+  "seconds": 16.626225500000146,
+  "words": 118,
+  "request_sha256": "62cd51f097d04aab531f553f3d9080f4a21c652ab19e2ee3ef671dc0ece8b16f",
+  "description_sha256": "f6b9409b80aee62263badb51ce413254511811116c2de627b9ae81f73f0bfa9d",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 320
+}
