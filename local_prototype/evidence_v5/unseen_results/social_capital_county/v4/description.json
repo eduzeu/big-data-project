@@ -1,0 +1,422 @@
+{
+  "version": "3.0-development",
+  "rows": 3089,
+  "columns": [
+    "county",
+    "county_name",
+    "num_below_p50",
+    "pop2018",
+    "ec_county",
+    "ec_se_county",
+    "child_ec_county",
+    "child_ec_se_county",
+    "ec_grp_mem_county",
+    "ec_high_county",
+    "ec_high_se_county",
+    "child_high_ec_county",
+    "child_high_ec_se_county",
+    "ec_grp_mem_high_county",
+    "exposure_grp_mem_county",
+    "exposure_grp_mem_high_county",
+    "child_exposure_county",
+    "child_high_exposure_county",
+    "bias_grp_mem_county",
+    "bias_grp_mem_high_county",
+    "child_bias_county",
+    "child_high_bias_county",
+    "clustering_county",
+    "support_ratio_county",
+    "volunteering_rate_county",
+    "civic_organizations_county"
+  ],
+  "description": "This dataset contains 3,089 rows and 26 columns.\n\nclustering county: The average fraction of an individual\u2019s friend pairs who are also friends with each other. See equations (4) and (5) of Chetty et al. (2022a). We include links to people outside the county when calcu- latingindividualclustering(equation4),butonlyaverageclustering over individuals in the relevant county to compute clustering at the county level (equation 5). We add noise to protect privacy, as de- scribed in Section 3 of this document. Theproportionofwithin-countyfriendshipswherethepairoffriends share a third mutual friend within the same county. See equation (6) of Chetty et al. (2022a). We add noise to protect privacy, as described in Section 3 of this document.",
+  "word_budget": 120,
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "csv_sha256": "69de384096214aad20d0739d522b3731d6fa9bee5cff32c66eb5df89b8fb3828",
+  "documentation_sha256": "431f73ada2720112f6eea209377719a8ccac99766a44fa3d6b25ae55b2844723",
+  "code_sha256": "2b3d61da63b57da27fa266e5914de0c08cef629d2b1715988c83454f58727b72",
+  "records": [
+    {
+      "kind": "field_definition",
+      "quote": "5-digit county FIPS code. Name of the county and state. Number of children with below-national-median parental household income. This variable is not constructed using Facebook data; it is obtained from publicly available data posted at the Opportunity Atlas website (Chetty et al. 2018). Populationin2018. ThisvariableisnotconstructedusingFacebook data;itisobtainedfrompubliclyavailabledatapostedattheCensus website (American Community Survey).",
+      "page": 3,
+      "bbox": [
+        257.711,
+        163.784,
+        564.885,
+        331.356
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "county",
+      "matched_columns": [
+        "county"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E1"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "5-digit county FIPS code. Name of the county and state. Number of children with below-national-median parental household income. This variable is not constructed using Facebook data; it is obtained from publicly available data posted at the Opportunity Atlas website (Chetty et al. 2018). Populationin2018. ThisvariableisnotconstructedusingFacebook data;itisobtainedfrompubliclyavailabledatapostedattheCensus website (American Community Survey).",
+      "page": 3,
+      "bbox": [
+        257.711,
+        163.784,
+        564.885,
+        331.356
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "county name",
+      "matched_columns": [
+        "county_name"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E2"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "5-digit county FIPS code. Name of the county and state. Number of children with below-national-median parental household income. This variable is not constructed using Facebook data; it is obtained from publicly available data posted at the Opportunity Atlas website (Chetty et al. 2018). Populationin2018. ThisvariableisnotconstructedusingFacebook data;itisobtainedfrompubliclyavailabledatapostedattheCensus website (American Community Survey).",
+      "page": 3,
+      "bbox": [
+        257.711,
+        163.784,
+        564.885,
+        331.356
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "num below p50",
+      "matched_columns": [
+        "num_below_p50"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E3"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "5-digit county FIPS code. Name of the county and state. Number of children with below-national-median parental household income. This variable is not constructed using Facebook data; it is obtained from publicly available data posted at the Opportunity Atlas website (Chetty et al. 2018). Populationin2018. ThisvariableisnotconstructedusingFacebook data;itisobtainedfrompubliclyavailabledatapostedattheCensus website (American Community Survey).",
+      "page": 3,
+      "bbox": [
+        257.711,
+        163.784,
+        564.885,
+        331.356
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "pop2018",
+      "matched_columns": [
+        "pop2018"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E4"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "The average fraction of an individual\u2019s friend pairs who are also friends with each other. See equations (4) and (5) of Chetty et al. (2022a). We include links to people outside the county when calcu- latingindividualclustering(equation4),butonlyaverageclustering over individuals in the relevant county to compute clustering at the county level (equation 5). We add noise to protect privacy, as de- scribed in Section 3 of this document. Theproportionofwithin-countyfriendshipswherethepairoffriends share a third mutual friend within the same county. See equation (6) of Chetty et al. (2022a). We add noise to protect privacy, as described in Section 3 of this document.",
+      "page": 6,
+      "bbox": [
+        257.711,
+        109.34,
+        564.878,
+        276.912
+      ],
+      "categories": [
+        "units",
+        "measures"
+      ],
+      "field_pattern": "clustering county",
+      "matched_columns": [
+        "clustering_county"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E5"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "The average fraction of an individual\u2019s friend pairs who are also friends with each other. See equations (4) and (5) of Chetty et al. (2022a). We include links to people outside the county when calcu- latingindividualclustering(equation4),butonlyaverageclustering over individuals in the relevant county to compute clustering at the county level (equation 5). We add noise to protect privacy, as de- scribed in Section 3 of this document. Theproportionofwithin-countyfriendshipswherethepairoffriends share a third mutual friend within the same county. See equation (6) of Chetty et al. (2022a). We add noise to protect privacy, as described in Section 3 of this document.",
+      "page": 6,
+      "bbox": [
+        257.711,
+        109.34,
+        564.878,
+        276.912
+      ],
+      "categories": [
+        "units",
+        "measures"
+      ],
+      "field_pattern": "support ratio county",
+      "matched_columns": [
+        "support_ratio_county"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E6"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "ThepercentageofFacebookuserswhoaremembersofagroupwhich is predicted to be about \u2018volunteering\u2019 or \u2018activism\u2019 based on group title and other group characteristics. We do not include groups that have the privacy setting \u2018secret\u2019 enabled. We additionally manually reviewthe50largestsuchgroupsintheUnitedStatesandthelargest group in each state, and remove the very small number of groups that are clearly misclassified. We add noise to protect privacy, as described in Section 3. ThenumberofFacebookPagespredictedtobe\u201cPublicGood\u201dpages based on page title, category, and other page characteristics, per 1,000 users in the county. We remove pages that do not have a website linked, do not have a description on their Facebook page or do not have an address listed. We then assign the page to a county on the basis of its listed address. We add noise to protect privacy, as described in Section 3.",
+      "page": 6,
+      "bbox": [
+        257.711,
+        335.771,
+        564.878,
+        551.163
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "volunteering rate county",
+      "matched_columns": [
+        "volunteering_rate_county"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E7"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "ThepercentageofFacebookuserswhoaremembersofagroupwhich is predicted to be about \u2018volunteering\u2019 or \u2018activism\u2019 based on group title and other group characteristics. We do not include groups that have the privacy setting \u2018secret\u2019 enabled. We additionally manually reviewthe50largestsuchgroupsintheUnitedStatesandthelargest group in each state, and remove the very small number of groups that are clearly misclassified. We add noise to protect privacy, as described in Section 3. ThenumberofFacebookPagespredictedtobe\u201cPublicGood\u201dpages based on page title, category, and other page characteristics, per 1,000 users in the county. We remove pages that do not have a website linked, do not have a description on their Facebook page or do not have an address listed. We then assign the page to a county on the basis of its listed address. We add noise to protect privacy, as described in Section 3.",
+      "page": 6,
+      "bbox": [
+        257.711,
+        335.771,
+        564.878,
+        551.163
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "civic organizations county",
+      "matched_columns": [
+        "civic_organizations_county"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E8"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "5-digit ZIP code tabulation area code. 5-digit county FIPS code. Number of children with below-national-median parental household income. This variable is not constructed using Facebook data; it is obtained from publicly available data posted at the Opportunity Atlas website (Chetty et al. 2018). Populationin2018. ThisvariableisnotconstructedusingFacebook data;itisobtainedfrompubliclyavailabledatapostedattheCensus website (American Community Survey).",
+      "page": 7,
+      "bbox": [
+        257.711,
+        136.098,
+        564.889,
+        303.67
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "county",
+      "matched_columns": [
+        "county"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E9"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "5-digit ZIP code tabulation area code. 5-digit county FIPS code. Number of children with below-national-median parental household income. This variable is not constructed using Facebook data; it is obtained from publicly available data posted at the Opportunity Atlas website (Chetty et al. 2018). Populationin2018. ThisvariableisnotconstructedusingFacebook data;itisobtainedfrompubliclyavailabledatapostedattheCensus website (American Community Survey).",
+      "page": 7,
+      "bbox": [
+        257.711,
+        136.098,
+        564.889,
+        303.67
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "num below p50",
+      "matched_columns": [
+        "num_below_p50"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E10"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "5-digit ZIP code tabulation area code. 5-digit county FIPS code. Number of children with below-national-median parental household income. This variable is not constructed using Facebook data; it is obtained from publicly available data posted at the Opportunity Atlas website (Chetty et al. 2018). Populationin2018. ThisvariableisnotconstructedusingFacebook data;itisobtainedfrompubliclyavailabledatapostedattheCensus website (American Community Survey).",
+      "page": 7,
+      "bbox": [
+        257.711,
+        136.098,
+        564.889,
+        303.67
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "pop2018",
+      "matched_columns": [
+        "pop2018"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E11"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "12-digit NCES school ID. Name of the high school. 5-digit ZIP code tabulation area code. 5-digit county FIPS code. Number of students from grades 9 to 12. This variable is not con- structed using Facebook data; it is obtained from publicly available data posted at the National Center for Education Statistics website",
+      "page": 10,
+      "bbox": [
+        257.711,
+        138.423,
+        564.889,
+        294.039
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "county",
+      "matched_columns": [
+        "county"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E12"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "6-digit Office of Postsecondary Education Identification identifier (OPEID), times 100. Name of the college. 5-digit ZIP code tabulation area code. 5-digit county FIPS code. Mean number of students per cohort. This variable is not con- structed using Facebook data; it is obtained from publicly available datapostedattheIntegratedPostsecondaryEducationDataSystem website.",
+      "page": 13,
+      "bbox": [
+        257.711,
+        138.423,
+        564.889,
+        317.949
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "county",
+      "matched_columns": [
+        "county"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E13"
+    }
+  ],
+  "selected_evidence": [
+    "E5"
+  ],
+  "coverage": {
+    "row_unit": {
+      "available_evidence": [],
+      "selected_evidence": []
+    },
+    "time": {
+      "available_evidence": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E9",
+        "E10",
+        "E11",
+        "E13"
+      ],
+      "selected_evidence": [
+        "E13",
+        "E1"
+      ]
+    },
+    "groups": {
+      "available_evidence": [],
+      "selected_evidence": []
+    },
+    "units": {
+      "available_evidence": [
+        "E5",
+        "E6"
+      ],
+      "selected_evidence": []
+    },
+    "uncertainty": {
+      "available_evidence": [],
+      "selected_evidence": []
+    },
+    "measures": {
+      "available_evidence": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13"
+      ],
+      "selected_evidence": [
+        "E13",
+        "E1"
+      ]
+    }
+  },
+  "mapped_columns": [
+    "civic_organizations_county",
+    "clustering_county",
+    "county",
+    "county_name",
+    "num_below_p50",
+    "pop2018",
+    "support_ratio_county",
+    "volunteering_rate_county"
+  ],
+  "unresolved_columns": [
+    "ec_county",
+    "ec_se_county",
+    "child_ec_county",
+    "child_ec_se_county",
+    "ec_grp_mem_county",
+    "ec_high_county",
+    "ec_high_se_county",
+    "child_high_ec_county",
+    "child_high_ec_se_county",
+    "ec_grp_mem_high_county",
+    "exposure_grp_mem_county",
+    "exposure_grp_mem_high_county",
+    "child_exposure_county",
+    "child_high_exposure_county",
+    "bias_grp_mem_county",
+    "bias_grp_mem_high_county",
+    "child_bias_county",
+    "child_high_bias_county"
+  ],
+  "warnings": [],
+  "limitation": "Development prototype. Category tags are lexical availability signals, not verified completeness. Physical cells improve row binding but do not establish source applicability. Aliases retain family context in metadata; excerpts do not reproduce every qualifier. No learned generation or independent accuracy assessment.",
+  "condition": "v4",
+  "available_but_unselected_roles": [
+    "geography_vintage"
+  ],
+  "unselected_evidence": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "E10",
+    "E11",
+    "E12",
+    "E13"
+  ]
+}
