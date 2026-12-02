@@ -1,0 +1,10 @@
+{
+  "atlas_income_crosswalk": {
+    "A": "v6",
+    "B": "v4"
+  },
+  "race_education_transitions": {
+    "A": "v4",
+    "B": "v6"
+  }
+}

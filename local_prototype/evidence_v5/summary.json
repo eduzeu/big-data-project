@@ -25,7 +25,8 @@
       "supported": 1
     }
   },
-  "paid_api_calls": 0,
   "model_calls": 0,
-  "conclusion": "V5 fails to generalize; merged-cell binding and shared-document scope cause incorrect statements. These inputs become development for any later revision."
+  "paid_api_calls": 0,
+  "generation_socket_attempts": 0,
+  "interpretation": "Failed unseen-study test; subsequently moved into development."
 }

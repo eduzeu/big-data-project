@@ -1,0 +1,299 @@
+{
+  "rows": 101,
+  "columns": [
+    "percentile",
+    "kid_hh_income",
+    "kid_indiv_income",
+    "kid_wageflex",
+    "kid_hh_income_age26",
+    "kid_indiv_income_age26",
+    "parent_hh_income"
+  ],
+  "records": [
+    {
+      "kind": "context",
+      "quote": "This table provides a crosswalk between parent and child income and wage percentile ranks and dollar values.",
+      "page": 1,
+      "bbox": [
+        71.924,
+        156.798,
+        540.012,
+        240.878
+      ],
+      "categories": [
+        "groups",
+        "units"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E1",
+      "selection_roles": [
+        "conditioning",
+        "conditioning_reference",
+        "dollars",
+        "overview",
+        "population"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "For each income (or wage) percentile bin, we report the interpolated threshold values, i.e. the interpolated minimum income (or wage) for all people within that bin.",
+      "page": 1,
+      "bbox": [
+        71.924,
+        156.798,
+        540.012,
+        240.878
+      ],
+      "categories": [
+        "groups",
+        "units"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E2",
+      "selection_roles": [
+        "conditioning"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Child or parent income percentile rank",
+      "page": 1,
+      "bbox": [
+        234.29,
+        326.09,
+        520.9,
+        359.09
+      ],
+      "categories": [
+        "groups",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "percentile",
+      "matched_columns": [
+        "percentile"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E3",
+      "selection_roles": [
+        "conditioning",
+        "conditioning_reference",
+        "definition",
+        "population",
+        "units"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Mean child household income in 2015 dollars",
+      "page": 1,
+      "bbox": [
+        234.29,
+        359.09,
+        520.9,
+        392.09
+      ],
+      "categories": [
+        "time",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "kid_hh_income",
+      "matched_columns": [
+        "kid_hh_income"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E4",
+      "selection_roles": [
+        "definition",
+        "dollars",
+        "income_household",
+        "units"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Mean child individual income in 2015 dollars",
+      "page": 1,
+      "bbox": [
+        234.29,
+        392.09,
+        520.9,
+        425.09
+      ],
+      "categories": [
+        "time",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "kid_indiv_income",
+      "matched_columns": [
+        "kid_indiv_income"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E5",
+      "selection_roles": [
+        "definition",
+        "dollars",
+        "income_individual",
+        "units"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Mean child hourly wages in 2015 dollars",
+      "page": 1,
+      "bbox": [
+        234.29,
+        425.09,
+        520.9,
+        458.11
+      ],
+      "categories": [
+        "time",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "kid_wageflex",
+      "matched_columns": [
+        "kid_wageflex"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E6",
+      "selection_roles": [
+        "definition",
+        "dollars",
+        "units"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Mean child household income at age 26 in 2015 dollars",
+      "page": 1,
+      "bbox": [
+        234.29,
+        458.11,
+        520.9,
+        491.11
+      ],
+      "categories": [
+        "time",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "kid_hh_income_age26",
+      "matched_columns": [
+        "kid_hh_income_age26"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E7",
+      "selection_roles": [
+        "definition",
+        "dollars",
+        "income_household",
+        "time",
+        "units"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Mean child individual income at age 26 in 2015 dollars",
+      "page": 1,
+      "bbox": [
+        234.29,
+        491.11,
+        520.9,
+        524.11
+      ],
+      "categories": [
+        "time",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "kid_indiv_income_age26",
+      "matched_columns": [
+        "kid_indiv_income_age26"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E8",
+      "selection_roles": [
+        "definition",
+        "dollars",
+        "income_individual",
+        "time",
+        "units"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Mean parent household income in 2015 dollars",
+      "page": 1,
+      "bbox": [
+        234.29,
+        524.11,
+        520.9,
+        558.19
+      ],
+      "categories": [
+        "time",
+        "groups",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "parent_hh_income",
+      "matched_columns": [
+        "parent_hh_income"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E9",
+      "selection_roles": [
+        "definition",
+        "dollars",
+        "income_household",
+        "population",
+        "units"
+      ]
+    }
+  ],
+  "mapped_columns": [
+    "kid_hh_income",
+    "kid_hh_income_age26",
+    "kid_indiv_income",
+    "kid_indiv_income_age26",
+    "kid_wageflex",
+    "parent_hh_income",
+    "percentile"
+  ],
+  "unresolved_columns": [],
+  "warnings": [],
+  "csv_sha256": "edd10088f38945ce59b290d616c6d8969ffb265efa2efcd723a6379199959837",
+  "documentation_sha256": "5e191a7de659059101d0e0bc1f6d8a4fd802305eaddd3585e496257a7b696b3e",
+  "version": "5.0",
+  "word_budget": 120,
+  "code_sha256": "afb31af1f35297bda50e37dec29d2f95f852f2df537ae08ce4b9101010e5e2bf",
+  "dependencies": {
+    "fact_selection.py": "d50ea653993f30fa7ac99bc1edd15b93cd10b31ca2b52778ae205297d08e8138",
+    "structured_codebook_v3.py": "2b3d61da63b57da27fa266e5914de0c08cef629d2b1715988c83454f58727b72",
+    "local_codebook.py": "0a1afca5c1f9e7615fc673a7227fcf2400780ae75c24d492a256d5521a318e48"
+  },
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "selected_evidence": [
+    "E1",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9"
+  ],
+  "description": "This dataset contains 101 rows and 7 columns.\n\nThis table provides a crosswalk between parent and child income and wage percentile ranks and dollar values.\n\npercentile: Child or parent income percentile rank\n\nkid_hh_income: Mean child household income in 2015 dollars\n\nkid_indiv_income: Mean child individual income in 2015 dollars\n\nkid_wageflex: Mean child hourly wages in 2015 dollars\n\nkid_hh_income_age26: Mean child household income at age 26 in 2015 dollars\n\nkid_indiv_income_age26: Mean child individual income at age 26 in 2015 dollars\n\nparent_hh_income: Mean parent household income in 2015 dollars",
+  "available_but_unselected_roles": [],
+  "unselected_evidence": [
+    "E2"
+  ],
+  "limitation": "Whole source excerpts; lexical roles are not semantic completeness scores. Missing definitions, ambiguous document scope and extraction errors remain possible. Omitted evidence is explicit; no independent review."
+}

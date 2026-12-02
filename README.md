@@ -187,3 +187,7 @@ flowchart TD
 implement distinct evaluations. The initial one-table pilot is documented in
 [historical setup notes](docs/HISTORICAL_BASELINE_SETUP.md); it is not one of the ten
 tables in the current comparison.
+
+## Latest free extraction and selection hardening
+
+The V5 new-study experiment failed because of merged-cell binding and shared-document scope. V6 repairs those cases in development. On two further unused tables within known study families, V5 and V6 retain 7/11 fully supported targeted checks versus V4's 6/11. This is a small table-level gain, not proof of new-study generalization or beating AutoDDG. All 80 software tests pass; no models or paid calls were used. See the [complete results, retained failures and run instructions](local_prototype/evidence_v6/REPORT.md).

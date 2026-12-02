@@ -72,3 +72,7 @@ A separate local parser now uses physical PDF cell boundaries and explicit outco
 ## Fact selection and unseen-study evaluation
 
 The frozen v4 selector restores useful facts on the six development tables. On two unseen studies it retains 5/10 fully supported targeted checks versus 7/10 for v3, so it is not an overall improvement on this test. Read the [complete comparison and reproduction steps](selection_v4/REPORT.md). Both conditions run locally with no paid calls.
+
+## Latest free extraction and selection hardening
+
+The V5 new-study experiment failed because of merged-cell binding and shared-document scope. V6 repairs those cases in development. On two further unused tables within known study families, V5 and V6 retain 7/11 fully supported targeted checks versus V4's 6/11. This is a small table-level gain, not proof of new-study generalization or beating AutoDDG. All 80 software tests pass; no models or paid calls were used. See the [complete results, retained failures and run instructions](evidence_v6/REPORT.md).
