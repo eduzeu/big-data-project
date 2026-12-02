@@ -1,0 +1,361 @@
+{
+  "packet_sha256": "685d75fd5582edb2b473353031dc94b97300a8be6c1da681326ff29758e9e99a",
+  "verification": {
+    "csv_sha256": "0ccc030b1e91f9372fa4d7b05db971dfc2c842643dce0ec3ad7ad1f5fa9a604d",
+    "documentation_sha256": "763ea87999be324f4de707e849e4f092afc04e89ccc9e090908e10a35a5123e3",
+    "verified_quotes": 8,
+    "observed_rows": 2202,
+    "observed_columns": 15,
+    "source_files_verified": true
+  },
+  "status": "draft_requires_independent_review",
+  "description": "This dataset contains 2,202 rows and 15 columns. Rows represent colleges, college groups or the special attendance categories identified by super_opeid. par_q1 is the share of students whose parents fall in the bottom income quintile. mr_kq5_pq1 measures the joint share: bottom-quintile parents and top-quintile child income, divided by all students. kq5_cond_parq1 instead divides by students with bottom-quintile parents. par_median is the median across students\u2019 parent-household incomes, where each household\u2019s income is its average annual income over the child\u2019s ages 15\u201319, adjusted to 2015 dollars.",
+  "words": 84,
+  "word_budget": 120,
+  "audit": {
+    "description_sha256": "25b548788685f4ac52f3a3bf00aa902961605a84ad65cee3df2676953e7ac710",
+    "prior_reviews_bound_to_this_description": true,
+    "sentence_audit": [
+      {
+        "sentence_id": "S1",
+        "text": "This dataset contains information on various educational institutions across the United States, with 2,202 entries and 15 columns.",
+        "sentence_sha256": "0b1ad18a5a7193545e0280d8f0fa51aab03c922dc3f93e92c4b13fd4f77889ea",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": [
+          {
+            "check_id": "college_access_mobility:1",
+            "label": "supported",
+            "reason": "Explicit institutional entries."
+          }
+        ]
+      },
+      {
+        "sentence_id": "S2",
+        "text": "Each entry includes a unique identifier, the name of the institution, its location, and various financial metrics such as median parental income and median student income.",
+        "sentence_sha256": "bd98f48b6cac713c9036ed120c6b263cdf7a1a9f965b825803b7b3856fa15c98",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": [
+          {
+            "check_id": "college_access_mobility:4",
+            "label": "partial",
+            "reason": "Mentions median incomes but not per-household five-year averaging."
+          }
+        ]
+      },
+      {
+        "sentence_id": "S3",
+        "text": "The dataset also features key measurements like the first quartile of parental income and the top 1% income share.",
+        "sentence_sha256": "83c703e93d705a7a6074eb1339003770d15810af32e6a9afe8479c1fe0b63c36",
+        "status": "contains_prior_reviewed_error",
+        "supporting_fact_ids": [
+          "college_access_mobility:2"
+        ],
+        "rule_alerts": [
+          {
+            "rule": "possible_parent_income_group_mismatch",
+            "fact_ids": [
+              "college_access_mobility:2",
+              "college_access_mobility:3"
+            ],
+            "reason": "Reviewed parent-income grouping uses quintiles; sentence may describe quartiles."
+          }
+        ],
+        "imported_review_findings": [
+          {
+            "check_id": "college_access_mobility:2",
+            "label": "incorrect",
+            "reason": "Calls par_q1 first quartile, although this table uses bottom quintile."
+          }
+        ]
+      },
+      {
+        "sentence_id": "S4",
+        "text": "Additionally, it provides insights into trends and counts related to these institutions.",
+        "sentence_sha256": "5b9c3929f1afc88d450cb7627f5e710448e298a2f43dc260e1e9b6e1a3fe02b5",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S5",
+        "text": "The data is structured to facilitate analysis of educational and economic factors at both city and state levels, making it a valuable resource for researchers and policymakers.",
+        "sentence_sha256": "fc988bed44ee117b48507a6da43569f20cc3aa505049a3074de7a2644aadd2df",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      }
+    ],
+    "checklist": {
+      "row_unit": {
+        "fact_ids": [
+          "college_access_mobility:1"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "population": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      },
+      "time": {
+        "fact_ids": [
+          "college_access_mobility:4"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "measures": {
+        "fact_ids": [
+          "college_access_mobility:2",
+          "college_access_mobility:4"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "units": {
+        "fact_ids": [
+          "college_access_mobility:4"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "denominator": {
+        "fact_ids": [
+          "college_access_mobility:3"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "conditioning": {
+        "fact_ids": [
+          "college_access_mobility:2",
+          "college_access_mobility:3"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "uncertainty": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      }
+    },
+    "imported_target_reviews": [
+      {
+        "check_id": "college_access_mobility:1",
+        "fact_id": "college_access_mobility:1",
+        "target": "college reporting unit",
+        "label": "supported",
+        "reason": "Explicit institutional entries.",
+        "excerpt": "various educational institutions",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "college_access_mobility:2",
+        "fact_id": "college_access_mobility:2",
+        "target": "bottom parent income quintile rather than quartile",
+        "label": "incorrect",
+        "reason": "Calls par_q1 first quartile, although this table uses bottom quintile.",
+        "excerpt": "first quartile of parental income",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "college_access_mobility:3",
+        "fact_id": "college_access_mobility:3",
+        "target": "joint mobility share of all students versus conditional success rate",
+        "label": "omitted",
+        "reason": "No joint versus conditional denominator distinction.",
+        "excerpt": "",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "college_access_mobility:4",
+        "fact_id": "college_access_mobility:4",
+        "target": "per-household five-year income average versus across-student median",
+        "label": "partial",
+        "reason": "Mentions median incomes but not per-household five-year averaging.",
+        "excerpt": "median parental income and median student income",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      }
+    ],
+    "blocked_fact_ids": [],
+    "unreviewed_fact_ids": [],
+    "limitation": "Imported findings are existing source-review annotations, not automatic judgments. Unverified does not mean false. Category availability is not a semantic completeness score."
+  },
+  "edits": [
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S1",
+      "text": "This dataset contains information on various educational institutions across the United States, with 2,202 entries and 15 columns.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S2",
+      "text": "Each entry includes a unique identifier, the name of the institution, its location, and various financial metrics such as median parental income and median student income.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S3",
+      "text": "The dataset also features key measurements like the first quartile of parental income and the top 1% income share.",
+      "reason": "Not verified as a whole sentence",
+      "status": "contains_prior_reviewed_error"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S4",
+      "text": "Additionally, it provides insights into trends and counts related to these institutions.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S5",
+      "text": "The data is structured to facilitate analysis of educational and economic factors at both city and state levels, making it a valuable resource for researchers and policymakers.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "college_access_mobility:1",
+      "text": "Rows represent colleges, college groups or the special attendance categories identified by super_opeid.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "name Name of college (or college group)"
+        },
+        {
+          "page": 1,
+          "quote": "super_opeid Institution OPEID / Cluster ID when combining multiple OPEIDs: -99 = late goers"
+        },
+        {
+          "page": 1,
+          "quote": "-9 = Never attended college up to and including 2013"
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "college_access_mobility:2",
+      "text": "par_q1 is the share of students whose parents fall in the bottom income quintile.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "par_q1 Fraction of parents in the Bottom 20% of the income distribution"
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "college_access_mobility:3",
+      "text": "mr_kq5_pq1 measures the joint share: bottom-quintile parents and top-quintile child income, divided by all students. kq5_cond_parq1 instead divides by students with bottom-quintile parents.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "mr_kq5_pq1 Mobility Rate: Percent of students who have parents in the Bottom 20% of the income distribution and reach the Top 20% of the income distribution"
+        },
+        {
+          "page": 1,
+          "quote": "kq5_cond_parq1 Percent of children who reach the Top 20% of the income distribution among children with parents in the Bottom 20% of the income distribution"
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "college_access_mobility:4",
+      "text": "par_median is the median across students\u2019 parent-household incomes, where each household\u2019s income is its average annual income over the child\u2019s ages 15\u201319, adjusted to 2015 dollars.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "par_median Median parent household income"
+        },
+        {
+          "page": 1,
+          "quote": "We measure parental income as the average annual household total income before taxes and transfers (defined as Adjusted Gross Income) and adjusted for inflation to 2015 dollars over the five years when the child turned 15 -19."
+        }
+      ]
+    }
+  ],
+  "included_fact_ids": [
+    "college_access_mobility:1",
+    "college_access_mobility:2",
+    "college_access_mobility:3",
+    "college_access_mobility:4"
+  ],
+  "omitted_reviewed_fact_ids": [],
+  "unresolved_essential_fact_ids": [],
+  "checklist": {
+    "row_unit": {
+      "fact_ids": [
+        "college_access_mobility:1"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "college_access_mobility:1"
+      ]
+    },
+    "population": {
+      "fact_ids": [],
+      "state": "not_established_in_packet",
+      "included_fact_ids": []
+    },
+    "time": {
+      "fact_ids": [
+        "college_access_mobility:4"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "college_access_mobility:4"
+      ]
+    },
+    "measures": {
+      "fact_ids": [
+        "college_access_mobility:2",
+        "college_access_mobility:4"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "college_access_mobility:4",
+        "college_access_mobility:2"
+      ]
+    },
+    "units": {
+      "fact_ids": [
+        "college_access_mobility:4"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "college_access_mobility:4"
+      ]
+    },
+    "denominator": {
+      "fact_ids": [
+        "college_access_mobility:3"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "college_access_mobility:3"
+      ]
+    },
+    "conditioning": {
+      "fact_ids": [
+        "college_access_mobility:2",
+        "college_access_mobility:3"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "college_access_mobility:3",
+        "college_access_mobility:2"
+      ]
+    },
+    "uncertainty": {
+      "fact_ids": [],
+      "state": "not_established_in_packet",
+      "included_fact_ids": []
+    }
+  },
+  "independent_human_review_completed": false,
+  "method": "Deterministic assembly of reviewed facts with whole-sentence preservation. Not fresh model generation or an automatic semantic accuracy result."
+}

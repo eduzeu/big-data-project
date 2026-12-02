@@ -1,0 +1,355 @@
+{
+  "packet_sha256": "ffc807d5cbc22458ea8aaedaf9c98c7a658f62e71650d47828beeb378f72dfe9",
+  "verification": {
+    "csv_sha256": "174862d1ebedc009cde7945ac455d476fd7b6e3c39b3e82852ada5b6b94ba4a3",
+    "documentation_sha256": "8923d34722f3dadf5eac03f5484185713f227aa614e749b43dfaa947de2e67c8",
+    "verified_quotes": 8,
+    "observed_rows": 423,
+    "observed_columns": 17,
+    "source_files_verified": true
+  },
+  "status": "draft_requires_independent_review",
+  "description": "This dataset contains 423 rows and 17 columns. This dataset contains information from 423 educational institutions, detailing various metrics related to their patent activities. Each row represents a college or institution cluster, identified by super_opeid. inventor measures the share of students who are inventors; total_patents and total_cites are totals of patents granted to students and citations received. count_pq1 through count_pq5 count students by parental income quintile, while inventor_pq1 through inventor_pq5 give inventor shares within those groups. Students are assigned to the college they attended longest during ages 19\u201322; the sample covers the 1980\u20131984 birth cohorts.",
+  "words": 95,
+  "word_budget": 120,
+  "audit": {
+    "description_sha256": "ac2604e0d919a55941d3b285aad2e26055fe1cbc6bb5fe802c7c7edb75683a76",
+    "prior_reviews_bound_to_this_description": true,
+    "sentence_audit": [
+      {
+        "sentence_id": "S1",
+        "text": "This dataset contains information from 423 educational institutions, detailing various metrics related to their patent activities.",
+        "sentence_sha256": "504b4fc61ab511be2cf56c4f8d2b925a85b49726cc3d1ae0f4170e630511ab6e",
+        "status": "reviewed_supported_sentence",
+        "supporting_fact_ids": [
+          "inventors_college:1",
+          "inventors_college:2",
+          "inventors_college:3",
+          "inventors_college:4"
+        ],
+        "rule_alerts": [],
+        "imported_review_findings": [
+          {
+            "check_id": "inventors_college:1",
+            "label": "supported",
+            "reason": "Institutions are the entries."
+          }
+        ]
+      },
+      {
+        "sentence_id": "S2",
+        "text": "Each entry includes a unique identifier for the institution, the institution's name, and counts of patents filed over five different periods.",
+        "sentence_sha256": "54b155b70af9d49758aaaf7174d22492ec7f9cf156d1b2e7e0d63935eec25eb3",
+        "status": "contains_prior_reviewed_error",
+        "supporting_fact_ids": [
+          "inventors_college:2"
+        ],
+        "rule_alerts": [],
+        "imported_review_findings": [
+          {
+            "check_id": "inventors_college:2",
+            "label": "incorrect",
+            "reason": "Invents counts of patents filed in five periods."
+          }
+        ]
+      },
+      {
+        "sentence_id": "S3",
+        "text": "Additionally, it provides insights into the number of inventors associated with these patents and their citation metrics.",
+        "sentence_sha256": "faec4d238531477998c4bfde2fc6cfa0ff8a3aa9a58135af592d701ec8a88076",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S4",
+        "text": "The dataset features a range of values for total patents and total citations, highlighting the varying levels of innovation across institutions.",
+        "sentence_sha256": "7382bdaae3d5ca387e84fa936cd2a3f13dbd816961120e1234bc42f551b44780",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S5",
+        "text": "The semantic profile indicates that the data is primarily used for measurement and aggregation, making it valuable for analyzing trends in educational patenting.",
+        "sentence_sha256": "76705476cf898c58de5bdcc42c66e28e5890b7eebc7714958c1416b7a41b20c8",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      }
+    ],
+    "checklist": {
+      "row_unit": {
+        "fact_ids": [
+          "inventors_college:1"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "population": {
+        "fact_ids": [
+          "inventors_college:4"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "time": {
+        "fact_ids": [
+          "inventors_college:4"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "measures": {
+        "fact_ids": [
+          "inventors_college:2"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "units": {
+        "fact_ids": [
+          "inventors_college:2"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "denominator": {
+        "fact_ids": [
+          "inventors_college:3"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "conditioning": {
+        "fact_ids": [
+          "inventors_college:3"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "uncertainty": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      }
+    },
+    "imported_target_reviews": [
+      {
+        "check_id": "inventors_college:1",
+        "fact_id": "inventors_college:1",
+        "target": "college row unit",
+        "label": "supported",
+        "reason": "Institutions are the entries.",
+        "excerpt": "423 educational institutions",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "inventors_college:2",
+        "fact_id": "inventors_college:2",
+        "target": "inventor shares and patent/citation totals rather than counts of filings in five periods",
+        "label": "incorrect",
+        "reason": "Invents counts of patents filed in five periods.",
+        "excerpt": "counts of patents filed over five different periods",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "inventors_college:3",
+        "fact_id": "inventors_college:3",
+        "target": "parent income quintiles",
+        "label": "omitted",
+        "reason": "No parental income grouping definition.",
+        "excerpt": "",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "inventors_college:4",
+        "fact_id": "inventors_college:4",
+        "target": "college assigned by most attendance in ages 19-22",
+        "label": "omitted",
+        "reason": "No attendance-age assignment definition.",
+        "excerpt": "",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      }
+    ],
+    "blocked_fact_ids": [],
+    "unreviewed_fact_ids": [],
+    "limitation": "Imported findings are existing source-review annotations, not automatic judgments. Unverified does not mean false. Category availability is not a semantic completeness score."
+  },
+  "edits": [
+    {
+      "operation": "keep",
+      "sentence_id": "S1",
+      "text": "This dataset contains information from 423 educational institutions, detailing various metrics related to their patent activities.",
+      "fact_ids": [
+        "inventors_college:1",
+        "inventors_college:2",
+        "inventors_college:3",
+        "inventors_college:4"
+      ]
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S2",
+      "text": "Each entry includes a unique identifier for the institution, the institution's name, and counts of patents filed over five different periods.",
+      "reason": "Not verified as a whole sentence",
+      "status": "contains_prior_reviewed_error"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S3",
+      "text": "Additionally, it provides insights into the number of inventors associated with these patents and their citation metrics.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S4",
+      "text": "The dataset features a range of values for total patents and total citations, highlighting the varying levels of innovation across institutions.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S5",
+      "text": "The semantic profile indicates that the data is primarily used for measurement and aggregation, making it valuable for analyzing trends in educational patenting.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "inventors_college:1",
+      "text": "Each row represents a college or institution cluster, identified by super_opeid.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is one row in this table for each college."
+        },
+        {
+          "page": 2,
+          "quote": "super_opeid Institution OPEID / Cluster ID when combining multiple OPEIDs"
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "inventors_college:2",
+      "text": "inventor measures the share of students who are inventors; total_patents and total_cites are totals of patents granted to students and citations received.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "inventor Share of inventors among students"
+        },
+        {
+          "page": 2,
+          "quote": "total_patents Total number of patents granted to students total_cites Total number of patent citations obtained by students"
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "inventors_college:3",
+      "text": "count_pq1 through count_pq5 count students by parental income quintile, while inventor_pq1 through inventor_pq5 give inventor shares within those groups.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "count_pq_[quintile] Number of students with parents in quintile [quintile] of the income distribution"
+        },
+        {
+          "page": 2,
+          "quote": "inventor_pq_[quintile] Share of inventors among students with parents in quintile [quintile] of the income distribution"
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "inventors_college:4",
+      "text": "Students are assigned to the college they attended longest during ages 19\u201322; the sample covers the 1980\u20131984 birth cohorts.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "the institution the child attended for the greatest amount of time during the four calendar years in which the child turned 19-22."
+        },
+        {
+          "page": 1,
+          "quote": "The sample includes all children born in the 1980-84 birth cohorts"
+        }
+      ]
+    }
+  ],
+  "included_fact_ids": [
+    "inventors_college:1",
+    "inventors_college:2",
+    "inventors_college:3",
+    "inventors_college:4"
+  ],
+  "omitted_reviewed_fact_ids": [],
+  "unresolved_essential_fact_ids": [],
+  "checklist": {
+    "row_unit": {
+      "fact_ids": [
+        "inventors_college:1"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "inventors_college:1"
+      ]
+    },
+    "population": {
+      "fact_ids": [
+        "inventors_college:4"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "inventors_college:4"
+      ]
+    },
+    "time": {
+      "fact_ids": [
+        "inventors_college:4"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "inventors_college:4"
+      ]
+    },
+    "measures": {
+      "fact_ids": [
+        "inventors_college:2"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "inventors_college:2"
+      ]
+    },
+    "units": {
+      "fact_ids": [
+        "inventors_college:2"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "inventors_college:2"
+      ]
+    },
+    "denominator": {
+      "fact_ids": [
+        "inventors_college:3"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "inventors_college:3"
+      ]
+    },
+    "conditioning": {
+      "fact_ids": [
+        "inventors_college:3"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "inventors_college:3"
+      ]
+    },
+    "uncertainty": {
+      "fact_ids": [],
+      "state": "not_established_in_packet",
+      "included_fact_ids": []
+    }
+  },
+  "independent_human_review_completed": false,
+  "method": "Deterministic assembly of reviewed facts with whole-sentence preservation. Not fresh model generation or an automatic semantic accuracy result."
+}

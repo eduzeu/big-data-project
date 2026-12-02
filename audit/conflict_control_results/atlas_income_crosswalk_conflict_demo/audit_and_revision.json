@@ -1,0 +1,83 @@
+{
+  "packet_sha256": "3cd8d2d1415c4e3170bbceaa77f9d7d0c575bc16d9301171eabfcfcdcd9bb602",
+  "verification": {
+    "csv_sha256": "edd10088f38945ce59b290d616c6d8969ffb265efa2efcd723a6379199959837",
+    "documentation_sha256": "5e191a7de659059101d0e0bc1f6d8a4fd802305eaddd3585e496257a7b696b3e",
+    "verified_quotes": 2,
+    "observed_rows": 101,
+    "observed_columns": 7,
+    "source_files_verified": true
+  },
+  "status": "blocked_source_conflict",
+  "description": null,
+  "audit": {
+    "description_sha256": "2c5edddd9f7b7e6712b4843acb68483963f581bc49cdb841b369acd4bdae572e",
+    "prior_reviews_bound_to_this_description": false,
+    "sentence_audit": [
+      {
+        "sentence_id": "S1",
+        "text": "This dataset contains 101 rows and 7 columns.",
+        "sentence_sha256": "3958812b7fe58c9c3c19029468325f764649f137de89a5b7f255165b3622261c",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S2",
+        "text": "This table provides a crosswalk between parent and child income and wage percentile ranks and dollar values.\n\npercentile: Child or parent income percentile rank\n\nkid_hh_income: Mean child household income in 2015 dollars\n\nkid_indiv_income: Mean child individual income in 2015 dollars\n\nkid_wageflex: Mean child hourly wages in 2015 dollars\n\nkid_hh_income_age26: Mean child household income at age 26 in 2015 dollars\n\nkid_indiv_income_age26: Mean child individual income at age 26 in 2015 dollars\n\nparent_hh_income: Mean parent household income in 2015 dollars",
+        "sentence_sha256": "0b2680daa4e4abbe8363fe5b90d9fe43cf5dfbc5af92367d603bf17d690cd1d5",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      }
+    ],
+    "checklist": {
+      "row_unit": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      },
+      "population": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      },
+      "time": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      },
+      "measures": {
+        "fact_ids": [
+          "threshold_vs_mean"
+        ],
+        "state": "source_conflict"
+      },
+      "units": {
+        "fact_ids": [
+          "threshold_vs_mean"
+        ],
+        "state": "source_conflict"
+      },
+      "denominator": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      },
+      "conditioning": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      },
+      "uncertainty": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      }
+    },
+    "imported_target_reviews": [],
+    "blocked_fact_ids": [
+      "threshold_vs_mean"
+    ],
+    "unreviewed_fact_ids": [],
+    "limitation": "Imported findings are existing source-review annotations, not automatic judgments. Unverified does not mean false. Category availability is not a semantic completeness score."
+  },
+  "edits": [],
+  "reason": "Resolve the flagged source disagreement before automatically revising the description."
+}

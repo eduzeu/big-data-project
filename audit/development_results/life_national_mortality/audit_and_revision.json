@@ -1,0 +1,354 @@
+{
+  "packet_sha256": "68e3686089308cd6aca624ddcef818f22ee2925eaf47d1af9e2b1a16d04c4b63",
+  "verification": {
+    "csv_sha256": "191d50519fda18a2db40027725dded39d1a9305908d45b3945e3fc75285cd3e4",
+    "documentation_sha256": "7e1722d6fd43d843ee8ec442a2da4c810fc96b21d01cc52ca0c85ec88a71d57b",
+    "verified_quotes": 7,
+    "observed_rows": 85400,
+    "observed_columns": 8,
+    "source_files_verified": true
+  },
+  "status": "draft_requires_independent_review",
+  "description": "This dataset contains 85,400 rows and 8 columns. Rows contain aggregated mortality-rate cells. Cells are grouped by gender, age at death, year of death and household-income percentile. mortrate uses count, the count at the beginning of the year, as its denominator; hh_inc records mean household income. Income is measured two years earlier at ages 40\u201363 and at age 61 for deaths at ages 64\u201376; lag gives the interval.",
+  "words": 68,
+  "word_budget": 120,
+  "audit": {
+    "description_sha256": "ee86b875bff2b587118b19f964547114aa844d8affb9c9259990025de361813f",
+    "prior_reviews_bound_to_this_description": true,
+    "sentence_audit": [
+      {
+        "sentence_id": "S1",
+        "text": "This dataset contains 85,400 rows and 8 columns, providing insights into various demographic and financial metrics.",
+        "sentence_sha256": "819f166d3b9801ff349d73e0f53e01d62ef5956beda322c0c777e16ab2280143",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S2",
+        "text": "It includes information on individuals, such as gender, age, and household income, as well as mortality rates and percentile rankings.",
+        "sentence_sha256": "2b57a60d8a846645a5cfb24544a28150414c072ca236732ee5c5581473755d7c",
+        "status": "contains_prior_reviewed_error",
+        "supporting_fact_ids": [
+          "life_national_mortality:1"
+        ],
+        "rule_alerts": [],
+        "imported_review_findings": [
+          {
+            "check_id": "life_national_mortality:1",
+            "label": "incorrect",
+            "reason": "Calls rows information on individuals."
+          },
+          {
+            "check_id": "life_national_mortality:2",
+            "label": "partial",
+            "reason": "Names demographic fields and years without clearly defining their joint cell grouping."
+          }
+        ]
+      },
+      {
+        "sentence_id": "S3",
+        "text": "The age of individuals ranges from 40 to 76 years, with a mean age of approximately 55.",
+        "sentence_sha256": "ce1a7eea6581838cd72d1e10be1a4e68cca6d447951cd1ac32559d8e299dd263",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S4",
+        "text": "The dataset spans years from 2001 to 2014, capturing temporal trends.",
+        "sentence_sha256": "5905c9b642d319beacd1ecb16f3f332a824b36ad7f9098cfe7ff1692218d4e3d",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S5",
+        "text": "Key metrics include a mean household income of about $97,996 and a mortality rate with a mean of 0.0061.",
+        "sentence_sha256": "4111b47f568eb218f6f0611ee3fcb93b3e999e749c6e14f33243dbee2f4b77e2",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S6",
+        "text": "The data is valuable for analyzing healthcare outcomes and financial conditions across different demographics.",
+        "sentence_sha256": "6711b245b64a590669147a7b79beabd6b124f815a8031252d309e8a293883f14",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      }
+    ],
+    "checklist": {
+      "row_unit": {
+        "fact_ids": [
+          "life_national_mortality:1"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "population": {
+        "fact_ids": [
+          "life_national_mortality:2"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "time": {
+        "fact_ids": [
+          "life_national_mortality:2",
+          "life_national_mortality:4"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "measures": {
+        "fact_ids": [
+          "life_national_mortality:3"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "units": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      },
+      "denominator": {
+        "fact_ids": [
+          "life_national_mortality:3"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "conditioning": {
+        "fact_ids": [
+          "life_national_mortality:2"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "uncertainty": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      }
+    },
+    "imported_target_reviews": [
+      {
+        "check_id": "life_national_mortality:1",
+        "fact_id": "life_national_mortality:1",
+        "target": "aggregated mortality cell rather than individual record",
+        "label": "incorrect",
+        "reason": "Calls rows information on individuals.",
+        "excerpt": "information on individuals",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "life_national_mortality:2",
+        "fact_id": "life_national_mortality:2",
+        "target": "gender-age-year-income-percentile cell grouping",
+        "label": "partial",
+        "reason": "Names demographic fields and years without clearly defining their joint cell grouping.",
+        "excerpt": "gender, age, and household income",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "life_national_mortality:3",
+        "fact_id": "life_national_mortality:3",
+        "target": "mortality rate denominator is beginning-of-year count",
+        "label": "omitted",
+        "reason": "Mean mortality statistic does not define the rate denominator.",
+        "excerpt": "",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "life_national_mortality:4",
+        "fact_id": "life_national_mortality:4",
+        "target": "income lag two years at ages 40-63 and income at age 61 for ages 64-76",
+        "label": "omitted",
+        "reason": "No income lag definition.",
+        "excerpt": "",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      }
+    ],
+    "blocked_fact_ids": [],
+    "unreviewed_fact_ids": [],
+    "limitation": "Imported findings are existing source-review annotations, not automatic judgments. Unverified does not mean false. Category availability is not a semantic completeness score."
+  },
+  "edits": [
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S1",
+      "text": "This dataset contains 85,400 rows and 8 columns, providing insights into various demographic and financial metrics.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S2",
+      "text": "It includes information on individuals, such as gender, age, and household income, as well as mortality rates and percentile rankings.",
+      "reason": "Not verified as a whole sentence",
+      "status": "contains_prior_reviewed_error"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S3",
+      "text": "The age of individuals ranges from 40 to 76 years, with a mean age of approximately 55.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S4",
+      "text": "The dataset spans years from 2001 to 2014, capturing temporal trends.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S5",
+      "text": "Key metrics include a mean household income of about $97,996 and a mortality rate with a mean of 0.0061.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S6",
+      "text": "The data is valuable for analyzing healthcare outcomes and financial conditions across different demographics.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "life_national_mortality:1",
+      "text": "Rows contain aggregated mortality-rate cells.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "This table reports US mortality rates by gender, age, year and household income percentile."
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "life_national_mortality:2",
+      "text": "Cells are grouped by gender, age at death, year of death and household-income percentile.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "gnd Gender pctile Household Income Percentile age_at_d Age at Death yod Year of Death"
+        },
+        {
+          "page": 1,
+          "quote": "This table reports US mortality rates by gender, age, year and household income percentile."
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "life_national_mortality:3",
+      "text": "mortrate uses count, the count at the beginning of the year, as its denominator; hh_inc records mean household income.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "count Count at Beginning of Year (mortrate denominator)"
+        },
+        {
+          "page": 1,
+          "quote": "hh_inc Mean Household Income"
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "life_national_mortality:4",
+      "text": "Income is measured two years earlier at ages 40\u201363 and at age 61 for deaths at ages 64\u201376; lag gives the interval.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Household incomes are measured two years prior to the mortality rate for mortality rates at ages 40-63, and at age 61 for mortality rates at ages 64-76."
+        },
+        {
+          "page": 1,
+          "quote": "The \u201clag\u201d variable indicates the number of years between measurement of income and mortality."
+        }
+      ]
+    }
+  ],
+  "included_fact_ids": [
+    "life_national_mortality:1",
+    "life_national_mortality:2",
+    "life_national_mortality:3",
+    "life_national_mortality:4"
+  ],
+  "omitted_reviewed_fact_ids": [],
+  "unresolved_essential_fact_ids": [],
+  "checklist": {
+    "row_unit": {
+      "fact_ids": [
+        "life_national_mortality:1"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "life_national_mortality:1"
+      ]
+    },
+    "population": {
+      "fact_ids": [
+        "life_national_mortality:2"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "life_national_mortality:2"
+      ]
+    },
+    "time": {
+      "fact_ids": [
+        "life_national_mortality:2",
+        "life_national_mortality:4"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "life_national_mortality:2",
+        "life_national_mortality:4"
+      ]
+    },
+    "measures": {
+      "fact_ids": [
+        "life_national_mortality:3"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "life_national_mortality:3"
+      ]
+    },
+    "units": {
+      "fact_ids": [],
+      "state": "not_established_in_packet",
+      "included_fact_ids": []
+    },
+    "denominator": {
+      "fact_ids": [
+        "life_national_mortality:3"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "life_national_mortality:3"
+      ]
+    },
+    "conditioning": {
+      "fact_ids": [
+        "life_national_mortality:2"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "life_national_mortality:2"
+      ]
+    },
+    "uncertainty": {
+      "fact_ids": [],
+      "state": "not_established_in_packet",
+      "included_fact_ids": []
+    }
+  },
+  "independent_human_review_completed": false,
+  "method": "Deterministic assembly of reviewed facts with whole-sentence preservation. Not fresh model generation or an automatic semantic accuracy result."
+}

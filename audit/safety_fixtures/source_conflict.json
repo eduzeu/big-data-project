@@ -1,0 +1,41 @@
+{
+  "dataset_id": "atlas_income_crosswalk_conflict_demo",
+  "baseline_origin": "local_excerpt_fixture_not_AutoDDG",
+  "baseline": "This dataset contains 101 rows and 7 columns.\n\nThis table provides a crosswalk between parent and child income and wage percentile ranks and dollar values.\n\npercentile: Child or parent income percentile rank\n\nkid_hh_income: Mean child household income in 2015 dollars\n\nkid_indiv_income: Mean child individual income in 2015 dollars\n\nkid_wageflex: Mean child hourly wages in 2015 dollars\n\nkid_hh_income_age26: Mean child household income at age 26 in 2015 dollars\n\nkid_indiv_income_age26: Mean child individual income at age 26 in 2015 dollars\n\nparent_hh_income: Mean parent household income in 2015 dollars",
+  "baseline_sha256": "2c5edddd9f7b7e6712b4843acb68483963f581bc49cdb841b369acd4bdae572e",
+  "reviews_description_sha256": null,
+  "csv_filename": "pctile_to_dollar_cw.csv",
+  "csv_sha256": "edd10088f38945ce59b290d616c6d8969ffb265efa2efcd723a6379199959837",
+  "documentation": {
+    "filename": "Codebook-for-Table-8.pdf",
+    "sha256": "5e191a7de659059101d0e0bc1f6d8a4fd802305eaddd3585e496257a7b696b3e"
+  },
+  "rows": 101,
+  "columns": 7,
+  "facts": [
+    {
+      "fact_id": "threshold_vs_mean",
+      "text": "The documentation disagrees about the statistic.",
+      "categories": [
+        "measures",
+        "units"
+      ],
+      "essential": true,
+      "priority": 0,
+      "review_state": "source_conflict",
+      "review_note": "Introductory minimum/threshold wording differs from Mean field labels; no independent resolution.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "For each income (or wage) percentile bin, we report the interpolated threshold values, i.e. the interpolated minimum income (or wage) for all people within that bin."
+        },
+        {
+          "page": 1,
+          "quote": "kid_hh_income Mean child household income in 2015 dollars"
+        }
+      ]
+    }
+  ],
+  "sentence_reviews": [],
+  "coverage_review": []
+}

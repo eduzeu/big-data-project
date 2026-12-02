@@ -1,0 +1,148 @@
+{
+  "dataset_id": "college_access_mobility",
+  "baseline_origin": "saved_original_AutoDDG_csv_baseline",
+  "baseline": "This dataset contains information on various educational institutions across the United States, with 2,202 entries and 15 columns. Each entry includes a unique identifier, the name of the institution, its location, and various financial metrics such as median parental income and median student income. The dataset also features key measurements like the first quartile of parental income and the top 1% income share. Additionally, it provides insights into trends and counts related to these institutions. The data is structured to facilitate analysis of educational and economic factors at both city and state levels, making it a valuable resource for researchers and policymakers.",
+  "baseline_sha256": "25b548788685f4ac52f3a3bf00aa902961605a84ad65cee3df2676953e7ac710",
+  "reviews_description_sha256": "25b548788685f4ac52f3a3bf00aa902961605a84ad65cee3df2676953e7ac710",
+  "csv_filename": "mrc_table1.csv",
+  "baseline_generation_sha256": "3923c16affc716505cd182aacbca074dbf2fec75a966d67cf384aa6cd8abd879",
+  "upstream_review_sha256": "00cd18218badb5834464a31c4069730750f87d84a8d891f2f0cba5378e34e187",
+  "csv_sha256": "0ccc030b1e91f9372fa4d7b05db971dfc2c842643dce0ec3ad7ad1f5fa9a604d",
+  "documentation": {
+    "filename": "Codebook-MRC-Table-1.pdf",
+    "sha256": "763ea87999be324f4de707e849e4f092afc04e89ccc9e090908e10a35a5123e3",
+    "same_source_folder": true
+  },
+  "rows": 2202,
+  "columns": 15,
+  "facts": [
+    {
+      "fact_id": "college_access_mobility:1",
+      "text": "Rows represent colleges, college groups or the special attendance categories identified by super_opeid.",
+      "categories": [
+        "row_unit"
+      ],
+      "essential": true,
+      "priority": 0,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "name Name of college (or college group)"
+        },
+        {
+          "page": 1,
+          "quote": "super_opeid Institution OPEID / Cluster ID when combining multiple OPEIDs: -99 = late goers"
+        },
+        {
+          "page": 1,
+          "quote": "-9 = Never attended college up to and including 2013"
+        }
+      ]
+    },
+    {
+      "fact_id": "college_access_mobility:2",
+      "text": "par_q1 is the share of students whose parents fall in the bottom income quintile.",
+      "categories": [
+        "measures",
+        "conditioning"
+      ],
+      "essential": true,
+      "priority": 1,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "par_q1 Fraction of parents in the Bottom 20% of the income distribution"
+        }
+      ]
+    },
+    {
+      "fact_id": "college_access_mobility:3",
+      "text": "mr_kq5_pq1 measures the joint share: bottom-quintile parents and top-quintile child income, divided by all students. kq5_cond_parq1 instead divides by students with bottom-quintile parents.",
+      "categories": [
+        "denominator",
+        "conditioning"
+      ],
+      "essential": true,
+      "priority": 2,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "mr_kq5_pq1 Mobility Rate: Percent of students who have parents in the Bottom 20% of the income distribution and reach the Top 20% of the income distribution"
+        },
+        {
+          "page": 1,
+          "quote": "kq5_cond_parq1 Percent of children who reach the Top 20% of the income distribution among children with parents in the Bottom 20% of the income distribution"
+        }
+      ]
+    },
+    {
+      "fact_id": "college_access_mobility:4",
+      "text": "par_median is the median across students\u2019 parent-household incomes, where each household\u2019s income is its average annual income over the child\u2019s ages 15\u201319, adjusted to 2015 dollars.",
+      "categories": [
+        "measures",
+        "time",
+        "units"
+      ],
+      "essential": true,
+      "priority": 3,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "par_median Median parent household income"
+        },
+        {
+          "page": 1,
+          "quote": "We measure parental income as the average annual household total income before taxes and transfers (defined as Adjusted Gross Income) and adjusted for inflation to 2015 dollars over the five years when the child turned 15 -19."
+        }
+      ]
+    }
+  ],
+  "sentence_reviews": [],
+  "coverage_review": [
+    {
+      "check_id": "college_access_mobility:1",
+      "fact_id": "college_access_mobility:1",
+      "target": "college reporting unit",
+      "label": "supported",
+      "reason": "Explicit institutional entries.",
+      "excerpt": "various educational institutions",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "college_access_mobility:2",
+      "fact_id": "college_access_mobility:2",
+      "target": "bottom parent income quintile rather than quartile",
+      "label": "incorrect",
+      "reason": "Calls par_q1 first quartile, although this table uses bottom quintile.",
+      "excerpt": "first quartile of parental income",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "college_access_mobility:3",
+      "fact_id": "college_access_mobility:3",
+      "target": "joint mobility share of all students versus conditional success rate",
+      "label": "omitted",
+      "reason": "No joint versus conditional denominator distinction.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "college_access_mobility:4",
+      "fact_id": "college_access_mobility:4",
+      "target": "per-household five-year income average versus across-student median",
+      "label": "partial",
+      "reason": "Mentions median incomes but not per-household five-year averaging.",
+      "excerpt": "median parental income and median student income",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    }
+  ],
+  "limitation": "Known development facts and reviews reused from manual_v1; this is a workflow test, not a new accuracy benchmark."
+}

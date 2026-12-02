@@ -76,3 +76,7 @@ The frozen v4 selector restores useful facts on the six development tables. On t
 ## Latest free extraction and selection hardening
 
 The V5 new-study experiment failed because of merged-cell binding and shared-document scope. V6 repairs those cases in development. On two further unused tables within known study families, V5 and V6 retain 7/11 fully supported targeted checks versus V4's 6/11. This is a small table-level gain, not proof of new-study generalization or beating AutoDDG. All 80 software tests pass; no models or paid calls were used. See the [complete results, retained failures and run instructions](evidence_v6/REPORT.md).
+
+## Review-gated audit around saved AutoDDG output
+
+The new stage binds source evidence to saved descriptions, flags narrow candidate mismatches, preserves reviewed whole sentences and assembles traceable drafts. It runs on the ten original baselines with reused source-reviewed facts; source conflicts and unreviewed candidates block revision. All 95 software tests pass with no model or paid calls. This is an annotation-assisted workflow, not a new semantic accuracy result. [Workflow, outputs and limitations](../audit/README.md).

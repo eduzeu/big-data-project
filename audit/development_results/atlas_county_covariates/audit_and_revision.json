@@ -1,0 +1,326 @@
+{
+  "packet_sha256": "d3bebd681eb59fddbc7de538f060d1f6a76a726da4ca1f9b0bc7e90da64f37ea",
+  "verification": {
+    "csv_sha256": "4eb4f2f89292eb8f1d299bf104f870247ec432fe572a46e42fda89ec5ac98416",
+    "documentation_sha256": "1f93915a6f478f92f392a911bff6e06b7d14b714ab83d1b0491e513ee2b1479b",
+    "verified_quotes": 8,
+    "observed_rows": 3221,
+    "observed_columns": 35,
+    "source_files_verified": true
+  },
+  "status": "draft_requires_independent_review",
+  "description": "This dataset contains 3,221 rows and 35 columns. Each row represents one county, identified by state and county FIPS codes. Income fields include mean and median household income; poverty fields measure the share of individuals below the federal poverty line. Dates vary by measure: hhinc_mean2000 uses the 2000 Census, med_hhinc2016 uses the 2012\u20132016 ACS, and job_density_2013 measures jobs per square mile. County covariates generally use population-weighted tract means; exceptions are ann_avg_job_growth_2004_2013, job_density_2013 and popdensity.",
+  "words": 74,
+  "word_budget": 120,
+  "audit": {
+    "description_sha256": "c2d18aca2ac6cfece994d413fbeea84af59fec2addec209d16bbf11b263a23af",
+    "prior_reviews_bound_to_this_description": true,
+    "sentence_audit": [
+      {
+        "sentence_id": "S1",
+        "text": "This dataset contains 3,221 rows and 35 columns, providing a comprehensive overview of various socio-economic and demographic factors across different counties and cities in the United States.",
+        "sentence_sha256": "d95850927d647f2dc42ca66871899adf7aaf3326414caf5de80beab93c6791c7",
+        "status": "contains_prior_reviewed_error",
+        "supporting_fact_ids": [
+          "atlas_county_covariates:1"
+        ],
+        "rule_alerts": [],
+        "imported_review_findings": [
+          {
+            "check_id": "atlas_county_covariates:1",
+            "label": "incorrect",
+            "reason": "Implies counties and cities as observation units."
+          }
+        ]
+      },
+      {
+        "sentence_id": "S2",
+        "text": "Key metrics include median household income, poverty rates, educational attainment, and population demographics from 1990 to 2016.",
+        "sentence_sha256": "5e2340b2ee1d16ec2907ce736093e136f8b753a0a2042b99d638fa21bfcf2c35",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": [
+          {
+            "check_id": "atlas_county_covariates:2",
+            "label": "supported",
+            "reason": "Names income and poverty measures."
+          },
+          {
+            "check_id": "atlas_county_covariates:3",
+            "label": "partial",
+            "reason": "The baseline gives the overall span 1990\u20132016 but does not associate individual variables with their measurement years or survey windows."
+          }
+        ]
+      },
+      {
+        "sentence_id": "S3",
+        "text": "The dataset also features commuting times and job growth statistics, offering insights into transportation and employment trends.",
+        "sentence_sha256": "2671013ac0749b4d95427bddb0d0ed3b4f0ad381ee9ba871a58c368ecc463e21",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S4",
+        "text": "Each column represents specific measurements related to location, financial metrics, and demographic statistics, making it a valuable resource for analyzing regional disparities and trends over time.",
+        "sentence_sha256": "0ae9641ebe6784da74f8cdcc12777eac1a916c973bd184f956a30d7d7c817f2f",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      }
+    ],
+    "checklist": {
+      "row_unit": {
+        "fact_ids": [
+          "atlas_county_covariates:1"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "population": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      },
+      "time": {
+        "fact_ids": [
+          "atlas_county_covariates:3"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "measures": {
+        "fact_ids": [
+          "atlas_county_covariates:2"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "units": {
+        "fact_ids": [
+          "atlas_county_covariates:2",
+          "atlas_county_covariates:3"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "denominator": {
+        "fact_ids": [
+          "atlas_county_covariates:4"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "conditioning": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      },
+      "uncertainty": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      }
+    },
+    "imported_target_reviews": [
+      {
+        "check_id": "atlas_county_covariates:1",
+        "fact_id": "atlas_county_covariates:1",
+        "target": "county row unit rather than mixed counties/cities",
+        "label": "incorrect",
+        "reason": "Implies counties and cities as observation units.",
+        "excerpt": "counties and cities",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "atlas_county_covariates:2",
+        "fact_id": "atlas_county_covariates:2",
+        "target": "income and poverty measures",
+        "label": "supported",
+        "reason": "Names income and poverty measures.",
+        "excerpt": "median household income, poverty rates",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "atlas_county_covariates:3",
+        "fact_id": "atlas_county_covariates:3",
+        "target": "variable-specific measurement periods",
+        "label": "partial",
+        "reason": "The baseline gives the overall span 1990\u20132016 but does not associate individual variables with their measurement years or survey windows.",
+        "excerpt": "from 1990 to 2016",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "atlas_county_covariates:4",
+        "fact_id": "atlas_county_covariates:4",
+        "target": "generally population-weighted tract aggregation with exceptions",
+        "label": "omitted",
+        "reason": "No aggregation rule.",
+        "excerpt": "",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      }
+    ],
+    "blocked_fact_ids": [],
+    "unreviewed_fact_ids": [],
+    "limitation": "Imported findings are existing source-review annotations, not automatic judgments. Unverified does not mean false. Category availability is not a semantic completeness score."
+  },
+  "edits": [
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S1",
+      "text": "This dataset contains 3,221 rows and 35 columns, providing a comprehensive overview of various socio-economic and demographic factors across different counties and cities in the United States.",
+      "reason": "Not verified as a whole sentence",
+      "status": "contains_prior_reviewed_error"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S2",
+      "text": "Key metrics include median household income, poverty rates, educational attainment, and population demographics from 1990 to 2016.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S3",
+      "text": "The dataset also features commuting times and job growth statistics, offering insights into transportation and employment trends.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S4",
+      "text": "Each column represents specific measurements related to location, financial metrics, and demographic statistics, making it a valuable resource for analyzing regional disparities and trends over time.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "atlas_county_covariates:1",
+      "text": "Each row represents one county, identified by state and county FIPS codes.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Each county is uniquely identified by two identifiers \u2013 state and county (2010 FIPS)."
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "atlas_county_covariates:2",
+      "text": "Income fields include mean and median household income; poverty fields measure the share of individuals below the federal poverty line.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "hhinc_mean2000 Mean household income."
+        },
+        {
+          "page": 2,
+          "quote": "med_hhinc[year] Median household income."
+        },
+        {
+          "page": 3,
+          "quote": "Share of individuals in the county below the federal poverty line"
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "atlas_county_covariates:3",
+      "text": "Dates vary by measure: hhinc_mean2000 uses the 2000 Census, med_hhinc2016 uses the 2012\u20132016 ACS, and job_density_2013 measures jobs per square mile.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "hhinc_mean2000 Mean household income. Obtained from 2000 Decennial Census"
+        },
+        {
+          "page": 2,
+          "quote": "the data for 2016 comes from the 2012-2016 American Community Survey."
+        },
+        {
+          "page": 2,
+          "quote": "job_density_2013 Number of jobs per square mile in each county."
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "atlas_county_covariates:4",
+      "text": "County covariates generally use population-weighted tract means; exceptions are ann_avg_job_growth_2004_2013, job_density_2013 and popdensity.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "All county-level covariates are computed as the population weighted means of the corresponding tract-level covariate, except for: ann_avg_job_growth_2004_2013, job_density_2013, and popdensity."
+        }
+      ]
+    }
+  ],
+  "included_fact_ids": [
+    "atlas_county_covariates:1",
+    "atlas_county_covariates:2",
+    "atlas_county_covariates:3",
+    "atlas_county_covariates:4"
+  ],
+  "omitted_reviewed_fact_ids": [],
+  "unresolved_essential_fact_ids": [],
+  "checklist": {
+    "row_unit": {
+      "fact_ids": [
+        "atlas_county_covariates:1"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "atlas_county_covariates:1"
+      ]
+    },
+    "population": {
+      "fact_ids": [],
+      "state": "not_established_in_packet",
+      "included_fact_ids": []
+    },
+    "time": {
+      "fact_ids": [
+        "atlas_county_covariates:3"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "atlas_county_covariates:3"
+      ]
+    },
+    "measures": {
+      "fact_ids": [
+        "atlas_county_covariates:2"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "atlas_county_covariates:2"
+      ]
+    },
+    "units": {
+      "fact_ids": [
+        "atlas_county_covariates:2",
+        "atlas_county_covariates:3"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "atlas_county_covariates:2",
+        "atlas_county_covariates:3"
+      ]
+    },
+    "denominator": {
+      "fact_ids": [
+        "atlas_county_covariates:4"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "atlas_county_covariates:4"
+      ]
+    },
+    "conditioning": {
+      "fact_ids": [],
+      "state": "not_established_in_packet",
+      "included_fact_ids": []
+    },
+    "uncertainty": {
+      "fact_ids": [],
+      "state": "not_established_in_packet",
+      "included_fact_ids": []
+    }
+  },
+  "independent_human_review_completed": false,
+  "method": "Deterministic assembly of reviewed facts with whole-sentence preservation. Not fresh model generation or an automatic semantic accuracy result."
+}
