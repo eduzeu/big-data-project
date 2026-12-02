@@ -1,0 +1,589 @@
+{
+  "rows": 3089,
+  "columns": [
+    "county",
+    "county_name",
+    "num_below_p50",
+    "pop2018",
+    "ec_county",
+    "ec_se_county",
+    "child_ec_county",
+    "child_ec_se_county",
+    "ec_grp_mem_county",
+    "ec_high_county",
+    "ec_high_se_county",
+    "child_high_ec_county",
+    "child_high_ec_se_county",
+    "ec_grp_mem_high_county",
+    "exposure_grp_mem_county",
+    "exposure_grp_mem_high_county",
+    "child_exposure_county",
+    "child_high_exposure_county",
+    "bias_grp_mem_county",
+    "bias_grp_mem_high_county",
+    "child_bias_county",
+    "child_high_bias_county",
+    "clustering_county",
+    "support_ratio_county",
+    "volunteering_rate_county",
+    "civic_organizations_county"
+  ],
+  "records": [
+    {
+      "kind": "context",
+      "quote": "4 Citing the Data 21",
+      "page": 1,
+      "bbox": [
+        71.9,
+        467.301,
+        540.098,
+        478.41
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E1",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "This document presents details on the publicly available data released as part of the Social Capital Atlas, constructed in Chetty et al. (2022a) and Chetty et al. (2022b).",
+      "page": 2,
+      "bbox": [
+        71.9,
+        98.418,
+        540.105,
+        204.371
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E2",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "This data release includes a number of social capital statistics aggregated to the level of U.S. counties, ZIP codes, high schools, andcolleges.",
+      "page": 2,
+      "bbox": [
+        71.9,
+        98.418,
+        540.105,
+        204.371
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E3",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "In addition, the data release does not include measures for cells that do not meet certain minimum size thresholds, as discussed in Section 3.3.",
+      "page": 2,
+      "bbox": [
+        71.9,
+        98.418,
+        540.105,
+        204.371
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E4",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "Note that estimates obtained from the publicly released data will not exactly match those reported in the published papers (Chetty et al. 2022a,b) because of the exclusion of small cells (e.g., those with fewer than 100 low-SES and 100 high-SES Facebook users for economic connectedness mea- sures) and the addition of noise (see Section 3).",
+      "page": 2,
+      "bbox": [
+        71.9,
+        510.203,
+        540.104,
+        670.353
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E5",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "In practice, because the estimates we report in the papers are all population-weighted, the point estimates will remain very similar but the count of the number of observations will differ.",
+      "page": 2,
+      "bbox": [
+        71.9,
+        510.203,
+        540.104,
+        670.353
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E6",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "In particular, the restrictions we impose to release data publicly lead us to drop 6,034 of the 29,062 ZIP codes for which we have at least one social capital measure.",
+      "page": 2,
+      "bbox": [
+        71.9,
+        510.203,
+        540.104,
+        670.353
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E7",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "These cells account for 1.25% of observations in the data, weighting by number of chil- dren with parents with below-median household income.",
+      "page": 2,
+      "bbox": [
+        71.9,
+        510.203,
+        540.104,
+        670.353
+      ],
+      "categories": [
+        "units"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E8",
+      "selection_roles": [
+        "income_household",
+        "percentage",
+        "population",
+        "units"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "Analogously, we exclude 3,958 of 21,483 high schools and 87 of 2,673 colleges (accounting for 2.91% and 0.03% of observations weighting by number of students, respectively), as well as 7 counties (accounting for fewer than 0.01% of observations weighting by number of children with parents with below-median household income).1",
+      "page": 2,
+      "bbox": [
+        71.9,
+        510.203,
+        540.104,
+        670.353
+      ],
+      "categories": [
+        "units"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E9",
+      "selection_roles": [
+        "income_household",
+        "percentage",
+        "population",
+        "units"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "1For economic connectedness, the restrictions we impose lead us to drop 5,251 of 24,231 ZIP codes with non- missing economic connectedness estimates (accounting for 3.07% of observations weighting by number of children with parents with below-median household income); 9,753 of 21,361 high schools (13.41% of observations weighting by number of students); and 474 of 2,666 colleges (7.62% of observations weighting by number of students).",
+      "page": 2,
+      "bbox": [
+        71.9,
+        678.396,
+        540.1,
+        721.839
+      ],
+      "categories": [
+        "units"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E10",
+      "selection_roles": [
+        "income_household",
+        "percentage",
+        "population",
+        "units"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "5-digit county FIPS code. Name of the county and state. Number of children with below-national-median parental household income. This variable is not constructed using Facebook data; it is obtained from publicly available data posted at the Opportunity Atlas website (Chetty et al. 2018). Populationin2018. ThisvariableisnotconstructedusingFacebook data;itisobtainedfrompubliclyavailabledatapostedattheCensus website (American Community Survey).",
+      "page": 3,
+      "bbox": [
+        257.711,
+        163.784,
+        564.885,
+        331.356
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "county",
+      "matched_columns": [
+        "county"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E11",
+      "selection_roles": [
+        "geography_vintage"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "5-digit county FIPS code. Name of the county and state. Number of children with below-national-median parental household income. This variable is not constructed using Facebook data; it is obtained from publicly available data posted at the Opportunity Atlas website (Chetty et al. 2018). Populationin2018. ThisvariableisnotconstructedusingFacebook data;itisobtainedfrompubliclyavailabledatapostedattheCensus website (American Community Survey).",
+      "page": 3,
+      "bbox": [
+        257.711,
+        163.784,
+        564.885,
+        331.356
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "county name",
+      "matched_columns": [
+        "county_name"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E12",
+      "selection_roles": [
+        "geography_vintage"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "5-digit county FIPS code. Name of the county and state. Number of children with below-national-median parental household income. This variable is not constructed using Facebook data; it is obtained from publicly available data posted at the Opportunity Atlas website (Chetty et al. 2018). Populationin2018. ThisvariableisnotconstructedusingFacebook data;itisobtainedfrompubliclyavailabledatapostedattheCensus website (American Community Survey).",
+      "page": 3,
+      "bbox": [
+        257.711,
+        163.784,
+        564.885,
+        331.356
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "num below p50",
+      "matched_columns": [
+        "num_below_p50"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E13",
+      "selection_roles": [
+        "geography_vintage"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "5-digit county FIPS code. Name of the county and state. Number of children with below-national-median parental household income. This variable is not constructed using Facebook data; it is obtained from publicly available data posted at the Opportunity Atlas website (Chetty et al. 2018). Populationin2018. ThisvariableisnotconstructedusingFacebook data;itisobtainedfrompubliclyavailabledatapostedattheCensus website (American Community Survey).",
+      "page": 3,
+      "bbox": [
+        257.711,
+        163.784,
+        564.885,
+        331.356
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "pop2018",
+      "matched_columns": [
+        "pop2018"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E14",
+      "selection_roles": [
+        "geography_vintage"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "The average fraction of an individual\u2019s friend pairs who are also friends with each other. See equations (4) and (5) of Chetty et al. (2022a). We include links to people outside the county when calcu- latingindividualclustering(equation4),butonlyaverageclustering over individuals in the relevant county to compute clustering at the county level (equation 5). We add noise to protect privacy, as de- scribed in Section 3 of this document. Theproportionofwithin-countyfriendshipswherethepairoffriends share a third mutual friend within the same county. See equation (6) of Chetty et al. (2022a). We add noise to protect privacy, as described in Section 3 of this document.",
+      "page": 6,
+      "bbox": [
+        257.711,
+        109.34,
+        564.878,
+        276.912
+      ],
+      "categories": [
+        "units",
+        "measures"
+      ],
+      "field_pattern": "clustering county",
+      "matched_columns": [
+        "clustering_county"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E15",
+      "selection_roles": [
+        "definition",
+        "population",
+        "units"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "The average fraction of an individual\u2019s friend pairs who are also friends with each other. See equations (4) and (5) of Chetty et al. (2022a). We include links to people outside the county when calcu- latingindividualclustering(equation4),butonlyaverageclustering over individuals in the relevant county to compute clustering at the county level (equation 5). We add noise to protect privacy, as de- scribed in Section 3 of this document. Theproportionofwithin-countyfriendshipswherethepairoffriends share a third mutual friend within the same county. See equation (6) of Chetty et al. (2022a). We add noise to protect privacy, as described in Section 3 of this document.",
+      "page": 6,
+      "bbox": [
+        257.711,
+        109.34,
+        564.878,
+        276.912
+      ],
+      "categories": [
+        "units",
+        "measures"
+      ],
+      "field_pattern": "support ratio county",
+      "matched_columns": [
+        "support_ratio_county"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E16",
+      "selection_roles": [
+        "definition",
+        "population",
+        "units"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "ThepercentageofFacebookuserswhoaremembersofagroupwhich is predicted to be about \u2018volunteering\u2019 or \u2018activism\u2019 based on group title and other group characteristics. We do not include groups that have the privacy setting \u2018secret\u2019 enabled. We additionally manually reviewthe50largestsuchgroupsintheUnitedStatesandthelargest group in each state, and remove the very small number of groups that are clearly misclassified. We add noise to protect privacy, as described in Section 3. ThenumberofFacebookPagespredictedtobe\u201cPublicGood\u201dpages based on page title, category, and other page characteristics, per 1,000 users in the county. We remove pages that do not have a website linked, do not have a description on their Facebook page or do not have an address listed. We then assign the page to a county on the basis of its listed address. We add noise to protect privacy, as described in Section 3.",
+      "page": 6,
+      "bbox": [
+        257.711,
+        335.771,
+        564.878,
+        551.163
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "volunteering rate county",
+      "matched_columns": [
+        "volunteering_rate_county"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E17",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "ThepercentageofFacebookuserswhoaremembersofagroupwhich is predicted to be about \u2018volunteering\u2019 or \u2018activism\u2019 based on group title and other group characteristics. We do not include groups that have the privacy setting \u2018secret\u2019 enabled. We additionally manually reviewthe50largestsuchgroupsintheUnitedStatesandthelargest group in each state, and remove the very small number of groups that are clearly misclassified. We add noise to protect privacy, as described in Section 3. ThenumberofFacebookPagespredictedtobe\u201cPublicGood\u201dpages based on page title, category, and other page characteristics, per 1,000 users in the county. We remove pages that do not have a website linked, do not have a description on their Facebook page or do not have an address listed. We then assign the page to a county on the basis of its listed address. We add noise to protect privacy, as described in Section 3.",
+      "page": 6,
+      "bbox": [
+        257.711,
+        335.771,
+        564.878,
+        551.163
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "civic organizations county",
+      "matched_columns": [
+        "civic_organizations_county"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E18",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "5-digit ZIP code tabulation area code. 5-digit county FIPS code. Number of children with below-national-median parental household income. This variable is not constructed using Facebook data; it is obtained from publicly available data posted at the Opportunity Atlas website (Chetty et al. 2018). Populationin2018. ThisvariableisnotconstructedusingFacebook data;itisobtainedfrompubliclyavailabledatapostedattheCensus website (American Community Survey).",
+      "page": 7,
+      "bbox": [
+        257.711,
+        136.098,
+        564.889,
+        303.67
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "county",
+      "matched_columns": [
+        "county"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E19",
+      "selection_roles": [
+        "geography_vintage"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "5-digit ZIP code tabulation area code. 5-digit county FIPS code. Number of children with below-national-median parental household income. This variable is not constructed using Facebook data; it is obtained from publicly available data posted at the Opportunity Atlas website (Chetty et al. 2018). Populationin2018. ThisvariableisnotconstructedusingFacebook data;itisobtainedfrompubliclyavailabledatapostedattheCensus website (American Community Survey).",
+      "page": 7,
+      "bbox": [
+        257.711,
+        136.098,
+        564.889,
+        303.67
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "num below p50",
+      "matched_columns": [
+        "num_below_p50"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E20",
+      "selection_roles": [
+        "geography_vintage"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "5-digit ZIP code tabulation area code. 5-digit county FIPS code. Number of children with below-national-median parental household income. This variable is not constructed using Facebook data; it is obtained from publicly available data posted at the Opportunity Atlas website (Chetty et al. 2018). Populationin2018. ThisvariableisnotconstructedusingFacebook data;itisobtainedfrompubliclyavailabledatapostedattheCensus website (American Community Survey).",
+      "page": 7,
+      "bbox": [
+        257.711,
+        136.098,
+        564.889,
+        303.67
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "pop2018",
+      "matched_columns": [
+        "pop2018"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E21",
+      "selection_roles": [
+        "geography_vintage"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "12-digit NCES school ID. Name of the high school. 5-digit ZIP code tabulation area code. 5-digit county FIPS code. Number of students from grades 9 to 12. This variable is not con- structed using Facebook data; it is obtained from publicly available data posted at the National Center for Education Statistics website",
+      "page": 10,
+      "bbox": [
+        257.711,
+        138.423,
+        564.889,
+        294.039
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "county",
+      "matched_columns": [
+        "county"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E22",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "6-digit Office of Postsecondary Education Identification identifier (OPEID), times 100. Name of the college. 5-digit ZIP code tabulation area code. 5-digit county FIPS code. Mean number of students per cohort. This variable is not con- structed using Facebook data; it is obtained from publicly available datapostedattheIntegratedPostsecondaryEducationDataSystem website.",
+      "page": 13,
+      "bbox": [
+        257.711,
+        138.423,
+        564.889,
+        317.949
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "county",
+      "matched_columns": [
+        "county"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E23",
+      "selection_roles": [
+        "definition"
+      ]
+    }
+  ],
+  "mapped_columns": [
+    "civic_organizations_county",
+    "clustering_county",
+    "county",
+    "county_name",
+    "num_below_p50",
+    "pop2018",
+    "support_ratio_county",
+    "volunteering_rate_county"
+  ],
+  "unresolved_columns": [
+    "ec_county",
+    "ec_se_county",
+    "child_ec_county",
+    "child_ec_se_county",
+    "ec_grp_mem_county",
+    "ec_high_county",
+    "ec_high_se_county",
+    "child_high_ec_county",
+    "child_high_ec_se_county",
+    "ec_grp_mem_high_county",
+    "exposure_grp_mem_county",
+    "exposure_grp_mem_high_county",
+    "child_exposure_county",
+    "child_high_exposure_county",
+    "bias_grp_mem_county",
+    "bias_grp_mem_high_county",
+    "child_bias_county",
+    "child_high_bias_county"
+  ],
+  "warnings": [],
+  "csv_sha256": "69de384096214aad20d0739d522b3731d6fa9bee5cff32c66eb5df89b8fb3828",
+  "documentation_sha256": "431f73ada2720112f6eea209377719a8ccac99766a44fa3d6b25ae55b2844723",
+  "selected_evidence": [
+    "E8",
+    "E23"
+  ],
+  "description": "This dataset contains 3,089 rows and 26 columns.\n\nThese cells account for 1.25% of observations in the data, weighting by number of chil- dren with parents with below-median household income.\n\ncounty: 6-digit Office of Postsecondary Education Identification identifier (OPEID), times 100. Name of the college. 5-digit ZIP code tabulation area code. 5-digit county FIPS code. Mean number of students per cohort. This variable is not con- structed using Facebook data; it is obtained from publicly available datapostedattheIntegratedPostsecondaryEducationDataSystem website.",
+  "condition": "v5",
+  "word_budget": 120,
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "available_but_unselected_roles": [
+    "geography_vintage"
+  ],
+  "unselected_evidence": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E9",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E20",
+    "E21",
+    "E22"
+  ]
+}

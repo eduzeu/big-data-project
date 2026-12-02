@@ -1,0 +1,15 @@
+{
+  "confirmation_date": "2026-12-02",
+  "timezone": "America/New_York",
+  "reviewer": "user",
+  "user_confirmation": "yeah just did",
+  "scope_recorded": "Review of the report/summary and recommendations",
+  "summary_review_confirmed": true,
+  "full_case_review_confirmed": false,
+  "source_pdf_recheck_confirmed": false,
+  "csv_recheck_confirmed": false,
+  "independent_source_verification_completed": false,
+  "scope_note": "Only summary/report review is recorded. More detailed source-check scope was not specified; unconfirmed does not mean not performed.",
+  "original_pending_signoff_sha256": "1774d941b1e40a21e2274edac82d42724b45fa6e78f8b50e844d13c297721b4b",
+  "snapshot_path": "signoff_history/initial_pending.md"
+}

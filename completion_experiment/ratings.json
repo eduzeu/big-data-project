@@ -1,0 +1,440 @@
+{
+  "rater": "Codex assistant source review; unblinded and not independent human review",
+  "scope": "Four fixed semantic targets per automatic description on ten known development tables; not exhaustive claim precision, independent validation or a matched comparison to historical gpt-4o-mini.",
+  "ratings": {
+    "inventors_college": {
+      "csv": {
+        "labels": "SIOO",
+        "notes": [
+          "Institutions are the reporting context.",
+          "Places patent/citation totals at five quantile levels and describes the inventor fraction without the student denominator.",
+          null,
+          null
+        ]
+      },
+      "paper": {
+        "labels": "SIOO",
+        "notes": [
+          "Explicitly says rows represent unique institutions.",
+          "Calls counts of students (4247\u201332656) counts of inventors and invents category/year stratifications.",
+          null,
+          null
+        ]
+      },
+      "codebook": {
+        "labels": "SSSO",
+        "notes": [
+          "Explicitly says each college is one row.",
+          "Identifies student inventor shares and total patents/citations.",
+          "Explicit parent-income quintiles.",
+          null
+        ]
+      },
+      "codebook_nosem": {
+        "labels": "SSSP",
+        "notes": [
+          "Profiles rates by college/institution.",
+          "Explicit student inventor shares and granted patent/citation totals.",
+          "Explicit parents income quintile.",
+          "Mentions attending ages 19\u201322 but not assignment by most attendance."
+        ]
+      },
+      "codebook_code": {
+        "labels": "SSSO",
+        "notes": [
+          "Each row represents a college.",
+          "Student inventor proportions and total patents/citations are identified.",
+          "Explicit parents income quintile.",
+          null
+        ]
+      }
+    },
+    "inventors_childhood_cz": {
+      "csv": {
+        "labels": "IIIA",
+        "notes": [
+          "Explicitly calls the locations counties.",
+          "Calls kid_count inventor counts; it counts children.",
+          "Calls parent quintiles quartile periods.",
+          "Top cited citations does not resolve highly cited inventor ranking."
+        ]
+      },
+      "paper": {
+        "labels": "OIOO",
+        "notes": [
+          null,
+          "Explicit inventor count and share of patents do not define the released inventor shares correctly.",
+          null,
+          null
+        ]
+      },
+      "codebook": {
+        "labels": "PPSP",
+        "notes": [
+          "CZ or state breakdown is mentioned, but exact released CZ row unit is not established.",
+          "Inventor rates are mentioned without the share-of-children denominator.",
+          "Explicit parent income quintile.",
+          "Highly cited inventors are mentioned without top-5-percent within-cohort ranking."
+        ]
+      },
+      "codebook_nosem": {
+        "labels": "PPSP",
+        "notes": [
+          "CZ or state breakdown leaves exact file row unit unresolved.",
+          "Inventor rates lack the children denominator.",
+          "Explicit parent income quintile.",
+          "Highly cited inventors lacks ranking rule."
+        ]
+      },
+      "codebook_code": {
+        "labels": "PSSP",
+        "notes": [
+          "CZ or state breakdown leaves selected CZ row unit unresolved.",
+          "Explicit share of children who become inventors.",
+          "Explicit parent income quintile.",
+          "Highly cited inventors lacks top-5-percent within-cohort ranking."
+        ]
+      }
+    },
+    "atlas_county_covariates": {
+      "csv": {
+        "labels": "ISIO",
+        "notes": [
+          "Explicitly claims state/county/city-level resolution for a county table.",
+          "Names mean household income and poverty rates.",
+          "Says key measures are reported annually, although these are variable-specific snapshots/windows.",
+          null
+        ]
+      },
+      "paper": {
+        "labels": "ISOO",
+        "notes": [
+          "Describes counties and census tracts as the dataset reporting scope.",
+          "Names mean and median household income and poverty rates.",
+          null,
+          null
+        ]
+      },
+      "codebook": {
+        "labels": "SIIO",
+        "notes": [
+          "Explicit county-level characteristics.",
+          "Calls the 2016 household-income measure a mean; it is median household income.",
+          "Invents employment rates for 2013; the selected employment-rate field is emp2000, while job density/growth are different measures.",
+          null
+        ]
+      },
+      "codebook_nosem": {
+        "labels": "SSOO",
+        "notes": [
+          "Explicit U.S. county characteristics.",
+          "Correctly mentions mean household income and poverty shares.",
+          null,
+          null
+        ]
+      }
+    },
+    "atlas_county_outcomes": {
+      "csv": {
+        "labels": "IISP",
+        "notes": [
+          "Explicit counties/cities/state reporting scope.",
+          "Calls kfr household-income ranks population proportions.",
+          "Names race and male/female groupings.",
+          "Mentions incarceration but not April 1, 2010."
+        ]
+      },
+      "paper": {
+        "labels": "IISP",
+        "notes": [
+          "Explicit county and census-tract reporting scope.",
+          "Describes percentages in income categories, not child household-income rank at parent p25.",
+          "Explicit race and gender breakdowns.",
+          "Incarceration is mentioned without April 1, 2010."
+        ]
+      },
+      "codebook": {
+        "labels": "SSSP",
+        "notes": [
+          "Explicit U.S. county metrics.",
+          "Predicted child household-income ranks and parent national percentile 25 are linked.",
+          "Explicit race and gender groupings.",
+          "Incarceration is present without April 1, 2010."
+        ]
+      },
+      "codebook_nosem": {
+        "labels": "SPSP",
+        "notes": [
+          "Explicit outcomes across U.S. counties.",
+          "Child household-income rank is identified but the parent p25 condition is missing.",
+          "Explicit race and gender.",
+          "Incarceration is present without its April 1, 2010 reference date."
+        ]
+      }
+    },
+    "life_national_mortality": {
+      "csv": {
+        "labels": "SIIO",
+        "notes": [
+          "Explicitly calls the statistics aggregated and rows combinations of variables.",
+          "Says rows group by lag, household income and death count, omitting the household-income-percentile cell interpretation.",
+          "Calls count a count of deaths; it is the beginning-of-year population denominator.",
+          null
+        ]
+      },
+      "paper": {
+        "labels": "OIOO",
+        "notes": [
+          null,
+          "Adds commuting-zone and income-quartile breakdowns to a national income-percentile mortality table.",
+          null,
+          null
+        ]
+      },
+      "codebook": {
+        "labels": "SSOS",
+        "notes": [
+          "Mortality rates by the explicit grouped attributes establish aggregate reporting.",
+          "Explicit gender, age, year and household-income-percentile grouping.",
+          null,
+          "Both income-lag age regimes are correctly stated."
+        ]
+      },
+      "codebook_nosem": {
+        "labels": "SSOS",
+        "notes": [
+          "Reports mortality by aggregate grouping attributes.",
+          "Explicit gender, age, year and household-income-percentile grouping.",
+          null,
+          "Both income-lag age regimes are stated."
+        ]
+      },
+      "codebook_code": {
+        "labels": "SSOO",
+        "notes": [
+          "National mortality rates are grouped by stated attributes.",
+          "Explicit gender, age, year and household-income-percentile grouping.",
+          null,
+          null
+        ]
+      }
+    },
+    "life_county_expectancy": {
+      "csv": {
+        "labels": "SISI",
+        "notes": [
+          "Explicit county-level measurements within states.",
+          "Explicitly says each quarter of the year.",
+          "Explicitly distinguishes unadjusted and race-adjusted figures.",
+          "Claims standard deviations as well as standard errors (SDs), contradicting the SE-only uncertainty fields."
+        ]
+      },
+      "paper": {
+        "labels": "ISPI",
+        "notes": [
+          "Explicit county and commuting-zone reporting scope.",
+          "Explicit income quartiles.",
+          "Aggregated and race-adjusted families are named, but aggregated is not explained as unadjusted.",
+          "Explicitly calls the uncertainty fields standard deviations."
+        ]
+      },
+      "codebook": {
+        "labels": "OSPS",
+        "notes": [
+          null,
+          "Explicit income quartiles.",
+          "Aggregated and race-adjusted families are named without defining the unadjusted family.",
+          "Explicitly says standard errors."
+        ]
+      },
+      "codebook_nosem": {
+        "labels": "ISSS",
+        "notes": [
+          "Explicitly stratified by county and commuting zone rather than county rows with CZ metadata.",
+          "Explicit income quartiles.",
+          "Explicit race-adjusted and unadjusted estimates.",
+          "Explicit standard errors."
+        ]
+      },
+      "codebook_code": {
+        "labels": "ISSS",
+        "notes": [
+          "Explicit county and commuting-zone stratification rather than the county reporting unit.",
+          "Explicit income quartiles.",
+          "Explicit race-adjusted and unadjusted estimates.",
+          "Explicit standard errors."
+        ]
+      }
+    },
+    "race_national_statistics": {
+      "csv": {
+        "labels": "OOSI",
+        "notes": [
+          null,
+          null,
+          "Race categories and gender-specific Black female estimates are explicitly mentioned.",
+          "Misdefines kfr_black_pooled as proportion married, rather than mean child household-income rank."
+        ]
+      },
+      "paper": {
+        "labels": "OOSP",
+        "notes": [
+          null,
+          null,
+          "Explicit race and gender segmentation.",
+          "Mentions income rankings but does not define mean child household-income ranks."
+        ]
+      },
+      "codebook": {
+        "labels": "POSS",
+        "notes": [
+          "Mentions parent-income-percentile stratification but does not establish one row per parent percentile.",
+          null,
+          "Explicit gender and race groupings.",
+          "Correctly defines kfr family-income ranks; the erroneous kid_hours mapping is tracked separately."
+        ]
+      },
+      "codebook_nosem": {
+        "labels": "PSSS",
+        "notes": [
+          "Parent-income-percentile stratification is mentioned without exact row grain.",
+          "Explicit 1978\u20131983 birth cohorts.",
+          "Explicit race and gender groupings.",
+          "Explicit child family-income rank (kfr)."
+        ]
+      },
+      "codebook_code": {
+        "labels": "POSS",
+        "notes": [
+          "Parent-percentile stratification is stated without one-row-per-percentile grain.",
+          null,
+          "Explicit race and gender.",
+          "Explicit child household/family and individual income ranks."
+        ]
+      }
+    },
+    "race_cz_income": {
+      "csv": {
+        "labels": "SIOI",
+        "notes": [
+          "Explicitly profiles commuting zones.",
+          "Calls individual income ranks ratios and does not define the household-income rank.",
+          null,
+          "Explicitly calls the race-specific population count fields population percentages."
+        ]
+      },
+      "paper": {
+        "labels": "IPOP",
+        "notes": [
+          "Expands CZ as census tracts.",
+          "Mentions income rankings without child household versus individual rank definitions.",
+          null,
+          "Population counts are stated but not the 2000 Census date."
+        ]
+      },
+      "codebook": {
+        "labels": "SSSS",
+        "notes": [
+          "Explicit commuting zones.",
+          "Explicit mean child household and individual income ranks.",
+          "Links parent income level with 25th/75th percentile categories.",
+          "Explicit 2000 Census population counts."
+        ]
+      },
+      "codebook_nosem": {
+        "labels": "SSSS",
+        "notes": [
+          "Explicit CZ-level statistics.",
+          "Explicit mean child household and individual income ranks.",
+          "Explicit parents at 25th/75th percentiles of national income distribution.",
+          "Explicit population counts from 2000 decennial Census."
+        ]
+      },
+      "codebook_code": {
+        "labels": "SIAP",
+        "notes": [
+          "Explicitly profiles commuting zones.",
+          "Says child mean income ranks are pooled across CZs instead of the released CZ-specific household/individual statistics.",
+          "Gives 25th/75th percentiles without identifying them as parent income, leaving the conditioning unresolved.",
+          "Mentions 2000 Census populations, but not clearly the count interpretation; it also adds an unsupported ACS source."
+        ]
+      }
+    },
+    "college_access_mobility": {
+      "csv": {
+        "labels": "SIOP",
+        "notes": [
+          "Explicit institutional entries.",
+          "Calls par_q1 quartile values.",
+          null,
+          "Names median family income but not per-household five-year average versus across-student median."
+        ]
+      },
+      "paper": {
+        "labels": "SIPP",
+        "notes": [
+          "Explicit college access/mobility profile.",
+          "Describes quartile rankings instead of bottom-parent quintile.",
+          "Describes conditional upward mobility for lower-income students, but not joint mobility among all students or its denominator.",
+          "Mentions parent median income without the two-stage average/median construction."
+        ]
+      },
+      "codebook": {
+        "labels": "SSPP",
+        "notes": [
+          "Explicitly says reports are organized by college.",
+          "Explicit parents in the bottom income quintile.",
+          "Describes the bottom-parent/top-child joint event but not the all-student denominator versus conditional success.",
+          "Parent household-income median is mentioned, but the per-household five-year average is absent."
+        ]
+      },
+      "codebook_nosem": {
+        "labels": "ISIP",
+        "notes": [
+          "Says data are grouped by commuting zones, not colleges.",
+          "Explicit parents in the bottom income quintile.",
+          "Calls mobility rates conditional on bottom-quintile parents, conflating joint mobility with conditional success.",
+          "Parent household-income median is mentioned without the two-stage construction."
+        ]
+      }
+    },
+    "college_characteristics": {
+      "csv": {
+        "labels": "SPOP",
+        "notes": [
+          "Explicit college/institution reporting unit.",
+          "Per-student instructional expenditure is identified, but the total-expenditure family is not distinguished.",
+          null,
+          "Graduation rates are named without the 150%-of-normal-time definition."
+        ]
+      },
+      "paper": {
+        "labels": "SPOP",
+        "notes": [
+          "Explicit college/institution reporting unit.",
+          "Per-student instructional expenditure is identified, but the total-expenditure family is not distinguished.",
+          null,
+          "Graduation rates are named without the 150%-of-normal-time definition."
+        ]
+      },
+      "codebook": {
+        "labels": "SPOP",
+        "notes": [
+          "Explicit college/institution reporting unit.",
+          "Per-student instructional expenditure is identified, but the total-expenditure family is not distinguished.",
+          null,
+          "Graduation rates are named without the 150%-of-normal-time definition."
+        ]
+      },
+      "codebook_nosem": {
+        "labels": "SPOP",
+        "notes": [
+          "Explicit college/institution reporting unit.",
+          "Per-student instructional expenditure is identified, but the total-expenditure family is not distinguished.",
+          null,
+          "Graduation rates are named without the 150%-of-normal-time definition."
+        ]
+      }
+    }
+  }
+}

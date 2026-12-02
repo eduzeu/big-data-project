@@ -1,0 +1,556 @@
+{
+  "scope": "Four fixed semantic targets per automatic description on ten known development tables; not exhaustive claim precision, independent validation or a matched comparison to historical gpt-4o-mini.",
+  "rater": "Codex assistant source review; unblinded and not independent human review",
+  "counts": {
+    "csv": {
+      "supported": 10,
+      "incorrect": 16,
+      "omitted": 9,
+      "ambiguous": 1,
+      "partial": 4
+    },
+    "paper": {
+      "supported": 7,
+      "incorrect": 10,
+      "omitted": 14,
+      "partial": 9
+    },
+    "codebook": {
+      "supported": 22,
+      "omitted": 6,
+      "partial": 10,
+      "incorrect": 2
+    },
+    "codebook_nosem": {
+      "supported": 23,
+      "partial": 10,
+      "omitted": 4,
+      "incorrect": 3
+    },
+    "codebook_code": {
+      "supported": 13,
+      "omitted": 4,
+      "partial": 4,
+      "incorrect": 2,
+      "ambiguous": 1
+    }
+  },
+  "sizes": {
+    "csv": {
+      "descriptions": 10,
+      "target_opportunities": 40,
+      "mean_words": 110.3,
+      "min_words": 81,
+      "max_words": 142,
+      "token_limit_stops": 0,
+      "within_100_120_words": 3,
+      "with_valid_citation": 0,
+      "generation_seconds": 119.15426454300541
+    },
+    "paper": {
+      "descriptions": 10,
+      "target_opportunities": 40,
+      "mean_words": 108.8,
+      "min_words": 94,
+      "max_words": 139,
+      "token_limit_stops": 0,
+      "within_100_120_words": 4,
+      "with_valid_citation": 0,
+      "generation_seconds": 132.44903141899704
+    },
+    "codebook": {
+      "descriptions": 10,
+      "target_opportunities": 40,
+      "mean_words": 112.2,
+      "min_words": 78,
+      "max_words": 146,
+      "token_limit_stops": 0,
+      "within_100_120_words": 6,
+      "with_valid_citation": 0,
+      "generation_seconds": 143.00960141700125
+    },
+    "codebook_nosem": {
+      "descriptions": 10,
+      "target_opportunities": 40,
+      "mean_words": 118.7,
+      "min_words": 86,
+      "max_words": 144,
+      "token_limit_stops": 0,
+      "within_100_120_words": 2,
+      "with_valid_citation": 0,
+      "generation_seconds": 137.99381874999744
+    },
+    "codebook_code": {
+      "descriptions": 6,
+      "target_opportunities": 24,
+      "mean_words": 120.5,
+      "min_words": 97,
+      "max_words": 137,
+      "token_limit_stops": 0,
+      "within_100_120_words": 1,
+      "with_valid_citation": 0,
+      "generation_seconds": 92.2315867479956
+    }
+  },
+  "paired_comparisons": {
+    "csv -> paper": {
+      "datasets": [
+        "inventors_college",
+        "inventors_childhood_cz",
+        "atlas_county_covariates",
+        "atlas_county_outcomes",
+        "life_national_mortality",
+        "life_county_expectancy",
+        "race_national_statistics",
+        "race_cz_income",
+        "college_access_mobility",
+        "college_characteristics"
+      ],
+      "paired_changes": {
+        "coverage_tie": 7,
+        "incorrect_tie": 5,
+        "fewer_incorrect": 5,
+        "coverage_loss": 3
+      },
+      "counts": {
+        "csv": {
+          "supported": 10,
+          "incorrect": 16,
+          "omitted": 9,
+          "ambiguous": 1,
+          "partial": 4
+        },
+        "paper": {
+          "supported": 7,
+          "incorrect": 10,
+          "omitted": 14,
+          "partial": 9
+        }
+      }
+    },
+    "paper -> codebook": {
+      "datasets": [
+        "inventors_college",
+        "inventors_childhood_cz",
+        "atlas_county_covariates",
+        "atlas_county_outcomes",
+        "life_national_mortality",
+        "life_county_expectancy",
+        "race_national_statistics",
+        "race_cz_income",
+        "college_access_mobility",
+        "college_characteristics"
+      ],
+      "paired_changes": {
+        "coverage_gain": 8,
+        "fewer_incorrect": 7,
+        "coverage_tie": 2,
+        "more_incorrect": 1,
+        "incorrect_tie": 2
+      },
+      "counts": {
+        "paper": {
+          "supported": 7,
+          "incorrect": 10,
+          "omitted": 14,
+          "partial": 9
+        },
+        "codebook": {
+          "supported": 22,
+          "omitted": 6,
+          "partial": 10,
+          "incorrect": 2
+        }
+      }
+    },
+    "codebook -> codebook_nosem": {
+      "datasets": [
+        "inventors_college",
+        "inventors_childhood_cz",
+        "atlas_county_covariates",
+        "atlas_county_outcomes",
+        "life_national_mortality",
+        "life_county_expectancy",
+        "race_national_statistics",
+        "race_cz_income",
+        "college_access_mobility",
+        "college_characteristics"
+      ],
+      "paired_changes": {
+        "coverage_tie": 5,
+        "incorrect_tie": 7,
+        "coverage_gain": 3,
+        "fewer_incorrect": 1,
+        "coverage_loss": 2,
+        "more_incorrect": 2
+      },
+      "counts": {
+        "codebook": {
+          "supported": 22,
+          "omitted": 6,
+          "partial": 10,
+          "incorrect": 2
+        },
+        "codebook_nosem": {
+          "supported": 23,
+          "partial": 10,
+          "omitted": 4,
+          "incorrect": 3
+        }
+      }
+    },
+    "codebook_nosem -> codebook_code": {
+      "datasets": [
+        "inventors_college",
+        "inventors_childhood_cz",
+        "life_national_mortality",
+        "life_county_expectancy",
+        "race_national_statistics",
+        "race_cz_income"
+      ],
+      "paired_changes": {
+        "coverage_tie": 2,
+        "incorrect_tie": 5,
+        "coverage_gain": 1,
+        "coverage_loss": 3,
+        "more_incorrect": 1
+      },
+      "counts": {
+        "codebook_nosem": {
+          "supported": 17,
+          "partial": 5,
+          "omitted": 1,
+          "incorrect": 1
+        },
+        "codebook_code": {
+          "supported": 13,
+          "omitted": 4,
+          "partial": 4,
+          "incorrect": 2,
+          "ambiguous": 1
+        }
+      }
+    }
+  },
+  "target_transitions": {
+    "csv -> paper": {
+      "supported -> supported": 6,
+      "incorrect -> incorrect": 8,
+      "omitted -> omitted": 8,
+      "incorrect -> omitted": 4,
+      "ambiguous -> omitted": 1,
+      "partial -> partial": 4,
+      "supported -> omitted": 1,
+      "supported -> incorrect": 2,
+      "incorrect -> supported": 1,
+      "supported -> partial": 1,
+      "incorrect -> partial": 3,
+      "omitted -> partial": 1
+    },
+    "paper -> codebook": {
+      "supported -> supported": 6,
+      "incorrect -> supported": 8,
+      "omitted -> supported": 5,
+      "omitted -> omitted": 5,
+      "omitted -> partial": 3,
+      "incorrect -> partial": 1,
+      "supported -> incorrect": 1,
+      "omitted -> incorrect": 1,
+      "partial -> partial": 6,
+      "incorrect -> omitted": 1,
+      "partial -> supported": 3
+    },
+    "codebook -> codebook_nosem": {
+      "supported -> supported": 20,
+      "omitted -> partial": 1,
+      "partial -> partial": 8,
+      "incorrect -> supported": 1,
+      "incorrect -> omitted": 1,
+      "omitted -> omitted": 3,
+      "supported -> partial": 1,
+      "omitted -> incorrect": 1,
+      "partial -> supported": 1,
+      "omitted -> supported": 1,
+      "supported -> incorrect": 1,
+      "partial -> incorrect": 1
+    },
+    "codebook_nosem -> codebook_code": {
+      "supported -> supported": 12,
+      "partial -> omitted": 1,
+      "partial -> partial": 3,
+      "partial -> supported": 1,
+      "omitted -> omitted": 1,
+      "supported -> omitted": 2,
+      "incorrect -> incorrect": 1,
+      "supported -> incorrect": 1,
+      "supported -> ambiguous": 1,
+      "supported -> partial": 1
+    }
+  },
+  "per_dataset": [
+    {
+      "dataset_id": "inventors_college",
+      "conditions": {
+        "csv": {
+          "supported": 1,
+          "incorrect": 1,
+          "omitted": 2
+        },
+        "paper": {
+          "supported": 1,
+          "incorrect": 1,
+          "omitted": 2
+        },
+        "codebook": {
+          "supported": 3,
+          "omitted": 1
+        },
+        "codebook_nosem": {
+          "supported": 3,
+          "partial": 1
+        },
+        "codebook_code": {
+          "supported": 3,
+          "omitted": 1
+        }
+      }
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "conditions": {
+        "csv": {
+          "incorrect": 3,
+          "ambiguous": 1
+        },
+        "paper": {
+          "omitted": 3,
+          "incorrect": 1
+        },
+        "codebook": {
+          "partial": 3,
+          "supported": 1
+        },
+        "codebook_nosem": {
+          "partial": 3,
+          "supported": 1
+        },
+        "codebook_code": {
+          "partial": 2,
+          "supported": 2
+        }
+      }
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "conditions": {
+        "csv": {
+          "incorrect": 2,
+          "supported": 1,
+          "omitted": 1
+        },
+        "paper": {
+          "incorrect": 1,
+          "supported": 1,
+          "omitted": 2
+        },
+        "codebook": {
+          "supported": 1,
+          "incorrect": 2,
+          "omitted": 1
+        },
+        "codebook_nosem": {
+          "supported": 2,
+          "omitted": 2
+        }
+      }
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "conditions": {
+        "csv": {
+          "incorrect": 2,
+          "supported": 1,
+          "partial": 1
+        },
+        "paper": {
+          "incorrect": 2,
+          "supported": 1,
+          "partial": 1
+        },
+        "codebook": {
+          "supported": 3,
+          "partial": 1
+        },
+        "codebook_nosem": {
+          "supported": 2,
+          "partial": 2
+        }
+      }
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "conditions": {
+        "csv": {
+          "supported": 1,
+          "incorrect": 2,
+          "omitted": 1
+        },
+        "paper": {
+          "omitted": 3,
+          "incorrect": 1
+        },
+        "codebook": {
+          "supported": 3,
+          "omitted": 1
+        },
+        "codebook_nosem": {
+          "supported": 3,
+          "omitted": 1
+        },
+        "codebook_code": {
+          "supported": 2,
+          "omitted": 2
+        }
+      }
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "conditions": {
+        "csv": {
+          "supported": 2,
+          "incorrect": 2
+        },
+        "paper": {
+          "incorrect": 2,
+          "supported": 1,
+          "partial": 1
+        },
+        "codebook": {
+          "omitted": 1,
+          "supported": 2,
+          "partial": 1
+        },
+        "codebook_nosem": {
+          "incorrect": 1,
+          "supported": 3
+        },
+        "codebook_code": {
+          "incorrect": 1,
+          "supported": 3
+        }
+      }
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "conditions": {
+        "csv": {
+          "omitted": 2,
+          "supported": 1,
+          "incorrect": 1
+        },
+        "paper": {
+          "omitted": 2,
+          "supported": 1,
+          "partial": 1
+        },
+        "codebook": {
+          "partial": 1,
+          "omitted": 1,
+          "supported": 2
+        },
+        "codebook_nosem": {
+          "partial": 1,
+          "supported": 3
+        },
+        "codebook_code": {
+          "partial": 1,
+          "omitted": 1,
+          "supported": 2
+        }
+      }
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "conditions": {
+        "csv": {
+          "supported": 1,
+          "incorrect": 2,
+          "omitted": 1
+        },
+        "paper": {
+          "incorrect": 1,
+          "partial": 2,
+          "omitted": 1
+        },
+        "codebook": {
+          "supported": 4
+        },
+        "codebook_nosem": {
+          "supported": 4
+        },
+        "codebook_code": {
+          "supported": 1,
+          "incorrect": 1,
+          "ambiguous": 1,
+          "partial": 1
+        }
+      }
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "conditions": {
+        "csv": {
+          "supported": 1,
+          "incorrect": 1,
+          "omitted": 1,
+          "partial": 1
+        },
+        "paper": {
+          "supported": 1,
+          "incorrect": 1,
+          "partial": 2
+        },
+        "codebook": {
+          "supported": 2,
+          "partial": 2
+        },
+        "codebook_nosem": {
+          "incorrect": 2,
+          "supported": 1,
+          "partial": 1
+        }
+      }
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "conditions": {
+        "csv": {
+          "supported": 1,
+          "partial": 2,
+          "omitted": 1
+        },
+        "paper": {
+          "supported": 1,
+          "partial": 2,
+          "omitted": 1
+        },
+        "codebook": {
+          "supported": 1,
+          "partial": 2,
+          "omitted": 1
+        },
+        "codebook_nosem": {
+          "supported": 1,
+          "partial": 2,
+          "omitted": 1
+        }
+      }
+    }
+  ],
+  "new_paid_calls": 0,
+  "input_hashes": {
+    "ratings.json": "90ac9aa51f517503b0b5f3f0a74a9e60e8f005fc352ad947fa92a3c983dd26c6",
+    "freeze.json": "9dd737ecb3f7531d90aa29f0c1e0fdfd24ff757819d0dee2e34134f509ae6eb2",
+    "source_targets.json": "3b4d7cc8401d15911ccaf0ae5fd6796de5f6935608f050b4175a45d3e242a82b"
+  }
+}

@@ -1,0 +1,1057 @@
+{
+  "rows": 3089,
+  "columns": [
+    "county",
+    "county_name",
+    "num_below_p50",
+    "pop2018",
+    "ec_county",
+    "ec_se_county",
+    "child_ec_county",
+    "child_ec_se_county",
+    "ec_grp_mem_county",
+    "ec_high_county",
+    "ec_high_se_county",
+    "child_high_ec_county",
+    "child_high_ec_se_county",
+    "ec_grp_mem_high_county",
+    "exposure_grp_mem_county",
+    "exposure_grp_mem_high_county",
+    "child_exposure_county",
+    "child_high_exposure_county",
+    "bias_grp_mem_county",
+    "bias_grp_mem_high_county",
+    "child_bias_county",
+    "child_high_bias_county",
+    "clustering_county",
+    "support_ratio_county",
+    "volunteering_rate_county",
+    "civic_organizations_county"
+  ],
+  "records": [
+    {
+      "kind": "context",
+      "quote": "4 Citing the Data 21",
+      "page": 1,
+      "bbox": [
+        71.9,
+        467.301,
+        540.098,
+        478.41
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E1",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "This document presents details on the publicly available data released as part of the Social Capital Atlas, constructed in Chetty et al. (2022a) and Chetty et al. (2022b).",
+      "page": 2,
+      "bbox": [
+        71.9,
+        98.418,
+        540.105,
+        204.371
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E2",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "This data release includes a number of social capital statistics aggregated to the level of U.S. counties, ZIP codes, high schools, andcolleges.",
+      "page": 2,
+      "bbox": [
+        71.9,
+        98.418,
+        540.105,
+        204.371
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E3",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "In addition, the data release does not include measures for cells that do not meet certain minimum size thresholds, as discussed in Section 3.3.",
+      "page": 2,
+      "bbox": [
+        71.9,
+        98.418,
+        540.105,
+        204.371
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E4",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "Note that estimates obtained from the publicly released data will not exactly match those reported in the published papers (Chetty et al. 2022a,b) because of the exclusion of small cells (e.g., those with fewer than 100 low-SES and 100 high-SES Facebook users for economic connectedness mea- sures) and the addition of noise (see Section 3).",
+      "page": 2,
+      "bbox": [
+        71.9,
+        510.203,
+        540.104,
+        670.353
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E5",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "In practice, because the estimates we report in the papers are all population-weighted, the point estimates will remain very similar but the count of the number of observations will differ.",
+      "page": 2,
+      "bbox": [
+        71.9,
+        510.203,
+        540.104,
+        670.353
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E6",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "In particular, the restrictions we impose to release data publicly lead us to drop 6,034 of the 29,062 ZIP codes for which we have at least one social capital measure.",
+      "page": 2,
+      "bbox": [
+        71.9,
+        510.203,
+        540.104,
+        670.353
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E7",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "Analogously, we exclude 3,958 of 21,483 high schools and 87 of 2,673 colleges (accounting for 2.91% and 0.03% of observations weighting by number of students, respectively), as well as 7 counties (accounting for fewer than 0.01% of observations weighting by number of children with parents with below-median household income).1",
+      "page": 2,
+      "bbox": [
+        71.9,
+        510.203,
+        540.104,
+        670.353
+      ],
+      "categories": [
+        "units"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E8",
+      "selection_roles": [
+        "income_household",
+        "percentage",
+        "population",
+        "units"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "1For economic connectedness, the restrictions we impose lead us to drop 5,251 of 24,231 ZIP codes with non- missing economic connectedness estimates (accounting for 3.07% of observations weighting by number of children with parents with below-median household income); 9,753 of 21,361 high schools (13.41% of observations weighting by number of students); and 474 of 2,666 colleges (7.62% of observations weighting by number of students).",
+      "page": 2,
+      "bbox": [
+        71.9,
+        678.396,
+        540.1,
+        721.839
+      ],
+      "categories": [
+        "units"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E9",
+      "selection_roles": [
+        "income_household",
+        "percentage",
+        "population",
+        "units"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "As described in greater detail in Chetty et al. (2022a) and Chetty et al. (2022b), the primary analysis sample we use to construct these statistics consists of Facebook users aged between 25 and 44 who reside in the United States, were active on the Facebook platform at least once in the prior 30 days, have at least 100 U.S.-based Facebook friends, and have a non-missing residential ZIP code as of May 28, 2022.",
+      "page": 2,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "extraction": "explicit_primary_sample_sentence",
+      "evidence_id": "E10",
+      "selection_roles": [
+        "sample",
+        "time"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "5-digit county FIPS code.",
+      "page": 3,
+      "bbox": [
+        262.887,
+        175.357,
+        612,
+        199.268
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "county",
+      "matched_columns": [
+        "county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E11",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Name of the county and state.",
+      "page": 3,
+      "bbox": [
+        262.887,
+        199.268,
+        612,
+        223.178
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "county name",
+      "matched_columns": [
+        "county_name"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E12",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Number of children with below-national-median parental household income. This variable is not constructed using Facebook data; it is obtained from publicly available data posted at the Opportunity Atlas website (Chetty et al. 2018).",
+      "page": 3,
+      "bbox": [
+        262.887,
+        223.178,
+        612,
+        282.954
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "num below p50",
+      "matched_columns": [
+        "num_below_p50"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E13",
+      "selection_roles": [
+        "definition",
+        "income_household",
+        "population"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Populationin2018. ThisvariableisnotconstructedusingFacebook data;itisobtainedfrompubliclyavailabledatapostedattheCensus website (American Community Survey).",
+      "page": 3,
+      "bbox": [
+        262.887,
+        282.954,
+        612,
+        354.041
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "pop2018",
+      "matched_columns": [
+        "pop2018"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E14",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Baseline definition of economic connectedness: two times the share of high-SES friends among low-SES individuals, averaged over all low-SES individuals in the county.",
+      "page": 3,
+      "bbox": [
+        262.887,
+        401.788,
+        612,
+        497.429
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "ec county",
+      "matched_columns": [
+        "ec_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E15",
+      "full_quote": "Baseline definition of economic connectedness: two times the share of high-SES friends among low-SES individuals, averaged over all low-SES individuals in the county. See equations (1), (2), and (3) of Chetty et al. (2022a) for a formal definition. We calculate SES as in Supplementary Information B.1 of Chetty et al. (2022a). We add noise to protect privacy, as described in Section 3 of this document. This variable is mapped in Figure 2A of Chetty et al. (2022a).",
+      "selection_roles": [
+        "population"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "The standard error of economic connectedness, incorporating both samplingerroranderrorfromtheadditionofnoisetoprotectprivacy.",
+      "page": 3,
+      "bbox": [
+        262.887,
+        497.429,
+        612,
+        740.095
+      ],
+      "categories": [
+        "uncertainty",
+        "measures"
+      ],
+      "field_pattern": "ec se county",
+      "matched_columns": [
+        "ec_se_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E16",
+      "full_quote": "The standard error of economic connectedness, incorporating both samplingerroranderrorfromtheadditionofnoisetoprotectprivacy. The variance due to sampling error is calculated using a bootstrap approach described in Chetty et al. (2022a). We then add the noise variance that we apply to protect privacy to generate a combined standard error.",
+      "selection_roles": [
+        "uncertainty"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Childhood economic connectedness: two times the share of high- parental-SES friends among low-parental-SES individuals averaged over all low-parental-SES individuals in the county, calculated using only individuals\u2019 high school friends.",
+      "page": 4,
+      "bbox": [
+        262.887,
+        74.208,
+        612,
+        241.58
+      ],
+      "categories": [
+        "groups",
+        "measures"
+      ],
+      "field_pattern": "child ec county",
+      "matched_columns": [
+        "child_ec_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E17",
+      "full_quote": "Childhood economic connectedness: two times the share of high- parental-SES friends among low-parental-SES individuals averaged over all low-parental-SES individuals in the county, calculated using only individuals\u2019 high school friends. This statistic is estimated on the subsample of individuals who can be linked to a parent with a valid SES prediction and matched to a high school. We link indi- viduals to parents as described in Supplementary Information A.1 of Chetty et al. (2022a), and calculate SES as in Supplementary In- formation B.1 of Chetty et al. (2022a). When calculating childhood economicconnectednessbycounty,weassignindividualstothecoun- ties where their high schools are located rather than counties where they currently live, in order to map people to the places where they grew up.",
+      "selection_roles": [
+        "population"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "The standard error of childhood economic connectedness, incorpo- rating both sampling error and error from the addition of noise to protect privacy.",
+      "page": 4,
+      "bbox": [
+        262.887,
+        241.58,
+        612,
+        289.401
+      ],
+      "categories": [
+        "uncertainty",
+        "measures"
+      ],
+      "field_pattern": "child ec se county",
+      "matched_columns": [
+        "child_ec_se_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E18",
+      "selection_roles": [
+        "uncertainty"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Two times the share of high-SES friends among low-SES individu- als averaged over all low-SES individuals in the county, restricting attention to friendships that we can allocate to the group in which they were formed as described in Supplementary Information B.1 and B.2 of Chetty et al. (2022b).",
+      "page": 4,
+      "bbox": [
+        262.887,
+        289.401,
+        612,
+        361.132
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "ec grp mem county",
+      "matched_columns": [
+        "ec_grp_mem_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E19",
+      "selection_roles": [
+        "population"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Economic connectedness for high-SES individuals: two times the shareofhigh-SESfriendsamonghigh-SESindividuals,averagedover all high-SES individuals in the county.",
+      "page": 4,
+      "bbox": [
+        262.887,
+        361.132,
+        612,
+        408.953
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "ec high county",
+      "matched_columns": [
+        "ec_high_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E20",
+      "selection_roles": [
+        "population"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "The standard errorof economicconnectedness forhigh-SESindivid- uals, incorporating both sampling error and error from the addition of noise to protect privacy.",
+      "page": 4,
+      "bbox": [
+        262.887,
+        408.953,
+        612,
+        456.773
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "ec high se county",
+      "matched_columns": [
+        "ec_high_se_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E21",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Childhoodeconomicconnectedness(calculatedusingonlyanindivid- ual\u2019s high school friends and the individual\u2019s and friends\u2019 parental SES) for high-SES individuals.",
+      "page": 4,
+      "bbox": [
+        262.887,
+        456.773,
+        612,
+        504.594
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "child high ec county",
+      "matched_columns": [
+        "child_high_ec_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E22",
+      "selection_roles": [
+        "population"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "The standard error of childhood economic connectedness for high- SES individuals, incorporating both sampling error and error from the addition of noise to protect privacy.",
+      "page": 4,
+      "bbox": [
+        262.887,
+        504.594,
+        612,
+        552.415
+      ],
+      "categories": [
+        "uncertainty",
+        "measures"
+      ],
+      "field_pattern": "child high ec se county",
+      "matched_columns": [
+        "child_high_ec_se_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E23",
+      "selection_roles": [
+        "population",
+        "uncertainty"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Two times the share of high-SES friends among high-SES individu- als averaged over all high-SES individuals in the county, restricting attention to friendships that we can allocate to the group in which they were formed.",
+      "page": 4,
+      "bbox": [
+        262.887,
+        552.415,
+        612,
+        612.19
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "ec grp mem high county",
+      "matched_columns": [
+        "ec_grp_mem_high_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E24",
+      "selection_roles": [
+        "population"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Mean exposure to high-SES individuals by county for low-SES in- dividuals: two times the average share of high-SES individuals in individuals\u2019 groups, averaged over low-SES users.",
+      "page": 4,
+      "bbox": [
+        262.887,
+        612.19,
+        612,
+        740.095
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "exposure grp mem county",
+      "matched_columns": [
+        "exposure_grp_mem_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E25",
+      "full_quote": "Mean exposure to high-SES individuals by county for low-SES in- dividuals: two times the average share of high-SES individuals in individuals\u2019 groups, averaged over low-SES users. We assign Face- book users to groups within settings as described in Supplementary Information B.1 of Chetty et al. (2022b). We calculate SES as in Supplementary Information B.1 of Chetty et al. (2022a). This vari- able is plotted in Figure 4A of Chetty et al. (2022b).",
+      "selection_roles": [
+        "definition",
+        "population"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Mean exposure to high-SES individuals by county for high-SES in- dividuals: two times the average share of high-SES individuals in individuals\u2019 groups, averaged over high-SES users.",
+      "page": 5,
+      "bbox": [
+        262.887,
+        74.208,
+        612,
+        122.029
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "exposure grp mem high county",
+      "matched_columns": [
+        "exposure_grp_mem_high_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E26",
+      "selection_roles": [
+        "definition",
+        "population"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Mean exposure to high-parental-SES peers in high school, averaged overlow-parental-SESindividuals.",
+      "page": 5,
+      "bbox": [
+        262.887,
+        122.029,
+        612,
+        277.446
+      ],
+      "categories": [
+        "groups",
+        "measures"
+      ],
+      "field_pattern": "child exposure county",
+      "matched_columns": [
+        "child_exposure_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E27",
+      "full_quote": "Mean exposure to high-parental-SES peers in high school, averaged overlow-parental-SESindividuals. WeassignFacebookuserstohigh schools as described in Supplementary Information B.1 of Chetty et al. (2022b). This statistic is estimated on the subsample of indi- viduals who can be linked to a parent with a valid SES prediction and matched to a high school. We link individuals to parents as de- scribed in Supplementary Information A.1 of Chetty et al. (2022a), and calculate SES as in Supplementary Information B.1 of Chetty et al. (2022a). When calculating childhood exposure by county, we assign individuals to the counties where their high schools are lo- cated rather than counties where they currently live, in order to map people to the places where they grew up.",
+      "selection_roles": [
+        "definition"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Mean exposure to high-parental-SES peers in high school, averaged over high-parental-SES individuals.",
+      "page": 5,
+      "bbox": [
+        262.887,
+        277.446,
+        612,
+        313.311
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "child high exposure county",
+      "matched_columns": [
+        "child_high_exposure_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E28",
+      "selection_roles": [
+        "definition",
+        "population"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "The average fraction of an individual\u2019s friend pairs who are also friends with each other.",
+      "page": 6,
+      "bbox": [
+        262.887,
+        120.913,
+        612,
+        216.554
+      ],
+      "categories": [
+        "units",
+        "measures"
+      ],
+      "field_pattern": "clustering county",
+      "matched_columns": [
+        "clustering_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E29",
+      "full_quote": "The average fraction of an individual\u2019s friend pairs who are also friends with each other. See equations (4) and (5) of Chetty et al. (2022a). We include links to people outside the county when calcu- latingindividualclustering(equation4),butonlyaverageclustering over individuals in the relevant county to compute clustering at the county level (equation 5). We add noise to protect privacy, as de- scribed in Section 3 of this document.",
+      "selection_roles": [
+        "definition",
+        "units"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Theproportionofwithin-countyfriendshipswherethepairoffriends share a third mutual friend within the same county. See equation (6) of Chetty et al. (2022a). We add noise to protect privacy, as described in Section 3 of this document.",
+      "page": 6,
+      "bbox": [
+        262.887,
+        216.554,
+        612,
+        299.597
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "support ratio county",
+      "matched_columns": [
+        "support_ratio_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E30",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "ThepercentageofFacebookuserswhoaremembersofagroupwhich is predicted to be about \u2018volunteering\u2019 or \u2018activism\u2019 based on group title and other group characteristics.",
+      "page": 6,
+      "bbox": [
+        262.887,
+        347.344,
+        612,
+        454.94
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "volunteering rate county",
+      "matched_columns": [
+        "volunteering_rate_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E31",
+      "full_quote": "ThepercentageofFacebookuserswhoaremembersofagroupwhich is predicted to be about \u2018volunteering\u2019 or \u2018activism\u2019 based on group title and other group characteristics. We do not include groups that have the privacy setting \u2018secret\u2019 enabled. We additionally manually reviewthe50largestsuchgroupsintheUnitedStatesandthelargest group in each state, and remove the very small number of groups that are clearly misclassified. We add noise to protect privacy, as described in Section 3.",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "ThenumberofFacebookPagespredictedtobe\u201cPublicGood\u201dpages based on page title, category, and other page characteristics, per 1,000 users in the county.",
+      "page": 6,
+      "bbox": [
+        262.887,
+        454.94,
+        612,
+        740.095
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "civic organizations county",
+      "matched_columns": [
+        "civic_organizations_county"
+      ],
+      "extraction": "top_aligned_two_column",
+      "evidence_id": "E32",
+      "full_quote": "ThenumberofFacebookPagespredictedtobe\u201cPublicGood\u201dpages based on page title, category, and other page characteristics, per 1,000 users in the county. We remove pages that do not have a website linked, do not have a description on their Facebook page or do not have an address listed. We then assign the page to a county on the basis of its listed address. We add noise to protect privacy, as described in Section 3.",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "We add noise to protect privacy, as described in Section 3 of this document.",
+      "page": 3,
+      "bbox": [
+        262.887,
+        401.788,
+        612,
+        497.429
+      ],
+      "categories": [],
+      "field_pattern": "ec county",
+      "matched_columns": [
+        "ec_county"
+      ],
+      "requires_evidence": "E15",
+      "extraction": "dependent_definition_sentence",
+      "evidence_id": "E33"
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "The variance due to sampling error is calculated using a bootstrap approach described in Chetty et al. (2022a).",
+      "page": 3,
+      "bbox": [
+        262.887,
+        497.429,
+        612,
+        740.095
+      ],
+      "categories": [
+        "uncertainty"
+      ],
+      "field_pattern": "ec se county",
+      "matched_columns": [
+        "ec_se_county"
+      ],
+      "requires_evidence": "E16",
+      "extraction": "dependent_definition_sentence",
+      "evidence_id": "E34"
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "We then add the noise variance that we apply to protect privacy to generate a combined standard error.",
+      "page": 3,
+      "bbox": [
+        262.887,
+        497.429,
+        612,
+        740.095
+      ],
+      "categories": [
+        "uncertainty"
+      ],
+      "field_pattern": "ec se county",
+      "matched_columns": [
+        "ec_se_county"
+      ],
+      "requires_evidence": "E16",
+      "extraction": "dependent_definition_sentence",
+      "evidence_id": "E35"
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "This statistic is estimated on the subsample of individuals who can be linked to a parent with a valid SES prediction and matched to a high school.",
+      "page": 4,
+      "bbox": [
+        262.887,
+        74.208,
+        612,
+        241.58
+      ],
+      "categories": [
+        "groups"
+      ],
+      "field_pattern": "child ec county",
+      "matched_columns": [
+        "child_ec_county"
+      ],
+      "requires_evidence": "E17",
+      "extraction": "dependent_definition_sentence",
+      "evidence_id": "E36"
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "This statistic is estimated on the subsample of indi- viduals who can be linked to a parent with a valid SES prediction and matched to a high school.",
+      "page": 5,
+      "bbox": [
+        262.887,
+        122.029,
+        612,
+        277.446
+      ],
+      "categories": [
+        "groups"
+      ],
+      "field_pattern": "child exposure county",
+      "matched_columns": [
+        "child_exposure_county"
+      ],
+      "requires_evidence": "E27",
+      "extraction": "dependent_definition_sentence",
+      "evidence_id": "E37"
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "When calculating childhood exposure by county, we assign individuals to the counties where their high schools are lo- cated rather than counties where they currently live, in order to map people to the places where they grew up.",
+      "page": 5,
+      "bbox": [
+        262.887,
+        122.029,
+        612,
+        277.446
+      ],
+      "categories": [],
+      "field_pattern": "child exposure county",
+      "matched_columns": [
+        "child_exposure_county"
+      ],
+      "requires_evidence": "E27",
+      "extraction": "dependent_definition_sentence",
+      "evidence_id": "E38"
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "We include links to people outside the county when calcu- latingindividualclustering(equation4),butonlyaverageclustering over individuals in the relevant county to compute clustering at the county level (equation 5).",
+      "page": 6,
+      "bbox": [
+        262.887,
+        120.913,
+        612,
+        216.554
+      ],
+      "categories": [],
+      "field_pattern": "clustering county",
+      "matched_columns": [
+        "clustering_county"
+      ],
+      "requires_evidence": "E29",
+      "extraction": "dependent_definition_sentence",
+      "evidence_id": "E39"
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "We add noise to protect privacy, as de- scribed in Section 3 of this document.",
+      "page": 6,
+      "bbox": [
+        262.887,
+        120.913,
+        612,
+        216.554
+      ],
+      "categories": [],
+      "field_pattern": "clustering county",
+      "matched_columns": [
+        "clustering_county"
+      ],
+      "requires_evidence": "E29",
+      "extraction": "dependent_definition_sentence",
+      "evidence_id": "E40"
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "We do not include groups that have the privacy setting \u2018secret\u2019 enabled.",
+      "page": 6,
+      "bbox": [
+        262.887,
+        347.344,
+        612,
+        454.94
+      ],
+      "categories": [],
+      "field_pattern": "volunteering rate county",
+      "matched_columns": [
+        "volunteering_rate_county"
+      ],
+      "requires_evidence": "E31",
+      "extraction": "dependent_definition_sentence",
+      "evidence_id": "E41"
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "We add noise to protect privacy, as described in Section 3.",
+      "page": 6,
+      "bbox": [
+        262.887,
+        347.344,
+        612,
+        454.94
+      ],
+      "categories": [],
+      "field_pattern": "volunteering rate county",
+      "matched_columns": [
+        "volunteering_rate_county"
+      ],
+      "requires_evidence": "E31",
+      "extraction": "dependent_definition_sentence",
+      "evidence_id": "E42"
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "We then assign the page to a county on the basis of its listed address.",
+      "page": 6,
+      "bbox": [
+        262.887,
+        454.94,
+        612,
+        740.095
+      ],
+      "categories": [],
+      "field_pattern": "civic organizations county",
+      "matched_columns": [
+        "civic_organizations_county"
+      ],
+      "requires_evidence": "E32",
+      "extraction": "dependent_definition_sentence",
+      "evidence_id": "E43"
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "We add noise to protect privacy, as described in Section 3.",
+      "page": 6,
+      "bbox": [
+        262.887,
+        454.94,
+        612,
+        740.095
+      ],
+      "categories": [],
+      "field_pattern": "civic organizations county",
+      "matched_columns": [
+        "civic_organizations_county"
+      ],
+      "requires_evidence": "E32",
+      "extraction": "dependent_definition_sentence",
+      "evidence_id": "E44"
+    }
+  ],
+  "mapped_columns": [
+    "child_ec_county",
+    "child_ec_se_county",
+    "child_exposure_county",
+    "child_high_ec_county",
+    "child_high_ec_se_county",
+    "child_high_exposure_county",
+    "civic_organizations_county",
+    "clustering_county",
+    "county",
+    "county_name",
+    "ec_county",
+    "ec_grp_mem_county",
+    "ec_grp_mem_high_county",
+    "ec_high_county",
+    "ec_high_se_county",
+    "ec_se_county",
+    "exposure_grp_mem_county",
+    "exposure_grp_mem_high_county",
+    "num_below_p50",
+    "pop2018",
+    "support_ratio_county",
+    "volunteering_rate_county"
+  ],
+  "unresolved_columns": [
+    "bias_grp_mem_county",
+    "bias_grp_mem_high_county",
+    "child_bias_county",
+    "child_high_bias_county"
+  ],
+  "warnings": [
+    "Merged multi-label cells are rejected; only explicitly bounded or top-aligned definitions are accepted."
+  ],
+  "csv_sha256": "69de384096214aad20d0739d522b3731d6fa9bee5cff32c66eb5df89b8fb3828",
+  "documentation_sha256": "431f73ada2720112f6eea209377719a8ccac99766a44fa3d6b25ae55b2844723",
+  "version": "6.0",
+  "code_sha256": "b23a307f81290e5ec21f9f63d2f0f48de0297b0664c3497e34e617af400e71c6",
+  "word_budget": 120,
+  "selected_evidence": [
+    "E10",
+    "E15",
+    "E16"
+  ],
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "description": "This dataset contains 3,089 rows and 26 columns.\n\nAs described in greater detail in Chetty et al. (2022a) and Chetty et al. (2022b), the primary analysis sample we use to construct these statistics consists of Facebook users aged between 25 and 44 who reside in the United States, were active on the Facebook platform at least once in the prior 30 days, have at least 100 U.S.-based Facebook friends, and have a non-missing residential ZIP code as of May 28, 2022.\n\nec county: Baseline definition of economic connectedness: two times the share of high-SES friends among low-SES individuals, averaged over all low-SES individuals in the county.\n\nec se county: The standard error of economic connectedness, incorporating both samplingerroranderrorfromtheadditionofnoisetoprotectprivacy.",
+  "available_but_unselected_roles": [
+    "income_household",
+    "privacy_noise",
+    "units"
+  ],
+  "unselected_evidence": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E17",
+    "E18",
+    "E19",
+    "E20",
+    "E21",
+    "E22",
+    "E23",
+    "E24",
+    "E25",
+    "E26",
+    "E27",
+    "E28",
+    "E29",
+    "E30",
+    "E31",
+    "E32",
+    "E33",
+    "E34",
+    "E35",
+    "E36",
+    "E37",
+    "E38",
+    "E39",
+    "E40",
+    "E41",
+    "E42",
+    "E43",
+    "E44"
+  ],
+  "limitation": "Local source-bound prototype. Section/file scope and row alignment are conservative heuristics. Whole-excerpt correctness still needs human review; missing roles are lexical indicators, not semantic completeness scores."
+}

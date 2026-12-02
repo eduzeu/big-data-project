@@ -1,0 +1,198 @@
+{
+  "method": "Codex-authored, source-reviewed revisions and Codex-assisted manual assessment against the original table documentation. Same reviewer authored and assessed the edits; no independent human rater, blind evaluation or new model-generation experiment.",
+  "baseline_selection": "Original ten CSV-only AutoDDG baseline descriptions, one per dataset, exactly as preserved in evaluation/comparison.json. Not the later 30-run matched-baseline collection.",
+  "paid_api_calls": 0,
+  "source_files_verified": true,
+  "checks_per_condition": 40,
+  "counts": {
+    "baseline": {
+      "supported": 6,
+      "incorrect": 7,
+      "omitted": 20,
+      "partial": 6,
+      "ambiguous": 1
+    },
+    "revision": {
+      "supported": 40
+    }
+  },
+  "fully_supported_coverage": {
+    "baseline": 0.15,
+    "revision": 1.0
+  },
+  "datasets": [
+    {
+      "dataset_id": "inventors_college",
+      "baseline": {
+        "supported": 1,
+        "incorrect": 1,
+        "omitted": 2
+      },
+      "revision": {
+        "supported": 4
+      },
+      "baseline_words": 98,
+      "revision_words": 79,
+      "baseline_characters": 701,
+      "revision_characters": 561
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "baseline": {
+        "incorrect": 1,
+        "partial": 1,
+        "omitted": 2
+      },
+      "revision": {
+        "supported": 4
+      },
+      "baseline_words": 92,
+      "revision_words": 76,
+      "baseline_characters": 642,
+      "revision_characters": 527
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "baseline": {
+        "incorrect": 1,
+        "supported": 1,
+        "partial": 1,
+        "omitted": 1
+      },
+      "revision": {
+        "supported": 4
+      },
+      "baseline_words": 87,
+      "revision_words": 74,
+      "baseline_characters": 653,
+      "revision_characters": 552
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "baseline": {
+        "ambiguous": 1,
+        "omitted": 2,
+        "supported": 1
+      },
+      "revision": {
+        "supported": 4
+      },
+      "baseline_words": 97,
+      "revision_words": 73,
+      "baseline_characters": 671,
+      "revision_characters": 502
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "baseline": {
+        "incorrect": 1,
+        "partial": 1,
+        "omitted": 2
+      },
+      "revision": {
+        "supported": 4
+      },
+      "baseline_words": 97,
+      "revision_words": 68,
+      "baseline_characters": 624,
+      "revision_characters": 418
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "baseline": {
+        "supported": 1,
+        "incorrect": 1,
+        "omitted": 2
+      },
+      "revision": {
+        "supported": 4
+      },
+      "baseline_words": 99,
+      "revision_words": 71,
+      "baseline_characters": 680,
+      "revision_characters": 498
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "baseline": {
+        "omitted": 3,
+        "partial": 1
+      },
+      "revision": {
+        "supported": 4
+      },
+      "baseline_words": 94,
+      "revision_words": 73,
+      "baseline_characters": 702,
+      "revision_characters": 525
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "baseline": {
+        "incorrect": 1,
+        "omitted": 2,
+        "supported": 1
+      },
+      "revision": {
+        "supported": 4
+      },
+      "baseline_words": 90,
+      "revision_words": 75,
+      "baseline_characters": 615,
+      "revision_characters": 511
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "baseline": {
+        "supported": 1,
+        "incorrect": 1,
+        "omitted": 1,
+        "partial": 1
+      },
+      "revision": {
+        "supported": 4
+      },
+      "baseline_words": 102,
+      "revision_words": 84,
+      "baseline_characters": 683,
+      "revision_characters": 606
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "baseline": {
+        "partial": 1,
+        "omitted": 3
+      },
+      "revision": {
+        "supported": 4
+      },
+      "baseline_words": 91,
+      "revision_words": 69,
+      "baseline_characters": 671,
+      "revision_characters": 569
+    }
+  ],
+  "average_words": {
+    "baseline": 94.7,
+    "revision": 74.2
+  },
+  "average_characters": {
+    "baseline": 664.2,
+    "revision": 526.9
+  },
+  "baseline_reassessments": [
+    {
+      "check_id": "atlas_county_covariates:3",
+      "previous_label": "supported",
+      "reason": "Apply the frozen variable-specific measurement-period target literally; an overall date span is only partial coverage."
+    }
+  ],
+  "limitations": [
+    "Revisions were intentionally written to address the 40 known development checks. Success establishes that these edits address those checks, not generalization, automated-pipeline accuracy or exhaustive correctness.",
+    "Same assistant authored and scored the revisions; no blind or independent evaluation.",
+    "Counts describe the 40 stated targets, not all factual assertions, all columns or overall accuracy.",
+    "The revisions use documentation unavailable to the CSV-only baseline.",
+    "Word counts split on whitespace, so variable identifiers count as one token; character counts are also reported.",
+    "No paid API run or automated-pipeline improvement was demonstrated by these edits."
+  ]
+}

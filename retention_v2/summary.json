@@ -1,0 +1,134 @@
+{
+  "datasets": 10,
+  "reviewed_fact_units_in_all_briefs": 77,
+  "original_reviewed_assertions": 40,
+  "prior_information_loss_findings_with_mapped_units_included": 17,
+  "prior_missing_detail_findings_with_mapped_units_included": 20,
+  "mapped_regression_findings_still_missing_from_briefs": 0,
+  "repeated_dimension_statements_beyond_prefix": 0,
+  "pdf_quotes_verified": 152,
+  "csv_statistics_or_schema_checks": 8,
+  "average_words": {
+    "old_draft": 82.1,
+    "new_brief": 91.0
+  },
+  "average_characters": {
+    "old_draft": 581.8,
+    "new_brief": 675.5
+  },
+  "cases": [
+    {
+      "dataset_id": "atlas_county_covariates",
+      "before_words": 74,
+      "brief_words": 86,
+      "before_characters": 552,
+      "brief_characters": 667,
+      "full_words": 106,
+      "reviewed_fact_units": 8,
+      "brief_omissions": 0
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "before_words": 73,
+      "brief_words": 74,
+      "before_characters": 502,
+      "brief_characters": 553,
+      "full_words": 96,
+      "reviewed_fact_units": 7,
+      "brief_omissions": 0
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "before_words": 84,
+      "brief_words": 113,
+      "before_characters": 606,
+      "brief_characters": 837,
+      "full_words": 134,
+      "reviewed_fact_units": 9,
+      "brief_omissions": 0
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "before_words": 88,
+      "brief_words": 101,
+      "before_characters": 694,
+      "brief_characters": 835,
+      "full_words": 121,
+      "reviewed_fact_units": 9,
+      "brief_omissions": 0
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "before_words": 76,
+      "brief_words": 105,
+      "before_characters": 527,
+      "brief_characters": 730,
+      "full_words": 122,
+      "reviewed_fact_units": 8,
+      "brief_omissions": 0
+    },
+    {
+      "dataset_id": "inventors_college",
+      "before_words": 95,
+      "brief_words": 85,
+      "before_characters": 692,
+      "brief_characters": 641,
+      "full_words": 108,
+      "reviewed_fact_units": 8,
+      "brief_omissions": 0
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "before_words": 94,
+      "brief_words": 67,
+      "before_characters": 645,
+      "brief_characters": 506,
+      "full_words": 95,
+      "reviewed_fact_units": 7,
+      "brief_omissions": 0
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "before_words": 68,
+      "brief_words": 89,
+      "before_characters": 418,
+      "brief_characters": 593,
+      "full_words": 103,
+      "reviewed_fact_units": 7,
+      "brief_omissions": 0
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "before_words": 75,
+      "brief_words": 81,
+      "before_characters": 511,
+      "brief_characters": 626,
+      "full_words": 105,
+      "reviewed_fact_units": 7,
+      "brief_omissions": 0
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "before_words": 94,
+      "brief_words": 109,
+      "before_characters": 671,
+      "brief_characters": 767,
+      "full_words": 123,
+      "reviewed_fact_units": 7,
+      "brief_omissions": 0
+    }
+  ],
+  "controls": {
+    "conflict_control": "blocked_source_conflict",
+    "unreviewed_control": "blocked_no_reviewed_facts",
+    "30_word_stress": {
+      "brief_words": 30,
+      "explicit_omissions": 4,
+      "full_facts": 7
+    }
+  },
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "generation_socket_attempts": 0,
+  "limitation": "Known-data coverage of a reviewed fact bank and assistant-defined mappings, not automatic entailment, independent accuracy or unseen-study performance. The broad covariate coverage finding is checked through its named examples, not every possible variable."
+}

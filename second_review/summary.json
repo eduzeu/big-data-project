@@ -1,0 +1,110 @@
+{
+  "review_type": "assistant_led_second_pass",
+  "independent_human_review_completed": false,
+  "user_review_status": "pending_confirmation",
+  "datasets": 10,
+  "sentence_annotation_counts": {
+    "original": {
+      "supported_as_documented": 24,
+      "mixed": 13,
+      "unclear_or_unverified": 1,
+      "not_empirically_established": 8,
+      "contradicted": 2
+    },
+    "draft": {
+      "supported_as_documented": 55
+    }
+  },
+  "datasets_with_substantive_information_loss": 7,
+  "datasets_with_only_minor_loss": 2,
+  "datasets_with_no_identified_correct_information_loss": 1,
+  "datasets_with_redundant_dimensions": 4,
+  "verified_finding_quotes": 37,
+  "source_files_reverified": true,
+  "numeric_summary_weighting": "Unweighted arithmetic means across stored aggregate rows, not population-weighted individual estimates.",
+  "datasets_detail": [
+    {
+      "dataset_id": "inventors_college",
+      "substantive_correct_information_removed": false,
+      "minor_detail_removed": true,
+      "removed_findings": 1,
+      "remaining_omission_findings": 3,
+      "repeated_dimension_wording": true
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "substantive_correct_information_removed": true,
+      "minor_detail_removed": true,
+      "removed_findings": 3,
+      "remaining_omission_findings": 3,
+      "repeated_dimension_wording": false
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "substantive_correct_information_removed": true,
+      "minor_detail_removed": false,
+      "removed_findings": 2,
+      "remaining_omission_findings": 1,
+      "repeated_dimension_wording": false
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "substantive_correct_information_removed": false,
+      "minor_detail_removed": false,
+      "removed_findings": 0,
+      "remaining_omission_findings": 2,
+      "repeated_dimension_wording": false
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "substantive_correct_information_removed": true,
+      "minor_detail_removed": false,
+      "removed_findings": 2,
+      "remaining_omission_findings": 2,
+      "repeated_dimension_wording": false
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "substantive_correct_information_removed": true,
+      "minor_detail_removed": false,
+      "removed_findings": 1,
+      "remaining_omission_findings": 1,
+      "repeated_dimension_wording": true
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "substantive_correct_information_removed": true,
+      "minor_detail_removed": false,
+      "removed_findings": 1,
+      "remaining_omission_findings": 2,
+      "repeated_dimension_wording": true
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "substantive_correct_information_removed": false,
+      "minor_detail_removed": true,
+      "removed_findings": 1,
+      "remaining_omission_findings": 2,
+      "repeated_dimension_wording": false
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "substantive_correct_information_removed": true,
+      "minor_detail_removed": true,
+      "removed_findings": 3,
+      "remaining_omission_findings": 2,
+      "repeated_dimension_wording": false
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "substantive_correct_information_removed": true,
+      "minor_detail_removed": false,
+      "removed_findings": 3,
+      "remaining_omission_findings": 2,
+      "repeated_dimension_wording": true
+    }
+  ],
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "limitation": "Counts summarize same-assistant judgments, not an independent or blind accuracy estimate. Sentence lengths and granularity differ. Information loss need not always be harmful under a fixed word budget."
+}

@@ -1,0 +1,153 @@
+{
+  "dataset_id": "atlas_county_outcomes",
+  "baseline_origin": "saved_original_AutoDDG_csv_baseline",
+  "baseline": "This dataset contains 3,219 rows and 64 columns, focusing on various demographic and criminal justice metrics across different states and counties in the United States. It includes data on key variables such as the percentage of individuals in different racial and ethnic groups, as well as jail statistics, providing insights into the intersection of race and incarceration. The dataset features unique identifiers for states, counties, and cities, allowing for detailed spatial analysis. Additionally, it includes measurements related to gender and race, making it a valuable resource for understanding demographic trends and disparities in the criminal justice system.",
+  "baseline_sha256": "a4e5ec8239e633f895242eef2bde94ec917971d7f801ad3fba74e55602a65fce",
+  "reviews_description_sha256": "a4e5ec8239e633f895242eef2bde94ec917971d7f801ad3fba74e55602a65fce",
+  "csv_filename": "county_outcomes_simple.csv",
+  "baseline_generation_sha256": "de9f771b18541f069adefe9d0d3dd9b6fbff306eb1429d9003963f6c435ea2fc",
+  "upstream_review_sha256": "00cd18218badb5834464a31c4069730750f87d84a8d891f2f0cba5378e34e187",
+  "csv_sha256": "c355f7cade477637edb57a09b81e11bc102cb61d76a4758bea640590f51a5895",
+  "documentation": {
+    "filename": "Codebook-for-Table-2.pdf",
+    "sha256": "b869c82975aed5cb69cd3c85e5a1775671e29f7bce254050cf3c2b5c25ba2511",
+    "same_source_folder": true
+  },
+  "rows": 3219,
+  "columns": 64,
+  "facts": [
+    {
+      "fact_id": "atlas_county_outcomes:1",
+      "text": "Each row represents one county; state and county are 2010 FIPS identifiers.",
+      "categories": [
+        "row_unit"
+      ],
+      "essential": true,
+      "priority": 0,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "there is exactly one row per county."
+        },
+        {
+          "page": 1,
+          "quote": "state and county (2010 FIPS codes)."
+        }
+      ]
+    },
+    {
+      "fact_id": "atlas_county_outcomes:2",
+      "text": "kfr_*_p25 reports mean child household-income rank predicted for parents at the national 25th income percentile.",
+      "categories": [
+        "measures",
+        "conditioning",
+        "units"
+      ],
+      "essential": true,
+      "priority": 1,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "kfr_[race]_[gender]_p25 Num Mean household income rank for children whose parents were at the 25th percentile of the national income distribution."
+        }
+      ]
+    },
+    {
+      "fact_id": "atlas_county_outcomes:3",
+      "text": "Columns distinguish pooled, White, Black and Hispanic groups and pooled, male and female estimates for the 1978\u20131983 birth cohorts.",
+      "categories": [
+        "population",
+        "time"
+      ],
+      "essential": true,
+      "priority": 2,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "We provide data for children born between 1978 and 1983."
+        },
+        {
+          "page": 1,
+          "quote": "Race is either Pooled, White, Black or Hispanic."
+        },
+        {
+          "page": 1,
+          "quote": "Gender is one of pooled, male or female."
+        }
+      ]
+    },
+    {
+      "fact_id": "atlas_county_outcomes:4",
+      "text": "jail_*_p25 is the fraction incarcerated on April 1, 2010 for that same parental-income condition; _se fields report standard errors.",
+      "categories": [
+        "measures",
+        "time",
+        "uncertainty"
+      ],
+      "essential": true,
+      "priority": 3,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Fraction of children born in 1978-1983 birth cohorts with parents at the 25th percentile of the national income distribution who were incarcerated on April 1st, 2010."
+        },
+        {
+          "page": 2,
+          "quote": "Estimated standard error for jail_[race]_[gender]_p25"
+        },
+        {
+          "page": 2,
+          "quote": "Estimated standard error for kfr_[race]_[gender]_p25"
+        }
+      ]
+    }
+  ],
+  "sentence_reviews": [],
+  "coverage_review": [
+    {
+      "check_id": "atlas_county_outcomes:1",
+      "fact_id": "atlas_county_outcomes:1",
+      "target": "county row unit rather than mixed city/state rows",
+      "label": "ambiguous",
+      "reason": "Mentions states, counties and city identifiers without establishing one row per county; does not explicitly assert one row per state or city, so this is treated as ambiguity rather than a definite mixed-row claim.",
+      "excerpt": "different states and counties",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "atlas_county_outcomes:2",
+      "fact_id": "atlas_county_outcomes:2",
+      "target": "household income rank conditional on parent percentile 25",
+      "label": "omitted",
+      "reason": "No household income rank conditional on parent percentile 25.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "atlas_county_outcomes:3",
+      "fact_id": "atlas_county_outcomes:3",
+      "target": "race and gender groupings",
+      "label": "supported",
+      "reason": "Explicitly mentions race and gender measurements.",
+      "excerpt": "measurements related to gender and race",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "atlas_county_outcomes:4",
+      "fact_id": "atlas_county_outcomes:4",
+      "target": "incarceration measured April 1, 2010",
+      "label": "omitted",
+      "reason": "No incarceration reference date.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    }
+  ],
+  "limitation": "Known development facts and reviews reused from manual_v1; this is a workflow test, not a new accuracy benchmark."
+}

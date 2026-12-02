@@ -1,0 +1,400 @@
+{
+  "dataset_id": "inventors_childhood_cz",
+  "baseline_origin": "saved_original_AutoDDG_csv_baseline",
+  "baseline": "This dataset contains 741 rows and 140 columns, focusing on various metrics related to cities across the United States. It includes unique identifiers for cities, state names, and abbreviations, along with numerical values such as kid counts and inventor metrics. The dataset features a range of measurements, with some columns representing general numerical values and others specifically related to inventor categories. Notably, the data includes spatial information at both city and state levels, enhancing its utility for geographic analysis. Missing values are present in several columns, indicating areas for potential data improvement.",
+  "baseline_sha256": "5550417ee7d30f9176f20ced7d25510784a2767cbf1bae0e7b773e8b2a259c06",
+  "reviews_description_sha256": "5550417ee7d30f9176f20ced7d25510784a2767cbf1bae0e7b773e8b2a259c06",
+  "csv_filename": "table_1a.csv",
+  "baseline_generation_sha256": "459e259ff2588130c7a2856b7642b648de9330e32c5e471d2ec3a0c28766746b",
+  "upstream_review_sha256": "00cd18218badb5834464a31c4069730750f87d84a8d891f2f0cba5378e34e187",
+  "csv_sha256": "a61602947f9705dfdb87fd55b9fc42affaa6ef397700f31b712c1fb1a0337b8b",
+  "documentation": {
+    "filename": "Inventors-Codebook-Table-1.pdf",
+    "sha256": "69b60f257a75806bf9d0c761288c3273a3ca80150ac47df9b9e77fdd2f313e16",
+    "same_source_folder": true
+  },
+  "rows": 741,
+  "columns": 140,
+  "facts": [
+    {
+      "fact_id": "inventors_childhood_cz:1",
+      "text": "Each row represents a childhood commuting zone, identified by par_cz; par_state records its associated state.",
+      "categories": [
+        "row_unit"
+      ],
+      "essential": true,
+      "priority": 0,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "par_cz Childhood commuting zone of residence"
+        },
+        {
+          "page": 2,
+          "quote": "par_state Childhood state Federal Information Processing Standard (FIPS) code"
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Each row represents a childhood commuting zone, identified by par_cz; par_state records its associated state.",
+          "text_sha256": "4ccb8dc67b171d85390b25abcb6fd5ff9def8d373015cadad040a4913369dce7",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Rows are childhood commuting zones (par_cz); par_state identifies their associated state.",
+          "text_sha256": "e680f8824582ec0a3fbe0f088c14d43318af3e5c4d8d1f42bf6ec0341be9b501",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "inventors_childhood_cz:2",
+      "text": "inventor is the share of children who become inventors, with separate gender and technology-category outcomes.",
+      "categories": [
+        "measures",
+        "denominator"
+      ],
+      "essential": true,
+      "priority": 1,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "inventor Share of children who go on to become inventors"
+        },
+        {
+          "page": 2,
+          "quote": "inventor_cat_[c] Share of children who patent in technology category [c]."
+        },
+        {
+          "page": 2,
+          "quote": "[outcome]_g_m Identical to variable [outcome], but restricting the sample to males."
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "inventor is the share of children who become inventors, with separate gender and technology-category outcomes.",
+          "text_sha256": "0ea13202b73ecc1ed847adff26fe5b0304ec3290137025ed34e9d875a37594d1",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "inventor is the share of children becoming inventors, with gender and technology variants.",
+          "text_sha256": "c55d4620c5eff4e41c883133a9b2f9cd6ab5f8ca406dfeb841b08ee1a953265b",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "inventors_childhood_cz:3",
+      "text": "Parent-income breakdowns use quintiles; parent ranks are based on mean household income during 1996\u20132000 within birth cohort.",
+      "categories": [
+        "conditioning",
+        "time"
+      ],
+      "essential": true,
+      "priority": 2,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "mean household income from 1996 to 2000 relative to other parents with children in the same birth cohor t."
+        },
+        {
+          "page": 1,
+          "quote": "by parent income quintile."
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Parent-income breakdowns use quintiles; parent ranks are based on mean household income during 1996\u20132000 within birth cohort.",
+          "text_sha256": "266330f400d587e667b09d8027dda6bdecce1af599c4aaf8f3f629f537864de3",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Parent quintiles use mean 1996\u20132000 household income ranks within birth cohort.",
+          "text_sha256": "f79ab46e7abb2d7dda14d1a027b8a74515136638b4e184cf5bb1b21c958853aa",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "inventors_childhood_cz:4",
+      "text": "top5cit concerns highly cited inventors: the top 5% of inventors ranked by their total patent citations by 2014 within birth cohort.",
+      "categories": [
+        "measures",
+        "population",
+        "time"
+      ],
+      "essential": true,
+      "priority": 3,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "among the 5% of inventors with the most patent citations by 2014 within his birth cohort."
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "top5cit concerns highly cited inventors: the top 5% of inventors ranked by their total patent citations by 2014 within birth cohort.",
+          "text_sha256": "d189e836b148050b55dad5822a9896aa54681b3c1af85a44d31b8e85f1c2660c",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "top5cit concerns inventors ranked in the top 5% by total patent citations through 2014 within cohort.",
+          "text_sha256": "1cffe6161d349c8515aed59b182487a0d06ead8ed50e807e68e17a97827f7ae4",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "inventors_childhood_cz:kidcount",
+      "text": "kid_count counts children; par_stateabbrv gives state abbreviations.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "kid_count counts children; par_stateabbrv gives state abbreviations.",
+          "text_sha256": "f26d0f598f6cf81a7aabac409b11681d9552a899266b7badc05732457cd32d31",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "kid_count counts children; par_stateabbrv gives state abbreviations.",
+          "text_sha256": "f26d0f598f6cf81a7aabac409b11681d9552a899266b7badc05732457cd32d31",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "kid_count Number of children"
+        },
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "par_stateabbrv Two-letter state abbreviation"
+        }
+      ],
+      "categories": [
+        "measures",
+        "row_unit"
+      ],
+      "essential": true,
+      "purpose": "retained_original_information",
+      "retains_original_spans": [
+        {
+          "text": "kid counts",
+          "baseline_sha256": "5550417ee7d30f9176f20ced7d25510784a2767cbf1bae0e7b773e8b2a259c06"
+        },
+        {
+          "text": "abbreviations",
+          "baseline_sha256": "5550417ee7d30f9176f20ced7d25510784a2767cbf1bae0e7b773e8b2a259c06"
+        }
+      ],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "inventors_childhood_cz:missing",
+      "text": "There are 12,665 missing cells; disclosure rules omit cells with fewer than 250 children.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "There are 12,665 missing cells; disclosure rules omit cells with fewer than 250 children.",
+          "text_sha256": "541c0f665a245c223b8ce0949b3e2a43588eb0160566ca560c2d8152e0ea1f92",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "There are 12,665 missing cells; disclosure rules omit cells with fewer than 250 children.",
+          "text_sha256": "541c0f665a245c223b8ce0949b3e2a43588eb0160566ca560c2d8152e0ea1f92",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "csv_statistic",
+          "operation": "missing_cells",
+          "column": null,
+          "expected": 12665
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Cells with less than 250 children are omitted."
+        }
+      ],
+      "categories": [
+        "population"
+      ],
+      "essential": true,
+      "purpose": "retained_missingness_with_caveat",
+      "retains_original_spans": [
+        {
+          "text": "Missing values are present",
+          "baseline_sha256": "5550417ee7d30f9176f20ced7d25510784a2767cbf1bae0e7b773e8b2a259c06"
+        }
+      ],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "inventors_childhood_cz:sample",
+      "text": "The sample covers 1980\u20131984 births, restricted to U.S. citizens as of 2013.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "The sample covers 1980\u20131984 births, restricted to U.S. citizens as of 2013.",
+          "text_sha256": "8bb07ef6fda1485c2911ddb5e23f43727de0f44819064bd4edefe71018c82045",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "The sample covers 1980\u20131984 births, restricted to U.S. citizens as of 2013.",
+          "text_sha256": "8bb07ef6fda1485c2911ddb5e23f43727de0f44819064bd4edefe71018c82045",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "children born in 1980-1984"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "We restrict the sample to U.S. citizens as of 2013"
+        }
+      ],
+      "categories": [
+        "population",
+        "time"
+      ],
+      "essential": true,
+      "purpose": "missing_source_detail",
+      "retains_original_spans": [],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "inventors_childhood_cz:assignment",
+      "text": "Childhood geography uses parents\u2019 ZIP when the child was first claimed as dependent.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Childhood geography uses parents\u2019 ZIP when the child was first claimed as dependent.",
+          "text_sha256": "8badebd2ad55c2374c65ccec41ce453207fe7d6b2e89e6408af077059dea9e5e",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Childhood geography uses parents\u2019 ZIP when the child was first claimed as dependent.",
+          "text_sha256": "8badebd2ad55c2374c65ccec41ce453207fe7d6b2e89e6408af077059dea9e5e",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Each child is assigned a commuting zone (CZ) or state based on ZIP code"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "in the year the child was first claimed as a dependent"
+        }
+      ],
+      "categories": [
+        "row_unit",
+        "time"
+      ],
+      "essential": true,
+      "purpose": "missing_source_detail",
+      "retains_original_spans": [],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    }
+  ],
+  "sentence_reviews": [],
+  "coverage_review": [
+    {
+      "check_id": "inventors_childhood_cz:1",
+      "fact_id": "inventors_childhood_cz:1",
+      "target": "childhood CZ row unit rather than cities",
+      "label": "incorrect",
+      "reason": "Calls CZs cities and implies city/state row resolutions.",
+      "excerpt": "cities across the United States",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "inventors_childhood_cz:2",
+      "fact_id": "inventors_childhood_cz:2",
+      "target": "share of children becoming inventors",
+      "label": "partial",
+      "reason": "Mentions inventor metrics without defining a share.",
+      "excerpt": "kid counts and inventor metrics",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "inventors_childhood_cz:3",
+      "fact_id": "inventors_childhood_cz:3",
+      "target": "parent income quintiles",
+      "label": "omitted",
+      "reason": "No parent income quintiles.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "inventors_childhood_cz:4",
+      "fact_id": "inventors_childhood_cz:4",
+      "target": "highly cited inventor ranking rather than patent ranking",
+      "label": "omitted",
+      "reason": "No highly cited inventor definition.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    }
+  ],
+  "limitation": "Known development facts and reviews reused from manual_v1; this is a workflow test, not a new accuracy benchmark.",
+  "policy_version": "2.0",
+  "packet_note": "Existing semantic assertions plus explicit source-reviewed retention and missing-detail units. This is known-data engineering validation, not independent generalization."
+}

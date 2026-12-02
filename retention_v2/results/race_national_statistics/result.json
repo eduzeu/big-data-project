@@ -1,0 +1,433 @@
+{
+  "packet_sha256": "c3cd1dd7043c26b00715ea55ed916074c8eeb09150cfb931658e10957e325ed3",
+  "verification": {
+    "csv_sha256": "a223bdae32eb9c1649786ee97d3d6fcdf498e552b3ac131299c780873bc74760",
+    "documentation_sha256": "1f41d3d46080a9d660ccf8c375450d55904636f99cb8200efe0f13881e011299",
+    "verified_quotes": 26,
+    "observed_rows": 100,
+    "observed_columns": 69,
+    "source_files_verified": true,
+    "csv_checks": [],
+    "packet_sha256": "706f1724c3c8d5cafe024bf49444a4654d626974b23cadb855670db4f42b9db5"
+  },
+  "version": "2.0",
+  "status": "draft_requires_review",
+  "description": "This dataset contains 100 rows and 69 columns. Rows are parent household-income percentiles. Children were born in 1978\u20131983; bins with fewer than ten children, or fewer than ten in either binary outcome, are omitted; values are rounded to four significant digits. Race series distinguish male, female and pooled estimates; some cover only Black/White children. kfr_* and kir_* give mean child household/individual income ranks; outcomes also include college attendance, hours and incarceration. Race counts and income-rank densities distinguish American Indian/Alaska Native, Asian, Black, Hispanic and White children. College attendance uses some college credit at age 20+ in ACS 2005\u20132015. Weekly hours use ACS respondents aged 30+, including zeros for nonworkers.",
+  "full_description": "This dataset contains 100 rows and 69 columns. Each row corresponds to one parent household-income percentile. Children were born in 1978\u20131983; bins with fewer than ten children, or fewer than ten in either binary outcome, are omitted; values are rounded to four significant digits. Columns separate racial groups and male, female or pooled estimates; some series are available only for Black and White children. kfr_* gives mean child household-income rank and kir_* mean child individual-income rank; other fields include college attendance, hours worked and incarceration. Race counts and income-rank densities distinguish American Indian/Alaska Native, Asian, Black, Hispanic and White children. College attendance uses some college credit at age 20+ in ACS 2005\u20132015. Weekly hours use ACS respondents aged 30+, including zeros for nonworkers.",
+  "word_budget": 120,
+  "brief_words": 109,
+  "full_words": 123,
+  "brief_characters": 767,
+  "full_characters": 847,
+  "included_fact_ids": [
+    "race_national_statistics:1",
+    "race_national_statistics:2",
+    "race_national_statistics:3",
+    "race_national_statistics:4",
+    "race_national_statistics:college_age",
+    "race_national_statistics:counts_density",
+    "race_national_statistics:hours_age"
+  ],
+  "full_included_fact_ids": [
+    "race_national_statistics:1",
+    "race_national_statistics:2",
+    "race_national_statistics:3",
+    "race_national_statistics:4",
+    "race_national_statistics:counts_density",
+    "race_national_statistics:college_age",
+    "race_national_statistics:hours_age"
+  ],
+  "brief_omissions": [],
+  "unreviewed_fact_ids": [],
+  "edit_trace": [
+    {
+      "fact_id": "race_national_statistics:1",
+      "variant_id": "compact",
+      "text": "Rows are parent household-income percentiles.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is one row for each parent income percentile."
+        },
+        {
+          "page": 1,
+          "quote": "par_pctile Parent household income rank."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "race_national_statistics:2",
+      "variant_id": "compact",
+      "text": "Children were born in 1978\u20131983; bins with fewer than ten children, or fewer than ten in either binary outcome, are omitted; values are rounded to four significant digits.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "for children born in years 1978-83."
+        },
+        {
+          "page": 1,
+          "quote": "bins in which there are fewer than 10 children are suppressed."
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "bins in which there are fewer than 10 children are suppressed"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "fewer than 10 children with one of the two outcomes"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "rounded to four significant digits"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_population_definition_with_disclosure_details"
+    },
+    {
+      "fact_id": "race_national_statistics:3",
+      "variant_id": "compact",
+      "text": "Race series distinguish male, female and pooled estimates; some cover only Black/White children.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "some series in this table are only shown for black and white children"
+        },
+        {
+          "page": 1,
+          "quote": "Race-specific statistics are reported by gender (male or female) or for all children (pooled)."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "race_national_statistics:4",
+      "variant_id": "compact",
+      "text": "kfr_* and kir_* give mean child household/individual income ranks; outcomes also include college attendance, hours and incarceration.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "kfr_[race]_[gender] Mean child family (household) income rank by race and by gender."
+        },
+        {
+          "page": 3,
+          "quote": "kir_[race]_[gender] Mean child individual income rank by race and gender."
+        },
+        {
+          "page": 2,
+          "quote": "Percentage of children with college attendance by race and gender"
+        },
+        {
+          "page": 2,
+          "quote": "Mean number of weekly working hours over the past year by race and gender."
+        },
+        {
+          "page": 2,
+          "quote": "Percentage of children incarcerated by race and gender."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "race_national_statistics:counts_density",
+      "variant_id": "compact",
+      "text": "Race counts and income-rank densities distinguish American Indian/Alaska Native, Asian, Black, Hispanic and White children.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Number of children born to parents at a given income percentile by race"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Percentage of children born to parents at a given income"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "aian (American Indian and Alaska Native children)"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "asian (Asian non-Hispanic children)"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "black (black non-Hispanic children)"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "hisp (Hispanic children)"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "white (white non-Hispanic children)"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "counts of individuals from different backgrounds",
+          "baseline_sha256": "14a8a02c2255e90a538e70c0a5b9f6dec92e86a893984f3ec2a4e9c86b455f59"
+        },
+        {
+          "text": "respective densities",
+          "baseline_sha256": "14a8a02c2255e90a538e70c0a5b9f6dec92e86a893984f3ec2a4e9c86b455f59"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "race_national_statistics:college_age",
+      "variant_id": "compact",
+      "text": "College attendance uses some college credit at age 20+ in ACS 2005\u20132015.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "at least some college credit"
+        },
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "age 20 or older"
+        },
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "2005-2015 ACS"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    },
+    {
+      "fact_id": "race_national_statistics:hours_age",
+      "variant_id": "compact",
+      "text": "Weekly hours use ACS respondents aged 30+, including zeros for nonworkers.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "children sampled at age 30 or older"
+        },
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "coded as zero for those who do not work"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    }
+  ],
+  "full_edit_trace": [
+    {
+      "fact_id": "race_national_statistics:1",
+      "variant_id": "full",
+      "text": "Each row corresponds to one parent household-income percentile.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is one row for each parent income percentile."
+        },
+        {
+          "page": 1,
+          "quote": "par_pctile Parent household income rank."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "race_national_statistics:2",
+      "variant_id": "full",
+      "text": "Children were born in 1978\u20131983; bins with fewer than ten children, or fewer than ten in either binary outcome, are omitted; values are rounded to four significant digits.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "for children born in years 1978-83."
+        },
+        {
+          "page": 1,
+          "quote": "bins in which there are fewer than 10 children are suppressed."
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "bins in which there are fewer than 10 children are suppressed"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "fewer than 10 children with one of the two outcomes"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "rounded to four significant digits"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_population_definition_with_disclosure_details"
+    },
+    {
+      "fact_id": "race_national_statistics:3",
+      "variant_id": "full",
+      "text": "Columns separate racial groups and male, female or pooled estimates; some series are available only for Black and White children.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "some series in this table are only shown for black and white children"
+        },
+        {
+          "page": 1,
+          "quote": "Race-specific statistics are reported by gender (male or female) or for all children (pooled)."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "race_national_statistics:4",
+      "variant_id": "full",
+      "text": "kfr_* gives mean child household-income rank and kir_* mean child individual-income rank; other fields include college attendance, hours worked and incarceration.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "kfr_[race]_[gender] Mean child family (household) income rank by race and by gender."
+        },
+        {
+          "page": 3,
+          "quote": "kir_[race]_[gender] Mean child individual income rank by race and gender."
+        },
+        {
+          "page": 2,
+          "quote": "Percentage of children with college attendance by race and gender"
+        },
+        {
+          "page": 2,
+          "quote": "Mean number of weekly working hours over the past year by race and gender."
+        },
+        {
+          "page": 2,
+          "quote": "Percentage of children incarcerated by race and gender."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "race_national_statistics:counts_density",
+      "variant_id": "full",
+      "text": "Race counts and income-rank densities distinguish American Indian/Alaska Native, Asian, Black, Hispanic and White children.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Number of children born to parents at a given income percentile by race"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Percentage of children born to parents at a given income"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "aian (American Indian and Alaska Native children)"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "asian (Asian non-Hispanic children)"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "black (black non-Hispanic children)"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "hisp (Hispanic children)"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "white (white non-Hispanic children)"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "counts of individuals from different backgrounds",
+          "baseline_sha256": "14a8a02c2255e90a538e70c0a5b9f6dec92e86a893984f3ec2a4e9c86b455f59"
+        },
+        {
+          "text": "respective densities",
+          "baseline_sha256": "14a8a02c2255e90a538e70c0a5b9f6dec92e86a893984f3ec2a4e9c86b455f59"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "race_national_statistics:college_age",
+      "variant_id": "full",
+      "text": "College attendance uses some college credit at age 20+ in ACS 2005\u20132015.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "at least some college credit"
+        },
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "age 20 or older"
+        },
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "2005-2015 ACS"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    },
+    {
+      "fact_id": "race_national_statistics:hours_age",
+      "variant_id": "full",
+      "text": "Weekly hours use ACS respondents aged 30+, including zeros for nonworkers.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "children sampled at age 30 or older"
+        },
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "coded as zero for those who do not work"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    }
+  ],
+  "dimension_statements": 1,
+  "duplicate_sentences": [],
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "limitation": "Known, assistant-reviewed fact and wording bank. Coverage counts are assembly/retention checks, not independent semantic accuracy. The full view has no comparable word cap; assess the brief separately."
+}

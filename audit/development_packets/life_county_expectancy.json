@@ -1,0 +1,160 @@
+{
+  "dataset_id": "life_county_expectancy",
+  "baseline_origin": "saved_original_AutoDDG_csv_baseline",
+  "baseline": "This dataset contains demographic and spatial information across various counties in the United States, with a total of 1,559 rows and 49 columns. It includes key variables such as county names, populations from the year 2000, and life expectancy metrics for both females and males across four quarters. The dataset also features unique identifiers for states and cities, allowing for detailed geographic analysis. Each column represents specific types of data, including population counts and life expectancy measures, which are essential for demographic studies and public health assessments. Overall, this dataset serves as a valuable resource for researchers and policymakers.",
+  "baseline_sha256": "56f5689bc93f06e00004f449abad0e6b0160321deab033a559641a97c9d38741",
+  "reviews_description_sha256": "56f5689bc93f06e00004f449abad0e6b0160321deab033a559641a97c9d38741",
+  "csv_filename": "health_ineq_online_table_11.csv",
+  "baseline_generation_sha256": "d7dae485d29239349c0e02f71044b96bc87eb0b11d8b7505690940bb30906a9a",
+  "upstream_review_sha256": "00cd18218badb5834464a31c4069730750f87d84a8d891f2f0cba5378e34e187",
+  "csv_sha256": "af9a8ad1f208c10e62079db19b4d01a79c2c15ba668cdd9a98c4ef705f671565",
+  "documentation": {
+    "filename": "health_ineq_online_table_11_readme.pdf",
+    "sha256": "524c45a0a273e73224abd9e08a19e238b25b6d9850c7395fba95fcd882341099",
+    "same_source_folder": true
+  },
+  "rows": 1559,
+  "columns": 49,
+  "facts": [
+    {
+      "fact_id": "life_county_expectancy:1",
+      "text": "Each row represents a county of residence; CZ and state fields supply geographic identifiers for that county.",
+      "categories": [
+        "row_unit"
+      ],
+      "essential": true,
+      "priority": 0,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "by county of residence."
+        },
+        {
+          "page": 1,
+          "quote": "cz Commuting Zone ID"
+        },
+        {
+          "page": 1,
+          "quote": "state_id State FIPS"
+        }
+      ]
+    },
+    {
+      "fact_id": "life_county_expectancy:2",
+      "text": "Life expectancy is measured at age 40 for women and men in each quartile of the national income distribution.",
+      "categories": [
+        "measures",
+        "time",
+        "conditioning"
+      ],
+      "essential": true,
+      "priority": 1,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "life expectancy point estimates and standard errors for men and women at age 40 for each quartile of the national income distribution"
+        }
+      ]
+    },
+    {
+      "fact_id": "life_county_expectancy:3",
+      "text": "le_raceadj_* contains race-adjusted estimates; le_agg_* contains unadjusted estimates.",
+      "categories": [
+        "measures"
+      ],
+      "essential": true,
+      "priority": 2,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Both race- adjusted and unadjusted estimates are reported."
+        },
+        {
+          "page": 1,
+          "quote": "le_raceadj_q1_F Female Life Expectancy by Income Quartile Race-Adjusted, Q1 le_agg_q1_F Unadjusted, Q1"
+        }
+      ]
+    },
+    {
+      "fact_id": "life_county_expectancy:4",
+      "text": "sd_le_* fields are standard errors of those life-expectancy estimates, with separate fields for income quartile, gender and adjustment status.",
+      "categories": [
+        "uncertainty",
+        "conditioning"
+      ],
+      "essential": true,
+      "priority": 3,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "sd_le_raceadj_q1_F Standard Error of Female Life Expectancy by Income Quartile Race-Adjusted, Q1 sd_le_agg_q1_F Unadjusted, Q1"
+        },
+        {
+          "page": 2,
+          "quote": "sd_le_raceadj_q1_M Standard Error of Male Life Expectancy by Income Quartile Race-Adjusted, Q1"
+        }
+      ]
+    }
+  ],
+  "sentence_reviews": [
+    {
+      "sentence": "This dataset contains demographic and spatial information across various counties in the United States, with a total of 1,559 rows and 49 columns.",
+      "sentence_sha256": "d6bbab34debc23973ad0d1b09da3f1273d040539fc26a85fc5c6aafd083cf826",
+      "supporting_fact_ids": [
+        "life_county_expectancy:1",
+        "life_county_expectancy:2",
+        "life_county_expectancy:3",
+        "life_county_expectancy:4"
+      ],
+      "complete_fact_ids": [],
+      "review_note": "Assistant reviewed this whole sentence as broad source-consistent scope/schema. Dimensions checked against CSV; no automatic approval from a supported subclaim."
+    }
+  ],
+  "coverage_review": [
+    {
+      "check_id": "life_county_expectancy:1",
+      "fact_id": "life_county_expectancy:1",
+      "target": "county row unit rather than city/CZ/state observations",
+      "label": "supported",
+      "reason": "Opening sentence identifies county-level observations. The unsupported later mention of city identifiers is an additional error outside this narrowly defined row-unit target.",
+      "excerpt": "across various counties in the United States",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "life_county_expectancy:2",
+      "fact_id": "life_county_expectancy:2",
+      "target": "income quartiles rather than calendar quarters",
+      "label": "incorrect",
+      "reason": "Calls income groups four quarters.",
+      "excerpt": "across four quarters",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "life_county_expectancy:3",
+      "fact_id": "life_county_expectancy:3",
+      "target": "both adjusted and unadjusted estimates",
+      "label": "omitted",
+      "reason": "No adjusted/unadjusted distinction.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "life_county_expectancy:4",
+      "fact_id": "life_county_expectancy:4",
+      "target": "uncertainty fields are standard errors",
+      "label": "omitted",
+      "reason": "No uncertainty-field definition.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    }
+  ],
+  "limitation": "Known development facts and reviews reused from manual_v1; this is a workflow test, not a new accuracy benchmark."
+}

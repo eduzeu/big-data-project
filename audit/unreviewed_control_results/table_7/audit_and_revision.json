@@ -1,0 +1,131 @@
+{
+  "packet_sha256": "7a00c5ae44785b05ab90b80f81a0d3df017d730cb2e6e0fa804bbf0eeefbd241",
+  "verification": {
+    "csv_sha256": "a913dfe11d7c4319019bebf7be774672d541e3b4a3f2bab11650ffcd5e6c4cc1",
+    "documentation_sha256": "aa6132862a2b915505da0e74fdde2b4f66cf549d545f83491c78f6a4f09b0a75",
+    "verified_quotes": 17,
+    "observed_rows": 15,
+    "observed_columns": 27,
+    "source_files_verified": true
+  },
+  "status": "blocked_no_reviewed_facts",
+  "description": null,
+  "audit": {
+    "description_sha256": "04125e52c4ba79eebdff39ceb1f95babb3f4ab662a963d3c8fe87ab2a9396110",
+    "prior_reviews_bound_to_this_description": false,
+    "sentence_audit": [
+      {
+        "sentence_id": "S1",
+        "text": "This dataset contains 15 rows and 27 columns.",
+        "sentence_sha256": "5662a11725e1c7bb66d76b4c4d5402f9dfd87c13479e92cddf648f9105aee194",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S2",
+        "text": "This table reports intergenerational transition matrices and marginal distributions of child and parent educational attainment by race and gender.",
+        "sentence_sha256": "64d55bf556834664c8ef338ae71acdb846c4e487083b1be0fea46408966fbff0",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S3",
+        "text": "The sample consists of children in the analysis sample whose own and parental educational attainment is observed in the Census 2000 long form or the 2005-2015 American Community Surveys.",
+        "sentence_sha256": "492d90410a9eb32339920406f2a62834f377783fe529f34821c89309e8bf7074",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S4",
+        "text": "We require the survey age for both children and parents to be at least 25.\n\nkid_edu[k]: The fraction of children whose educational attainment is k (see categories above).\n\npar_edu[p]: The fraction of children whose parental educational attainment is p (see categories above).\n\nkid_edu[k]_cond_par_edu[p]: The fraction of children with parental educational attainment p whose own educational attainment is k (see categories above).",
+        "sentence_sha256": "6f28e963f4d7e2d37dc95c32ebfd867319058db81ec97d8dfec22f4d21753fa9",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      }
+    ],
+    "checklist": {
+      "row_unit": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      },
+      "population": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      },
+      "time": {
+        "fact_ids": [
+          "table_7:E2",
+          "table_7:E3"
+        ],
+        "state": "needs_review"
+      },
+      "measures": {
+        "fact_ids": [
+          "table_7:E5",
+          "table_7:E6",
+          "table_7:E7",
+          "table_7:E8",
+          "table_7:E9"
+        ],
+        "state": "needs_review"
+      },
+      "units": {
+        "fact_ids": [
+          "table_7:E7",
+          "table_7:E8",
+          "table_7:E9"
+        ],
+        "state": "needs_review"
+      },
+      "denominator": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      },
+      "conditioning": {
+        "fact_ids": [
+          "table_7:E1",
+          "table_7:E4",
+          "table_7:E5",
+          "table_7:E6"
+        ],
+        "state": "needs_review"
+      },
+      "uncertainty": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      }
+    },
+    "imported_target_reviews": [],
+    "blocked_fact_ids": [],
+    "unreviewed_fact_ids": [
+      "table_7:E1",
+      "table_7:E2",
+      "table_7:E3",
+      "table_7:E4",
+      "table_7:E5",
+      "table_7:E6",
+      "table_7:E7",
+      "table_7:E8",
+      "table_7:E9",
+      "table_7:E10",
+      "table_7:E11",
+      "table_7:E12",
+      "table_7:E13",
+      "table_7:E14",
+      "table_7:E15",
+      "table_7:E16",
+      "table_7:E17"
+    ],
+    "limitation": "Imported findings are existing source-review annotations, not automatic judgments. Unverified does not mean false. Category availability is not a semantic completeness score."
+  },
+  "edits": [],
+  "reason": "Provenance alone is insufficient. Review field binding, scope and meaning first."
+}

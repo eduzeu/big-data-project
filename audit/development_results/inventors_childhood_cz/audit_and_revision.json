@@ -1,0 +1,362 @@
+{
+  "packet_sha256": "a2f2611f1a579d3fdc243cff40170727b31089d409ff242902152704b28e115e",
+  "verification": {
+    "csv_sha256": "a61602947f9705dfdb87fd55b9fc42affaa6ef397700f31b712c1fb1a0337b8b",
+    "documentation_sha256": "69b60f257a75806bf9d0c761288c3273a3ca80150ac47df9b9e77fdd2f313e16",
+    "verified_quotes": 8,
+    "observed_rows": 741,
+    "observed_columns": 140,
+    "source_files_verified": true
+  },
+  "status": "draft_requires_independent_review",
+  "description": "This dataset contains 741 rows and 140 columns. Each row represents a childhood commuting zone, identified by par_cz; par_state records its associated state. inventor is the share of children who become inventors, with separate gender and technology-category outcomes. Parent-income breakdowns use quintiles; parent ranks are based on mean household income during 1996\u20132000 within birth cohort. top5cit concerns highly cited inventors: the top 5% of inventors ranked by their total patent citations by 2014 within birth cohort.",
+  "words": 76,
+  "word_budget": 120,
+  "audit": {
+    "description_sha256": "5550417ee7d30f9176f20ced7d25510784a2767cbf1bae0e7b773e8b2a259c06",
+    "prior_reviews_bound_to_this_description": true,
+    "sentence_audit": [
+      {
+        "sentence_id": "S1",
+        "text": "This dataset contains 741 rows and 140 columns, focusing on various metrics related to cities across the United States.",
+        "sentence_sha256": "b790e943ac3677fce3cf398c2664654f2f78fbbfa5f7f3f7ad7fba43319d42d2",
+        "status": "contains_prior_reviewed_error",
+        "supporting_fact_ids": [
+          "inventors_childhood_cz:1"
+        ],
+        "rule_alerts": [
+          {
+            "rule": "possible_geographic_unit_mismatch",
+            "fact_ids": [
+              "inventors_childhood_cz:1"
+            ],
+            "reason": "Reviewed row unit is commuting zone; sentence may call those units cities. Review scope before deciding."
+          }
+        ],
+        "imported_review_findings": [
+          {
+            "check_id": "inventors_childhood_cz:1",
+            "label": "incorrect",
+            "reason": "Calls CZs cities and implies city/state row resolutions."
+          }
+        ]
+      },
+      {
+        "sentence_id": "S2",
+        "text": "It includes unique identifiers for cities, state names, and abbreviations, along with numerical values such as kid counts and inventor metrics.",
+        "sentence_sha256": "c33f38dc43d4004234e78ab7e344f1d3dd681bcdcd1b84d907a230c36d18282c",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [
+          {
+            "rule": "possible_geographic_unit_mismatch",
+            "fact_ids": [
+              "inventors_childhood_cz:1"
+            ],
+            "reason": "Reviewed row unit is commuting zone; sentence may call those units cities. Review scope before deciding."
+          }
+        ],
+        "imported_review_findings": [
+          {
+            "check_id": "inventors_childhood_cz:2",
+            "label": "partial",
+            "reason": "Mentions inventor metrics without defining a share."
+          }
+        ]
+      },
+      {
+        "sentence_id": "S3",
+        "text": "The dataset features a range of measurements, with some columns representing general numerical values and others specifically related to inventor categories.",
+        "sentence_sha256": "86bb20b748088b2da758d418918b7e1b00a488d21bdeca3681d0e1573a7340d9",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S4",
+        "text": "Notably, the data includes spatial information at both city and state levels, enhancing its utility for geographic analysis.",
+        "sentence_sha256": "b8326e344e5c62ceb36f1041c8b89eacf7e511ef63c287793e31a873468c0a17",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S5",
+        "text": "Missing values are present in several columns, indicating areas for potential data improvement.",
+        "sentence_sha256": "6aea1af48b3f21afc708d2f226b60bf1262d6b3f2093af910984b6bd093a2ed3",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      }
+    ],
+    "checklist": {
+      "row_unit": {
+        "fact_ids": [
+          "inventors_childhood_cz:1"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "population": {
+        "fact_ids": [
+          "inventors_childhood_cz:4"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "time": {
+        "fact_ids": [
+          "inventors_childhood_cz:3",
+          "inventors_childhood_cz:4"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "measures": {
+        "fact_ids": [
+          "inventors_childhood_cz:2",
+          "inventors_childhood_cz:4"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "units": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      },
+      "denominator": {
+        "fact_ids": [
+          "inventors_childhood_cz:2"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "conditioning": {
+        "fact_ids": [
+          "inventors_childhood_cz:3"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "uncertainty": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      }
+    },
+    "imported_target_reviews": [
+      {
+        "check_id": "inventors_childhood_cz:1",
+        "fact_id": "inventors_childhood_cz:1",
+        "target": "childhood CZ row unit rather than cities",
+        "label": "incorrect",
+        "reason": "Calls CZs cities and implies city/state row resolutions.",
+        "excerpt": "cities across the United States",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "inventors_childhood_cz:2",
+        "fact_id": "inventors_childhood_cz:2",
+        "target": "share of children becoming inventors",
+        "label": "partial",
+        "reason": "Mentions inventor metrics without defining a share.",
+        "excerpt": "kid counts and inventor metrics",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "inventors_childhood_cz:3",
+        "fact_id": "inventors_childhood_cz:3",
+        "target": "parent income quintiles",
+        "label": "omitted",
+        "reason": "No parent income quintiles.",
+        "excerpt": "",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "inventors_childhood_cz:4",
+        "fact_id": "inventors_childhood_cz:4",
+        "target": "highly cited inventor ranking rather than patent ranking",
+        "label": "omitted",
+        "reason": "No highly cited inventor definition.",
+        "excerpt": "",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      }
+    ],
+    "blocked_fact_ids": [],
+    "unreviewed_fact_ids": [],
+    "limitation": "Imported findings are existing source-review annotations, not automatic judgments. Unverified does not mean false. Category availability is not a semantic completeness score."
+  },
+  "edits": [
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S1",
+      "text": "This dataset contains 741 rows and 140 columns, focusing on various metrics related to cities across the United States.",
+      "reason": "Not verified as a whole sentence",
+      "status": "contains_prior_reviewed_error"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S2",
+      "text": "It includes unique identifiers for cities, state names, and abbreviations, along with numerical values such as kid counts and inventor metrics.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S3",
+      "text": "The dataset features a range of measurements, with some columns representing general numerical values and others specifically related to inventor categories.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S4",
+      "text": "Notably, the data includes spatial information at both city and state levels, enhancing its utility for geographic analysis.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S5",
+      "text": "Missing values are present in several columns, indicating areas for potential data improvement.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "inventors_childhood_cz:1",
+      "text": "Each row represents a childhood commuting zone, identified by par_cz; par_state records its associated state.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "par_cz Childhood commuting zone of residence"
+        },
+        {
+          "page": 2,
+          "quote": "par_state Childhood state Federal Information Processing Standard (FIPS) code"
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "inventors_childhood_cz:2",
+      "text": "inventor is the share of children who become inventors, with separate gender and technology-category outcomes.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "inventor Share of children who go on to become inventors"
+        },
+        {
+          "page": 2,
+          "quote": "inventor_cat_[c] Share of children who patent in technology category [c]."
+        },
+        {
+          "page": 2,
+          "quote": "[outcome]_g_m Identical to variable [outcome], but restricting the sample to males."
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "inventors_childhood_cz:3",
+      "text": "Parent-income breakdowns use quintiles; parent ranks are based on mean household income during 1996\u20132000 within birth cohort.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "mean household income from 1996 to 2000 relative to other parents with children in the same birth cohor t."
+        },
+        {
+          "page": 1,
+          "quote": "by parent income quintile."
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "inventors_childhood_cz:4",
+      "text": "top5cit concerns highly cited inventors: the top 5% of inventors ranked by their total patent citations by 2014 within birth cohort.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "among the 5% of inventors with the most patent citations by 2014 within his birth cohort."
+        }
+      ]
+    }
+  ],
+  "included_fact_ids": [
+    "inventors_childhood_cz:1",
+    "inventors_childhood_cz:2",
+    "inventors_childhood_cz:3",
+    "inventors_childhood_cz:4"
+  ],
+  "omitted_reviewed_fact_ids": [],
+  "unresolved_essential_fact_ids": [],
+  "checklist": {
+    "row_unit": {
+      "fact_ids": [
+        "inventors_childhood_cz:1"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "inventors_childhood_cz:1"
+      ]
+    },
+    "population": {
+      "fact_ids": [
+        "inventors_childhood_cz:4"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "inventors_childhood_cz:4"
+      ]
+    },
+    "time": {
+      "fact_ids": [
+        "inventors_childhood_cz:3",
+        "inventors_childhood_cz:4"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "inventors_childhood_cz:3",
+        "inventors_childhood_cz:4"
+      ]
+    },
+    "measures": {
+      "fact_ids": [
+        "inventors_childhood_cz:2",
+        "inventors_childhood_cz:4"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "inventors_childhood_cz:2",
+        "inventors_childhood_cz:4"
+      ]
+    },
+    "units": {
+      "fact_ids": [],
+      "state": "not_established_in_packet",
+      "included_fact_ids": []
+    },
+    "denominator": {
+      "fact_ids": [
+        "inventors_childhood_cz:2"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "inventors_childhood_cz:2"
+      ]
+    },
+    "conditioning": {
+      "fact_ids": [
+        "inventors_childhood_cz:3"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "inventors_childhood_cz:3"
+      ]
+    },
+    "uncertainty": {
+      "fact_ids": [],
+      "state": "not_established_in_packet",
+      "included_fact_ids": []
+    }
+  },
+  "independent_human_review_completed": false,
+  "method": "Deterministic assembly of reviewed facts with whole-sentence preservation. Not fresh model generation or an automatic semantic accuracy result."
+}

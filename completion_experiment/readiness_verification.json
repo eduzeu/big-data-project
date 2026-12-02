@@ -1,0 +1,29 @@
+{
+  "clean_export_saved_output_replay": true,
+  "checks": [
+    {
+      "command": "python -m unittest test_completion_experiment test_prepare_grounded_rag",
+      "exit_code": 0
+    },
+    {
+      "command": "python summarize_rag_audit.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python summarize_completion.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python build_completion_artifacts.py",
+      "exit_code": 0
+    }
+  ],
+  "latest_summary_reproduced_identically": true,
+  "paid_calls": 0,
+  "local_model_generations": 0,
+  "limitations": [
+    "Uses the existing project Python environment, not a fresh dependency installation.",
+    "Does not rerun the 46 model generations or independently verify semantic labels.",
+    "Source PDF quotation verification requires separately acquired original PDFs."
+  ]
+}

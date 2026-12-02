@@ -1,0 +1,32 @@
+[
+  {
+    "dataset_id": "life_national_mortality",
+    "repeat": 1,
+    "condition": "paper",
+    "description_sha256": "b7e50a770ea7c1ba384ac5723f3599fb2750683c6bddb8d8fef26912dee8f191",
+    "excerpt": "'gnd' identifies individuals",
+    "correct_meaning": "gnd is gender, not an individual identifier",
+    "source": "_15_readme.pdf, page 1, gnd field definition",
+    "scope": "Additional observed error outside four target labels; not an exhaustive extra-claim audit"
+  },
+  {
+    "dataset_id": "life_national_mortality",
+    "repeat": 2,
+    "condition": "paper",
+    "description_sha256": "7c820b9923ecdaf2de2b6ef29e7ac07f141bb19c08609e4794c16cb48ede3205",
+    "excerpt": "'gnd' identifies individuals",
+    "correct_meaning": "gnd is gender, not an individual identifier",
+    "source": "_15_readme.pdf, page 1, gnd field definition",
+    "scope": "Additional observed error outside four target labels; not an exhaustive extra-claim audit"
+  },
+  {
+    "dataset_id": "life_national_mortality",
+    "repeat": 3,
+    "condition": "paper",
+    "description_sha256": "78b4c1297a2a33431b4aca4f32b1dd61212a43ceb2d5c844ee1451b98bd9d2d3",
+    "excerpt": "'gnd' identifies individuals",
+    "correct_meaning": "gnd is gender, not an individual identifier",
+    "source": "_15_readme.pdf, page 1, gnd field definition",
+    "scope": "Additional observed error outside four target labels; not an exhaustive extra-claim audit"
+  }
+]

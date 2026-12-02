@@ -1,0 +1,21 @@
+{
+  "dataset_id": "college_characteristics",
+  "condition": "paper",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 13581,
+  "output_tokens": 137,
+  "hit_token_limit": false,
+  "seconds": 11.350290916998347,
+  "words": 99,
+  "request_sha256": "d0abf74a2d1fbb3f6c06189d396b300feead07a0373d69b086f28d6491b2008e",
+  "description_sha256": "c20017de5946bbd9b1783d80be22ff5b2fb66ae726c3b8cc056988a018a3a189",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 512
+}

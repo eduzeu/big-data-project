@@ -1,0 +1,3 @@
+This dataset contains 3,089 rows and 26 columns.
+
+clustering county: The average fraction of an individual’s friend pairs who are also friends with each other. See equations (4) and (5) of Chetty et al. (2022a). We include links to people outside the county when calcu- latingindividualclustering(equation4),butonlyaverageclustering over individuals in the relevant county to compute clustering at the county level (equation 5). We add noise to protect privacy, as de- scribed in Section 3 of this document. Theproportionofwithin-countyfriendshipswherethepairoffriends share a third mutual friend within the same county. See equation (6) of Chetty et al. (2022a). We add noise to protect privacy, as described in Section 3 of this document.

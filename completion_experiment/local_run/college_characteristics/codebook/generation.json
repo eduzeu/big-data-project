@@ -1,0 +1,21 @@
+{
+  "dataset_id": "college_characteristics",
+  "condition": "codebook",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 16942,
+  "output_tokens": 320,
+  "hit_token_limit": true,
+  "seconds": 12.33301579199906,
+  "words": 160,
+  "request_sha256": "ea4380c8c9040f992f1225dab452da44005c1c78148973e345f93148e4b663a2",
+  "description_sha256": "880a724f30175f8284d01ac247b71c8ac1721990791b2c94706a09471bc1cbb1",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 320
+}

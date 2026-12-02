@@ -1,0 +1,14 @@
+[
+  {
+    "dataset_id": "social_capital_county",
+    "study": "Social Capital I and II",
+    "data_url": "https://data.humdata.org/dataset/85ee8e10-0c66-4635-b997-79b6fad44c71/resource/ec896b64-c922-4737-b759-e4bd7f73b8cc/download/social_capital_county.csv",
+    "documentation_url": "https://data.humdata.org/dataset/85ee8e10-0c66-4635-b997-79b6fad44c71/resource/fbe5b0b9-e81c-41c7-a9f2-3ebf8212cf64/download/data_release_readme_31_07_2022_nomatrix.pdf"
+  },
+  {
+    "dataset_id": "migration_pooled",
+    "study": "The Radius of Economic Opportunity",
+    "data_url": "https://opportunityinsights.org/wp-content/uploads/2022/07/od_pooled.csv",
+    "documentation_url": "https://opportunityinsights.org/wp-content/uploads/2022/07/Data-Dictionary.pdf"
+  }
+]

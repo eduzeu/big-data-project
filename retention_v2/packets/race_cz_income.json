@@ -1,0 +1,347 @@
+{
+  "dataset_id": "race_cz_income",
+  "baseline_origin": "saved_original_AutoDDG_csv_baseline",
+  "baseline": "This dataset contains demographic information from various cities, focusing on population statistics from the year 2000. It includes total population figures as well as breakdowns by race, specifically Black, Hispanic, and White populations. The dataset features 741 rows and 21 columns, with key metrics such as the mean population and specific population percentages for different racial groups. Each city is represented by its name and a unique identifier. The data is primarily used for demographic measurement and analysis, providing insights into the racial composition and population dynamics of urban areas.",
+  "baseline_sha256": "96f8ef80bd2c35224c73f20a4c6075bdf462b8073829d63497af248c4241bcea",
+  "reviews_description_sha256": "96f8ef80bd2c35224c73f20a4c6075bdf462b8073829d63497af248c4241bcea",
+  "csv_filename": "table_4.csv",
+  "baseline_generation_sha256": "3db6bc24de493b639837fbaec4d4832321cb477a011ce5bfe549df7f138acc8e",
+  "upstream_review_sha256": "00cd18218badb5834464a31c4069730750f87d84a8d891f2f0cba5378e34e187",
+  "csv_sha256": "4e8f7f9c6664f560a3fc4a51716f796c72db99eb1badeda901db04c144178ebf",
+  "documentation": {
+    "filename": "table_4.pdf",
+    "sha256": "edaf72a75770edea01d87529d9f8de2167f79a4a7cb603adff4acc6d4938d88b",
+    "same_source_folder": true
+  },
+  "rows": 741,
+  "columns": 21,
+  "facts": [
+    {
+      "fact_id": "race_cz_income:1",
+      "text": "Each row represents the commuting zone where children grew up, identified by cz and cz_name.",
+      "categories": [
+        "row_unit"
+      ],
+      "essential": true,
+      "priority": 0,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is one row in each of these tables per CZ."
+        },
+        {
+          "page": 2,
+          "quote": "cz Unique identifier for commuting zone (analogous to metro area) where child grew up cz_name Name of commuting zone where child grew up"
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Each row represents the commuting zone where children grew up, identified by cz and cz_name.",
+          "text_sha256": "bec3a375d571eaad768f15caec2e940c988807d7f33134329ba98e156f5524fe",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Rows are childhood commuting zones (cz/cz_name).",
+          "text_sha256": "362466636b52aac4beb43c18385780bf92dc349df1de80cf84e24c42ccba4ccc",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "race_cz_income:2",
+      "text": "kfr_* reports mean adult household-income rank and kir_* mean individual-income rank, with race and gender distinctions specified by field.",
+      "categories": [
+        "measures",
+        "units"
+      ],
+      "essential": true,
+      "priority": 1,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "kfr_pooled_p25 Mean kid household income rank"
+        },
+        {
+          "page": 2,
+          "quote": "kir_[race]_[gender]_p[pctile] Mean kid individual income rank"
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "kfr_* reports mean adult household-income rank and kir_* mean individual-income rank, with race and gender distinctions specified by field.",
+          "text_sha256": "db5608ffac64ffa10ef836e2c0933a0d60a96ab0d76108366958d4b9037e2d1f",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "kfr_* gives mean child household-income rank; kir_* gives child individual-income rank, with field-specific race/gender distinctions.",
+          "text_sha256": "c914b6ed1a921f8d44be908d0d9c13c29be851ebeabc3a11ab79b6c72e3e819e",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "race_cz_income:3",
+      "text": "Predictions use parents at the national 25th or 75th income percentile for children born in 1978\u20131983.",
+      "categories": [
+        "population",
+        "conditioning",
+        "time"
+      ],
+      "essential": true,
+      "priority": 2,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "for children born in years 1978-1983."
+        },
+        {
+          "page": 1,
+          "quote": "at the 25th (corresponding to the outcomes of children of below-median-income parents) and 75th percentile (above-median-income parents) in the national income distribution using a linear specification."
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Predictions use parents at the national 25th or 75th income percentile for children born in 1978\u20131983.",
+          "text_sha256": "eb9a930dab72fd8f526e88a394591cac7eb4995a7ae22f61dd93024b77f0674f",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Predictions condition on parents\u2019 national 25th/75th percentile for 1978\u20131983 birth cohorts.",
+          "text_sha256": "8047e933dd90ae7bf5c9ea3eb2d8a06e31f591ba7345590886c35d3f61a1b2a9",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "race_cz_income:4",
+      "text": "cz_pop2000 and race-specific population fields contain counts from the 2000 Census, aggregated from counties to commuting zones.",
+      "categories": [
+        "measures",
+        "time"
+      ],
+      "essential": true,
+      "priority": 3,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "We obtain population counts by race and ethnicity for each county from the 2000 decennial Census"
+        },
+        {
+          "page": 1,
+          "quote": "We then aggregate the counts to the CZ-level using a county to CZ crosswalk."
+        },
+        {
+          "page": 2,
+          "quote": "cz_pop2000 CZ population in 2000 Census"
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "cz_pop2000 and race-specific population fields contain counts from the 2000 Census, aggregated from counties to commuting zones.",
+          "text_sha256": "33a42ee0682397bac19a8c1faf01ed49710d60c6a8cfd6fa85e87dde44c5cf01",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "cz_pop2000/race-specific fields aggregate Census 2000 county population counts to commuting zones.",
+          "text_sha256": "e69bfbd3919e636e93d790429d5bac164fcabe9ab46e75052e0c1640996f504c",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "race_cz_income:population_races",
+      "text": "Population counts distinguish Black, Hispanic and White residents.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Population counts distinguish Black, Hispanic and White residents.",
+          "text_sha256": "4c137f6964338e6a1b88b273e968489c18aa9fa4d65027c5885e5babc601e0b5",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Population counts distinguish Black, Hispanic and White residents.",
+          "text_sha256": "4c137f6964338e6a1b88b273e968489c18aa9fa4d65027c5885e5babc601e0b5",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "CZ population of race/ethnicity [race] in 2000 decennial Census"
+        }
+      ],
+      "categories": [
+        "population"
+      ],
+      "essential": false,
+      "purpose": "retained_original_detail",
+      "retains_original_spans": [
+        {
+          "text": "Black, Hispanic, and White populations",
+          "baseline_sha256": "96f8ef80bd2c35224c73f20a4c6075bdf462b8073829d63497af248c4241bcea"
+        }
+      ],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "race_cz_income:binning",
+      "text": "Income metrics use 100 privacy bins, reported as midpoints and rounded to two decimals.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Income metrics use 100 privacy bins, reported as midpoints and rounded to two decimals.",
+          "text_sha256": "1f80f57b54a622d35e8abfc807ee6f0b1527b047ab55c1ea348ad06584541212",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Income metrics use 100 privacy bins, reported as midpoints and rounded to two decimals.",
+          "text_sha256": "1f80f57b54a622d35e8abfc807ee6f0b1527b047ab55c1ea348ad06584541212",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "we group the mean child income metrics of all CZs into 100 bins"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "we report the midpoint of the bin"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "All income ranks are rounded to the second decimal."
+        }
+      ],
+      "categories": [
+        "uncertainty"
+      ],
+      "essential": true,
+      "purpose": "missing_source_detail",
+      "retains_original_spans": [],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "race_cz_income:suppression",
+      "text": "Bins with fewer than twenty children are omitted.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Bins with fewer than twenty children are omitted.",
+          "text_sha256": "9e9a5a0e73d234a94b58a10c8d3e10a38184afc5197cb3141f7a1f0f1dec8a8d",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Bins with fewer than twenty children are omitted.",
+          "text_sha256": "9e9a5a0e73d234a94b58a10c8d3e10a38184afc5197cb3141f7a1f0f1dec8a8d",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Bins with fewer than 20 children are omitted."
+        }
+      ],
+      "categories": [
+        "population",
+        "uncertainty"
+      ],
+      "essential": true,
+      "purpose": "missing_source_detail",
+      "retains_original_spans": [],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    }
+  ],
+  "sentence_reviews": [],
+  "coverage_review": [
+    {
+      "check_id": "race_cz_income:1",
+      "fact_id": "race_cz_income:1",
+      "target": "CZ row unit rather than cities",
+      "label": "incorrect",
+      "reason": "Calls CZs cities.",
+      "excerpt": "various cities",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "race_cz_income:2",
+      "fact_id": "race_cz_income:2",
+      "target": "adult individual and household income ranks",
+      "label": "omitted",
+      "reason": "No adult individual/household income ranks.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "race_cz_income:3",
+      "fact_id": "race_cz_income:3",
+      "target": "predictions at parent income percentiles 25 and 75",
+      "label": "omitted",
+      "reason": "No parent percentile conditions.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "race_cz_income:4",
+      "fact_id": "race_cz_income:4",
+      "target": "2000 Census population counts",
+      "label": "supported",
+      "reason": "Explicit 2000 population and race counts.",
+      "excerpt": "population statistics from the year 2000",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    }
+  ],
+  "limitation": "Known development facts and reviews reused from manual_v1; this is a workflow test, not a new accuracy benchmark.",
+  "policy_version": "2.0",
+  "packet_note": "Existing semantic assertions plus explicit source-reviewed retention and missing-detail units. This is known-data engineering validation, not independent generalization."
+}

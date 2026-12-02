@@ -1,0 +1,519 @@
+{
+  "rows": 15,
+  "columns": [
+    "kid_race",
+    "gender",
+    "count",
+    "kid_edu1",
+    "kid_edu2",
+    "kid_edu3",
+    "kid_edu4",
+    "par_edu1",
+    "par_edu2",
+    "par_edu3",
+    "par_edu4",
+    "kid_edu1_cond_par_edu1",
+    "kid_edu1_cond_par_edu2",
+    "kid_edu1_cond_par_edu3",
+    "kid_edu1_cond_par_edu4",
+    "kid_edu2_cond_par_edu1",
+    "kid_edu2_cond_par_edu2",
+    "kid_edu2_cond_par_edu3",
+    "kid_edu2_cond_par_edu4",
+    "kid_edu3_cond_par_edu1",
+    "kid_edu3_cond_par_edu2",
+    "kid_edu3_cond_par_edu3",
+    "kid_edu3_cond_par_edu4",
+    "kid_edu4_cond_par_edu1",
+    "kid_edu4_cond_par_edu2",
+    "kid_edu4_cond_par_edu3",
+    "kid_edu4_cond_par_edu4"
+  ],
+  "records": [
+    {
+      "kind": "context",
+      "quote": "This table reports intergenerational transition matrices and marginal distributions of child and parent educational attainment by race and gender.",
+      "page": 1,
+      "bbox": [
+        71.878,
+        161.764,
+        540.209,
+        241.033
+      ],
+      "categories": [
+        "groups"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E1",
+      "selection_roles": [
+        "overview",
+        "population"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "The sample consists of children in the analysis sample whose own and parental educational attainment is observed in the Census 2000 long form or the 2005-2015 American Community Surveys.",
+      "page": 1,
+      "bbox": [
+        71.878,
+        161.764,
+        540.209,
+        241.033
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E2",
+      "selection_roles": [
+        "population",
+        "sample"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "We require the survey age for both children and parents to be at least 25.",
+      "page": 1,
+      "bbox": [
+        71.878,
+        161.764,
+        540.209,
+        241.033
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E3",
+      "selection_roles": [
+        "population",
+        "time"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "We measure parent educational attainment prioritizing the mother\u2019s education.",
+      "page": 1,
+      "bbox": [
+        71.878,
+        161.764,
+        540.209,
+        241.033
+      ],
+      "categories": [
+        "groups"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E4",
+      "selection_roles": [
+        "population"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "A string categorical variable describing the race of a given child, taking on the following values:",
+      "page": 1,
+      "bbox": [
+        264.961,
+        411.6,
+        540.36,
+        513.84
+      ],
+      "categories": [
+        "groups",
+        "measures"
+      ],
+      "field_pattern": "kid_race",
+      "matched_columns": [
+        "kid_race"
+      ],
+      "extraction": "ruled_cell",
+      "full_quote": "A string categorical variable describing the race of a given child, taking on the following values: \u2022 White (white non-Hispanic children) \u2022 Black (black non-Hispanic children) \u2022 Hispanic (Hispanic children) \u2022 Asian (Asian non-Hispanic) \u2022 AIAN (American Indian and Alaska Natives)",
+      "evidence_id": "E5",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "A string categorical variable describing the gender of a given child, taking on the following values:",
+      "page": 1,
+      "bbox": [
+        264.961,
+        513.84,
+        540.36,
+        587.159
+      ],
+      "categories": [
+        "groups",
+        "measures"
+      ],
+      "field_pattern": "gender",
+      "matched_columns": [
+        "gender"
+      ],
+      "extraction": "ruled_cell",
+      "full_quote": "A string categorical variable describing the gender of a given child, taking on the following values: \u2022 F (female) \u2022 M (male) \u2022 P (pooled, all children)",
+      "evidence_id": "E6",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "The fraction of children whose educational attainment is k (see categories above).",
+      "page": 1,
+      "bbox": [
+        264.961,
+        587.159,
+        540.36,
+        622.68
+      ],
+      "categories": [
+        "units",
+        "measures"
+      ],
+      "field_pattern": "kid_edu[k]",
+      "matched_columns": [
+        "kid_edu1",
+        "kid_edu2",
+        "kid_edu3",
+        "kid_edu4",
+        "kid_edu1_cond_par_edu1",
+        "kid_edu1_cond_par_edu2",
+        "kid_edu1_cond_par_edu3",
+        "kid_edu1_cond_par_edu4",
+        "kid_edu2_cond_par_edu1",
+        "kid_edu2_cond_par_edu2",
+        "kid_edu2_cond_par_edu3",
+        "kid_edu2_cond_par_edu4",
+        "kid_edu3_cond_par_edu1",
+        "kid_edu3_cond_par_edu2",
+        "kid_edu3_cond_par_edu3",
+        "kid_edu3_cond_par_edu4",
+        "kid_edu4_cond_par_edu1",
+        "kid_edu4_cond_par_edu2",
+        "kid_edu4_cond_par_edu3",
+        "kid_edu4_cond_par_edu4"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E7",
+      "selection_roles": [
+        "definition",
+        "population",
+        "units"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "The fraction of children whose parental educational attainment is p (see categories above).",
+      "page": 1,
+      "bbox": [
+        264.961,
+        622.68,
+        540.36,
+        664.559
+      ],
+      "categories": [
+        "units",
+        "measures"
+      ],
+      "field_pattern": "par_edu[p]",
+      "matched_columns": [
+        "par_edu1",
+        "par_edu2",
+        "par_edu3",
+        "par_edu4"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E8",
+      "selection_roles": [
+        "definition",
+        "population",
+        "units"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "The fraction of children with parental educational attainment p whose own educational attainment is k (see categories above).",
+      "page": 1,
+      "bbox": [
+        264.961,
+        664.559,
+        540.36,
+        708.24
+      ],
+      "categories": [
+        "units",
+        "measures"
+      ],
+      "field_pattern": "kid_edu[k]_cond_par_edu[p]",
+      "matched_columns": [
+        "kid_edu1_cond_par_edu1",
+        "kid_edu1_cond_par_edu2",
+        "kid_edu1_cond_par_edu3",
+        "kid_edu1_cond_par_edu4",
+        "kid_edu2_cond_par_edu1",
+        "kid_edu2_cond_par_edu2",
+        "kid_edu2_cond_par_edu3",
+        "kid_edu2_cond_par_edu4",
+        "kid_edu3_cond_par_edu1",
+        "kid_edu3_cond_par_edu2",
+        "kid_edu3_cond_par_edu3",
+        "kid_edu3_cond_par_edu4",
+        "kid_edu4_cond_par_edu1",
+        "kid_edu4_cond_par_edu2",
+        "kid_edu4_cond_par_edu3",
+        "kid_edu4_cond_par_edu4"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E9",
+      "selection_roles": [
+        "definition",
+        "population",
+        "units"
+      ]
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "\u2022 White (white non-Hispanic children)",
+      "page": 1,
+      "bbox": [
+        264.961,
+        411.6,
+        540.36,
+        513.84
+      ],
+      "categories": [],
+      "matched_columns": [
+        "kid_race"
+      ],
+      "field_pattern": "kid_race",
+      "extraction": "documentary_bullet",
+      "evidence_id": "E10",
+      "requires_evidence": "E5",
+      "family_context": "A string categorical variable describing the race of a given child, taking on the following values:",
+      "selection_roles": [
+        "population"
+      ]
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "\u2022 Black (black non-Hispanic children)",
+      "page": 1,
+      "bbox": [
+        264.961,
+        411.6,
+        540.36,
+        513.84
+      ],
+      "categories": [],
+      "matched_columns": [
+        "kid_race"
+      ],
+      "field_pattern": "kid_race",
+      "extraction": "documentary_bullet",
+      "evidence_id": "E11",
+      "requires_evidence": "E5",
+      "family_context": "A string categorical variable describing the race of a given child, taking on the following values:",
+      "selection_roles": [
+        "population"
+      ]
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "\u2022 Hispanic (Hispanic children)",
+      "page": 1,
+      "bbox": [
+        264.961,
+        411.6,
+        540.36,
+        513.84
+      ],
+      "categories": [],
+      "matched_columns": [
+        "kid_race"
+      ],
+      "field_pattern": "kid_race",
+      "extraction": "documentary_bullet",
+      "evidence_id": "E12",
+      "requires_evidence": "E5",
+      "family_context": "A string categorical variable describing the race of a given child, taking on the following values:",
+      "selection_roles": [
+        "population"
+      ]
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "\u2022 Asian (Asian non-Hispanic)",
+      "page": 1,
+      "bbox": [
+        264.961,
+        411.6,
+        540.36,
+        513.84
+      ],
+      "categories": [],
+      "matched_columns": [
+        "kid_race"
+      ],
+      "field_pattern": "kid_race",
+      "extraction": "documentary_bullet",
+      "evidence_id": "E13",
+      "requires_evidence": "E5",
+      "family_context": "A string categorical variable describing the race of a given child, taking on the following values:",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "\u2022 AIAN (American Indian and Alaska Natives)",
+      "page": 1,
+      "bbox": [
+        264.961,
+        411.6,
+        540.36,
+        513.84
+      ],
+      "categories": [],
+      "matched_columns": [
+        "kid_race"
+      ],
+      "field_pattern": "kid_race",
+      "extraction": "documentary_bullet",
+      "evidence_id": "E14",
+      "requires_evidence": "E5",
+      "family_context": "A string categorical variable describing the race of a given child, taking on the following values:",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "\u2022 F (female)",
+      "page": 1,
+      "bbox": [
+        264.961,
+        513.84,
+        540.36,
+        587.159
+      ],
+      "categories": [],
+      "matched_columns": [
+        "gender"
+      ],
+      "field_pattern": "gender",
+      "extraction": "documentary_bullet",
+      "evidence_id": "E15",
+      "requires_evidence": "E6",
+      "family_context": "A string categorical variable describing the gender of a given child, taking on the following values:",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "\u2022 M (male)",
+      "page": 1,
+      "bbox": [
+        264.961,
+        513.84,
+        540.36,
+        587.159
+      ],
+      "categories": [],
+      "matched_columns": [
+        "gender"
+      ],
+      "field_pattern": "gender",
+      "extraction": "documentary_bullet",
+      "evidence_id": "E16",
+      "requires_evidence": "E6",
+      "family_context": "A string categorical variable describing the gender of a given child, taking on the following values:",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_qualifier",
+      "quote": "\u2022 P (pooled, all children)",
+      "page": 1,
+      "bbox": [
+        264.961,
+        513.84,
+        540.36,
+        587.159
+      ],
+      "categories": [],
+      "matched_columns": [
+        "gender"
+      ],
+      "field_pattern": "gender",
+      "extraction": "documentary_bullet",
+      "evidence_id": "E17",
+      "requires_evidence": "E6",
+      "family_context": "A string categorical variable describing the gender of a given child, taking on the following values:",
+      "selection_roles": [
+        "population"
+      ]
+    }
+  ],
+  "mapped_columns": [
+    "gender",
+    "kid_edu1",
+    "kid_edu1_cond_par_edu1",
+    "kid_edu1_cond_par_edu2",
+    "kid_edu1_cond_par_edu3",
+    "kid_edu1_cond_par_edu4",
+    "kid_edu2",
+    "kid_edu2_cond_par_edu1",
+    "kid_edu2_cond_par_edu2",
+    "kid_edu2_cond_par_edu3",
+    "kid_edu2_cond_par_edu4",
+    "kid_edu3",
+    "kid_edu3_cond_par_edu1",
+    "kid_edu3_cond_par_edu2",
+    "kid_edu3_cond_par_edu3",
+    "kid_edu3_cond_par_edu4",
+    "kid_edu4",
+    "kid_edu4_cond_par_edu1",
+    "kid_edu4_cond_par_edu2",
+    "kid_edu4_cond_par_edu3",
+    "kid_edu4_cond_par_edu4",
+    "kid_race",
+    "par_edu1",
+    "par_edu2",
+    "par_edu3",
+    "par_edu4"
+  ],
+  "unresolved_columns": [
+    "count"
+  ],
+  "warnings": [
+    "Merged multi-label cells are rejected; only explicitly bounded or top-aligned definitions are accepted."
+  ],
+  "csv_sha256": "a913dfe11d7c4319019bebf7be774672d541e3b4a3f2bab11650ffcd5e6c4cc1",
+  "documentation_sha256": "aa6132862a2b915505da0e74fdde2b4f66cf549d545f83491c78f6a4f09b0a75",
+  "version": "6.0",
+  "code_sha256": "b23a307f81290e5ec21f9f63d2f0f48de0297b0664c3497e34e617af400e71c6",
+  "word_budget": 120,
+  "selected_evidence": [
+    "E1",
+    "E2",
+    "E3",
+    "E7",
+    "E8",
+    "E9"
+  ],
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "description": "This dataset contains 15 rows and 27 columns.\n\nThis table reports intergenerational transition matrices and marginal distributions of child and parent educational attainment by race and gender.\n\nThe sample consists of children in the analysis sample whose own and parental educational attainment is observed in the Census 2000 long form or the 2005-2015 American Community Surveys.\n\nWe require the survey age for both children and parents to be at least 25.\n\nkid_edu[k]: The fraction of children whose educational attainment is k (see categories above).\n\npar_edu[p]: The fraction of children whose parental educational attainment is p (see categories above).\n\nkid_edu[k]_cond_par_edu[p]: The fraction of children with parental educational attainment p whose own educational attainment is k (see categories above).",
+  "available_but_unselected_roles": [],
+  "unselected_evidence": [
+    "E4",
+    "E5",
+    "E6",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17"
+  ],
+  "limitation": "Local source-bound prototype. Section/file scope and row alignment are conservative heuristics. Whole-excerpt correctness still needs human review; missing roles are lexical indicators, not semantic completeness scores."
+}

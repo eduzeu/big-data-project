@@ -1,0 +1,49 @@
+{
+  "checks": 10,
+  "counts": {
+    "v3": {
+      "supported": 7,
+      "omitted": 2,
+      "partial": 1
+    },
+    "v4": {
+      "supported": 5,
+      "partial": 3,
+      "omitted": 2
+    }
+  },
+  "datasets": [
+    {
+      "dataset_id": "fading_dream_state",
+      "counts": {
+        "v3": {
+          "supported": 4
+        },
+        "v4": {
+          "supported": 4
+        }
+      }
+    },
+    {
+      "dataset_id": "county_causal_places",
+      "counts": {
+        "v3": {
+          "supported": 3,
+          "omitted": 2,
+          "partial": 1
+        },
+        "v4": {
+          "partial": 3,
+          "supported": 1,
+          "omitted": 2
+        }
+      }
+    }
+  ],
+  "code_frozen_before_test_sources": true,
+  "checks_frozen_before_generation": true,
+  "generation_socket_attempts": 0,
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "interpretation": "Two unseen-study tables; ten targeted, same-assistant source reviews. v4 does not outperform v3 here."
+}

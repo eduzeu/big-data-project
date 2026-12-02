@@ -1,0 +1,92 @@
+{
+  "status": "complete",
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "network_calls_during_generation": 0,
+  "outbound_sockets_disabled": true,
+  "generator_sha256": "4cc460c08f652a1255d9eb50ee63a0c78707c6657d1b0b49774bbcb4725463ed",
+  "evaluation_sha256": "0437cf570e45effabf26f895a533f88fc2d660087faf015623785cddfa078fbd",
+  "datasets": [
+    {
+      "dataset_id": "credit_county",
+      "project": "credit_access",
+      "results": {
+        "schema_only": {
+          "words": 16,
+          "excerpts": 0,
+          "rows": 58940,
+          "columns": 6,
+          "candidate_count": 0
+        },
+        "codebook": {
+          "words": 28,
+          "excerpts": 1,
+          "rows": 58940,
+          "columns": 6,
+          "candidate_count": 1
+        }
+      }
+    },
+    {
+      "dataset_id": "student_loan_cz",
+      "project": "credit_access",
+      "results": {
+        "schema_only": {
+          "words": 15,
+          "excerpts": 0,
+          "rows": 15712,
+          "columns": 5,
+          "candidate_count": 0
+        },
+        "codebook": {
+          "words": 28,
+          "excerpts": 1,
+          "rows": 15712,
+          "columns": 5,
+          "candidate_count": 1
+        }
+      }
+    },
+    {
+      "dataset_id": "selective_colleges",
+      "project": "selective_admissions",
+      "results": {
+        "schema_only": {
+          "words": 22,
+          "excerpts": 0,
+          "rows": 1946,
+          "columns": 81,
+          "candidate_count": 0
+        },
+        "codebook": {
+          "words": 118,
+          "excerpts": 6,
+          "rows": 1946,
+          "columns": 81,
+          "candidate_count": 32
+        }
+      }
+    },
+    {
+      "dataset_id": "gender_childhood_cz",
+      "project": "childhood_gender_gaps",
+      "results": {
+        "schema_only": {
+          "words": 22,
+          "excerpts": 0,
+          "rows": 742,
+          "columns": 130,
+          "candidate_count": 0
+        },
+        "codebook": {
+          "words": 119,
+          "excerpts": 4,
+          "rows": 742,
+          "columns": 130,
+          "candidate_count": 9
+        }
+      }
+    }
+  ],
+  "note": "Source downloads are a separate free acquisition step. New tables come from three research projects outside the original five; two credit tables share a codebook. No AutoDDG API baseline was generated."
+}

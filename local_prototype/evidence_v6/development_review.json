@@ -1,0 +1,65 @@
+{
+  "method": "Same-assistant review on known development cases; not fresh generalization evidence.",
+  "checks": [
+    {
+      "dataset_id": "social_capital_county",
+      "id": "county_scope",
+      "v6": "partial"
+    },
+    {
+      "dataset_id": "social_capital_county",
+      "id": "facebook_sample",
+      "v6": "supported"
+    },
+    {
+      "dataset_id": "social_capital_county",
+      "id": "economic_connectedness",
+      "v6": "supported"
+    },
+    {
+      "dataset_id": "social_capital_county",
+      "id": "uncertainty",
+      "v6": "supported"
+    },
+    {
+      "dataset_id": "social_capital_county",
+      "id": "clustering",
+      "v6": "omitted"
+    },
+    {
+      "dataset_id": "social_capital_county",
+      "id": "childhood_geography",
+      "v6": "omitted"
+    },
+    {
+      "dataset_id": "migration_pooled",
+      "id": "pooled_od_scope",
+      "v6": "supported"
+    },
+    {
+      "dataset_id": "migration_pooled",
+      "id": "origin_destination_ages",
+      "v6": "partial"
+    },
+    {
+      "dataset_id": "migration_pooled",
+      "id": "birth_sample",
+      "v6": "supported"
+    },
+    {
+      "dataset_id": "migration_pooled",
+      "id": "forward_probability",
+      "v6": "omitted"
+    },
+    {
+      "dataset_id": "migration_pooled",
+      "id": "reverse_probability",
+      "v6": "supported"
+    },
+    {
+      "dataset_id": "migration_pooled",
+      "id": "privacy_noise",
+      "v6": "omitted"
+    }
+  ]
+}

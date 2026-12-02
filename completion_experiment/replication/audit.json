@@ -1,0 +1,2233 @@
+{
+  "method": "static source inspection; no interpreter or full lineage reconstruction",
+  "new_paid_calls": 0,
+  "executed_scripts": 0,
+  "sources": {
+    "inventors": {
+      "url": "https://opportunityinsights.org/wp-content/uploads/2018/11/patents_paper_code_and_data.zip",
+      "commit": null,
+      "archive_sha256": "343d02f97fdaf20cd1fe493d8c599e8235faa922554b904001c0ff88a00b79b3",
+      "scripts": 11,
+      "static_statements": 993
+    },
+    "college": {
+      "url": "https://opportunityinsights.org/wp-content/uploads/2018/03/replicate.zip",
+      "commit": null,
+      "archive_sha256": "085747b67254fe0fa72f81a4490f6af315e678591f56de2e3c5101fa9eb96e4a",
+      "scripts": 22,
+      "static_statements": 408
+    },
+    "race": {
+      "url": "https://github.com/OpportunityInsights/race-and-economic-opportunity",
+      "commit": "12423add9e45c8683b49f81b5d10fb40fda95ac3",
+      "archive_sha256": null,
+      "scripts": 103,
+      "static_statements": 2149
+    },
+    "health": {
+      "url": "https://github.com/michaelstepner/healthinequality-code",
+      "commit": "ea86c0d2f8762c8738d1ee8ca506c21d5a1c4ef7",
+      "archive_sha256": null,
+      "scripts": 118,
+      "static_statements": 2300
+    }
+  },
+  "inventory": [
+    {
+      "group": "inventors",
+      "path": "code_and_data/code/Code for Online Tables/format_online_tables_v3.do",
+      "sha256": "620b5a0e3a6a01608615c05248cb12d296e0ad5a44c0a89eae49247a603d8a40",
+      "lines": 348,
+      "static_statements": 87
+    },
+    {
+      "group": "inventors",
+      "path": "code_and_data/code/Code for Online Tables/make_online_table_1.do",
+      "sha256": "3b392970f806b2245fe1193fab556c06bd0817a7f0b16a91328a90d3d25a5cf8",
+      "lines": 202,
+      "static_statements": 54
+    },
+    {
+      "group": "inventors",
+      "path": "code_and_data/code/Code for Online Tables/make_online_table_2.do",
+      "sha256": "c9d05e6547c8145a22c6a8b42e453dd93d9f9a89bac09ea6b7b9e865259a431d",
+      "lines": 288,
+      "static_statements": 60
+    },
+    {
+      "group": "inventors",
+      "path": "code_and_data/code/Code for Online Tables/make_online_table_3.do",
+      "sha256": "8fbad5e7289dab511382ef4860b8d5cb10d004e907c6fdf41d9646665f999e62",
+      "lines": 429,
+      "static_statements": 77
+    },
+    {
+      "group": "inventors",
+      "path": "code_and_data/code/Code for Online Tables/make_online_table_4.do",
+      "sha256": "0640c5dd2d04d0a3fd5a7985f2e0ed18258a6ebf36910b4f27b6be34f351775f",
+      "lines": 140,
+      "static_statements": 24
+    },
+    {
+      "group": "inventors",
+      "path": "code_and_data/code/figs_appendix.do",
+      "sha256": "f99bfdcf60240d96873e7e3038d46642ce47df278ceaeb6ccb94770c6fc4e19b",
+      "lines": 153,
+      "static_statements": 28
+    },
+    {
+      "group": "inventors",
+      "path": "code_and_data/code/figs_main.do",
+      "sha256": "4939eca1840b3af68462bbd3775a52061f56feb30e1dbd645ffdede4036db43b",
+      "lines": 529,
+      "static_statements": 129
+    },
+    {
+      "group": "inventors",
+      "path": "code_and_data/code/irs_analysis.do",
+      "sha256": "56337b5ec4230ec9ac2dd7534743c24b50c679fb39b2691b2b6c483eb53df961",
+      "lines": 1659,
+      "static_statements": 495
+    },
+    {
+      "group": "inventors",
+      "path": "code_and_data/code/metafile.do",
+      "sha256": "353ade18cbd64a5fc4096ac62beb6176ac0293298c199dc97d269160ab57da14",
+      "lines": 51,
+      "static_statements": 0
+    },
+    {
+      "group": "inventors",
+      "path": "code_and_data/code/tabs_appendix.do",
+      "sha256": "dd83031a888b2d4c2e7612ccda604c5410530b7bcd1a20b9edb4298cf96f456e",
+      "lines": 93,
+      "static_statements": 2
+    },
+    {
+      "group": "inventors",
+      "path": "code_and_data/code/tabs_main.do",
+      "sha256": "a556ee296effc003d34a79f3492d3542c13c39caa1347a0eb116718028938d60",
+      "lines": 251,
+      "static_statements": 37
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/draw_paper_figs_tabs.do",
+      "sha256": "4551efaae7204a9d3138be174a25be488b06bf1ed8d487bd51284f1a918f7ee4",
+      "lines": 129,
+      "static_statements": 0
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/figures/app_paper_fig_1.do",
+      "sha256": "8dd25ebcbcae65d588c332b1f686f05766b35b59ef0d91580e6c39e03130bc17",
+      "lines": 17,
+      "static_statements": 1
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/figures/app_paper_fig_10.do",
+      "sha256": "d4c54dee46a7a04af5b7666982b63c1ef6ee9b75ab7b8db4f739560e567a44d7",
+      "lines": 67,
+      "static_statements": 13
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/figures/app_paper_fig_2.do",
+      "sha256": "1f3d2967f7c817075fdbe86538ac446be7282e31857fa89f2467b15eab456e43",
+      "lines": 76,
+      "static_statements": 7
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/figures/app_paper_fig_3.do",
+      "sha256": "5f13e38e1a404ed672e6274b641e29304ce8f2b3e837f3fcb5999e17147061c1",
+      "lines": 60,
+      "static_statements": 2
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/figures/app_paper_fig_4.do",
+      "sha256": "99e4fb394f89002d8f1b39dbe9d53c3576c111ae6ab9c4f48f4905ba26ffd673",
+      "lines": 24,
+      "static_statements": 1
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/figures/app_paper_fig_5.do",
+      "sha256": "6f62ff6caf07c34f2add289623e0b2ed39514ae716719da4ba847176ec892466",
+      "lines": 96,
+      "static_statements": 7
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/figures/app_paper_fig_6.do",
+      "sha256": "f54e8a143a3f39242c66b6472b2a67d44fdb310e39d78aafcd3ab53682d719a4",
+      "lines": 18,
+      "static_statements": 1
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/figures/app_paper_fig_7.do",
+      "sha256": "fd2728c47d0b7b00d40c9adbd88fa4e54419ec2765e67dd868725df1adc7cfb7",
+      "lines": 80,
+      "static_statements": 2
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/figures/app_paper_fig_8.do",
+      "sha256": "e06ea360b7f5524da11a87736b75ae433241339b8cbad361d013dece9d7e9671",
+      "lines": 32,
+      "static_statements": 1
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/figures/app_paper_fig_9.do",
+      "sha256": "086a107ea7baacf2cd6d45a681533bab41f2bf1062a4f5a3088ea71889243b70",
+      "lines": 17,
+      "static_statements": 1
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/figures/paper_fig_1.do",
+      "sha256": "35d767c5ea876931b4d92c734c4cebe01674905d6987ec62db5d950c4d52dde7",
+      "lines": 101,
+      "static_statements": 18
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/figures/paper_fig_2.do",
+      "sha256": "3c4fa9bcf2fb5653720685c6df001e95dd17931460b1b46949253461496a2ff3",
+      "lines": 68,
+      "static_statements": 1
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/figures/paper_fig_3.do",
+      "sha256": "3a8e2409da179e0c849202a3f0e81f3d0ddccb6db2270bd9d8a8373909ccd57a",
+      "lines": 77,
+      "static_statements": 3
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/figures/paper_fig_4.do",
+      "sha256": "a1b0083e17e7c1ae1827b50671453c62001f474adc04fbbc20195cabdd2ac9d2",
+      "lines": 104,
+      "static_statements": 8
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/figures/paper_fig_5.do",
+      "sha256": "e1394e8c99a2a227b6bacdef1b54253e52624924dd4f6c3fa6e89c357f39b76f",
+      "lines": 69,
+      "static_statements": 4
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/figures/paper_fig_6.do",
+      "sha256": "3e4b9b231bc7a5336eb214cef3784af159824b769f501dac61f9e0e7e0c448e1",
+      "lines": 93,
+      "static_statements": 3
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/header.do",
+      "sha256": "426d11560a0adb186fe4bbf5032bac977b00c6ec5eed635c46d1dc4d49412bb2",
+      "lines": 78,
+      "static_statements": 0
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/tables/paper_tab_1.do",
+      "sha256": "863300295381e3ee24c17ca37d7d22514c50bfeb25aa49ebb3e334eb1f61ea2a",
+      "lines": 225,
+      "static_statements": 85
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/tables/paper_tab_2.do",
+      "sha256": "178e0555092faa658ad60dd30c531ea7bf2488f6a5c2b6f2b74408661ef8380a",
+      "lines": 383,
+      "static_statements": 148
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/tables/paper_tab_4.do",
+      "sha256": "35fa8af5bc86e2d5e40b467422323acbf6f03f7dc5ec5fcdf14b53e4ef6579c4",
+      "lines": 89,
+      "static_statements": 44
+    },
+    {
+      "group": "college",
+      "path": "exhibit_replication/code/tables/paper_tab_5.do",
+      "sha256": "8b53006f96b10dadfcea49b443eb97462ef5fdc3c1296bd329d3473b49d672db",
+      "lines": 213,
+      "static_statements": 58
+    },
+    {
+      "group": "race",
+      "path": "Overall Metafile.do",
+      "sha256": "5308b987091bf5eb8d18a866a5dffaa334a6f1e631154da2d649a40057cf7cc7",
+      "lines": 54,
+      "static_statements": 0
+    },
+    {
+      "group": "race",
+      "path": "ado/inflate.ado",
+      "sha256": "0b2f579d337b21401be1ba6c717f9988e35cbec27f4bb8e7fa6db0680d9bab24",
+      "lines": 97,
+      "static_statements": 7
+    },
+    {
+      "group": "race",
+      "path": "ado/makerace.ado",
+      "sha256": "23e329cf1bf7d36b995df02f8db326a2d99d1b201d46a0a0e99e51a28667d198",
+      "lines": 49,
+      "static_statements": 21
+    },
+    {
+      "group": "race",
+      "path": "ado/mask.ado",
+      "sha256": "ff156272dbae43a819651a9181077a7df2b91c7bb55c2b6e4a577aabed9dc888",
+      "lines": 74,
+      "static_statements": 17
+    },
+    {
+      "group": "race",
+      "path": "ado/regressby3.ado",
+      "sha256": "afbb3be25c60248638d08be79923a705315af15a9245cee10aa03789eeae33e5",
+      "lines": 282,
+      "static_statements": 5
+    },
+    {
+      "group": "race",
+      "path": "ado/regsave.ado",
+      "sha256": "93c3728fd8c77ac9e6304e8a9ac7d1015d4f3dc8adda260986814d681e920d15",
+      "lines": 504,
+      "static_statements": 57
+    },
+    {
+      "group": "race",
+      "path": "build data/movers/build movers.do",
+      "sha256": "117be2d59bfe6f8a9a72d10bb9de7b0a89213bf6d4a1d24efdf5b224b9fc2330",
+      "lines": 48,
+      "static_statements": 0
+    },
+    {
+      "group": "race",
+      "path": "build data/movers/indiv/hs_exposure_effects.do",
+      "sha256": "388a3b5b04cc2ac5823ed071bdba623ff4e16c086a82335daaa11b94022ada18",
+      "lines": 177,
+      "static_statements": 40
+    },
+    {
+      "group": "race",
+      "path": "build data/movers/indiv/hs_placebo.do",
+      "sha256": "058df4441ce1baa53881c17f6407077c0db98c8027ee65f7c38b7317b56cbc55",
+      "lines": 172,
+      "static_statements": 37
+    },
+    {
+      "group": "race",
+      "path": "build data/movers/indiv/hs_standard.do",
+      "sha256": "655c95f39f7d42a7cbb78471f21cd124d22ebed668323893a8d5e432d872e0b2",
+      "lines": 128,
+      "static_statements": 32
+    },
+    {
+      "group": "race",
+      "path": "build data/movers/indiv/make_invariant.do",
+      "sha256": "536c1d7293f6042ed96d5133d2abb8eb1e1a8168133039527bc8ff90ae4a2ce0",
+      "lines": 43,
+      "static_statements": 8
+    },
+    {
+      "group": "race",
+      "path": "build data/movers/indiv/make_long.do",
+      "sha256": "7c152c25b0133699b56d87bd4cb5a34ada2df6a8d80e84c9e8c35628e37107a3",
+      "lines": 67,
+      "static_statements": 10
+    },
+    {
+      "group": "race",
+      "path": "build data/movers/indiv/make_movers.do",
+      "sha256": "2ae680c210eca95f292662629c1970945fee022a04e0e0809b14a6ca963fa335",
+      "lines": 94,
+      "static_statements": 14
+    },
+    {
+      "group": "race",
+      "path": "build data/movers/indiv/make_xw_estimates.do",
+      "sha256": "81eb8b5580fbc349da4d1e116a8f7fc3ab4b4682f4dfabfedb5e98c1a3e4de02",
+      "lines": 84,
+      "static_statements": 18
+    },
+    {
+      "group": "race",
+      "path": "build data/movers/indiv/masking.do",
+      "sha256": "e0de0bf577a0289a4f6c76152d71e7df90c1a5ad9627568afbd19d9d802dd37e",
+      "lines": 28,
+      "static_statements": 6
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/build national analysis.do",
+      "sha256": "0bc6e8eeb24983dda75b084128009dddd9ba4babe3ba045e74fb48c936217361",
+      "lines": 171,
+      "static_statements": 0
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/build_tract_race_gender.do",
+      "sha256": "ffd307ed1b89858663d48791e7da6a1478c68bda550664ebea3995d1046379f2",
+      "lines": 147,
+      "static_statements": 43
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/check_black_imm_native_corrs.do",
+      "sha256": "13e30a39f9ed237e2376260621eb48c653a7d12829089939378ee0c25764549b",
+      "lines": 268,
+      "static_statements": 70
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/check_black_imm_native_has_dad.do",
+      "sha256": "4655a64883a534872ac8a3bdc3e7433618c9157461cce8afce678a73a03efdd2",
+      "lines": 90,
+      "static_statements": 14
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/conditional_gaps.do",
+      "sha256": "c0a0b0f20007a5033d32d781fea33abb1c7b6fb380be396d5bb27f114168f7cb",
+      "lines": 220,
+      "static_statements": 10
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/cz_collapse.do",
+      "sha256": "29a39b7e23cf75a53cf6e5210f5262aa320303fc1bafdaf7578e745e3c752f99",
+      "lines": 154,
+      "static_statements": 36
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/cz_maps.do",
+      "sha256": "397eec847ce891763c8bca5417c4b182d230ef177ef6300d56b978695212ceb2",
+      "lines": 89,
+      "static_statements": 29
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/data_quality.do",
+      "sha256": "bf2e4bb10c9243d1615f002913693131e86d210db123e42ce4ec9e2a32d498f8",
+      "lines": 716,
+      "static_statements": 129
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/edu_transition_matrix.do",
+      "sha256": "c4912abd69d779e8e519f7d77ab2972f51d4a74a49ecfff87e958e6a13fee7a3",
+      "lines": 189,
+      "static_statements": 42
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/gender_count.do",
+      "sha256": "b97a125ecda40f7daf7d0b7256b650290c6f570d86a8377f2530223357cd9656",
+      "lines": 133,
+      "static_statements": 35
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/geo_collapse.do",
+      "sha256": "19d5dcc8d89309d50468a6e96741e34b8f4c2bc296dc09d027a37e29b5df889c",
+      "lines": 96,
+      "static_statements": 16
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/make_work.do",
+      "sha256": "0e497a319b557f04a33372bce7e75abe2169e47fb8a97378b43fed2e5c147a89",
+      "lines": 476,
+      "static_statements": 85
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/mask_tract_mobility.do",
+      "sha256": "2395c7fd7c4ae69656c9d087f2820d0132f2c114e281dcc974ae9e2b79fcd826",
+      "lines": 99,
+      "static_statements": 25
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/masking.do",
+      "sha256": "cc5c9abe71808993b8f3ec8d9e9ae3035845db10ea170658d12a3d228d1b103d",
+      "lines": 437,
+      "static_statements": 71
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/nbhd_quality.do",
+      "sha256": "ae95363e78b25d1f6c79d69ab29c4fc30d4941798fd832acd7559b07fb4a1229",
+      "lines": 136,
+      "static_statements": 16
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/occupation.do",
+      "sha256": "07351fe2a8fa69eac121f3e7e4620f67337a3a7ba2835601fa356c9a1a9ef182",
+      "lines": 37,
+      "static_statements": 4
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/par_indv_rank.do",
+      "sha256": "d94004710adb1064b1b9435695fe0f839b44fa2aa582298e0cb50ae45a4d3976",
+      "lines": 54,
+      "static_statements": 5
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/pctile_collapse.do",
+      "sha256": "adc47fada7a638fd2ee42b76d3efd4a9c1d3d2f220e132de02b225a66245b1ad",
+      "lines": 31,
+      "static_statements": 3
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/pctile_cutoffs.do",
+      "sha256": "af33397465e78964e9ad7c76a2b70d17d016e249020cac5b72b16182fd3c049c",
+      "lines": 41,
+      "static_statements": 8
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/rank_rank.do",
+      "sha256": "01a8185bc40c3b9183035fce3cd6239b07fce8aa998ab39adf8cc0fc556085e6",
+      "lines": 21,
+      "static_statements": 2
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/robustness_par_immig.do",
+      "sha256": "7e75e46b1a298f7f9ef9404cc2b9a7c0da14db88c7d07d457d8e45f90d616c9e",
+      "lines": 380,
+      "static_statements": 116
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/scf_correction.do",
+      "sha256": "a753736732dd6c477e8c111b6c8074fde3884482852fe4bba5c68039b2986d49",
+      "lines": 194,
+      "static_statements": 66
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/sum_stats.do",
+      "sha256": "dbf9b932336e7a2cf44c7bddb787b5a28e999044094566f21bc1715e7e4382e5",
+      "lines": 163,
+      "static_statements": 33
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/tract_correlations.do",
+      "sha256": "d636b0c3df4de53e5ab5c745e61b13032f1237f41487e813c17e28df1afe30e8",
+      "lines": 532,
+      "static_statements": 124
+    },
+    {
+      "group": "race",
+      "path": "build data/national analysis/indiv/transition_matrix.do",
+      "sha256": "93409f6d64c8aa49e9f1b5407bcf670483b800dc602edf6d7a20c0c74c216ed1",
+      "lines": 81,
+      "static_statements": 15
+    },
+    {
+      "group": "race",
+      "path": "figures/create figures.do",
+      "sha256": "a92b8145acf9dde3b4c877c495e063811a11e14c7ae8d64f56013008fe86523f",
+      "lines": 96,
+      "static_statements": 0
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 1 data.do",
+      "sha256": "c6cc26f48429420dcb655a17c07a6fb40d920cdebff06b0d5c3e83c5144d21d4",
+      "lines": 26,
+      "static_statements": 6
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 1.do",
+      "sha256": "64a6325029b93fcc8121fefb019b7d68cd88ded6d22204b40f500da4e4356a51",
+      "lines": 26,
+      "static_statements": 1
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 10.do",
+      "sha256": "0dca912f6e9a15d5b8b7d4844de21fe853356c3d546b71b2f8f75b0460995974",
+      "lines": 28,
+      "static_statements": 10
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 12, 13.do",
+      "sha256": "415068d3fd369cb57f6ec9ee811058f433a40278c6d39592206ed7754ef4ecda",
+      "lines": 32,
+      "static_statements": 6
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 14, 15 data.do",
+      "sha256": "fdc7be0e9bebb65d7460eb14f6005c1f13332577c2318ff0a51fd9e3d228f022",
+      "lines": 97,
+      "static_statements": 16
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 14, 15.do",
+      "sha256": "7271c75cb9a9fbcc2c0afc079a8c58590f3f47dcbbf78cad5c91a7fe034ffc40",
+      "lines": 86,
+      "static_statements": 3
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 16 data.do",
+      "sha256": "fcc00debaa78074834c1a3fb7c825a546d1251627e9521f5c4be20922303ad3b",
+      "lines": 25,
+      "static_statements": 5
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 16.do",
+      "sha256": "6f86e5e91ea90da634356a722a1521a2820f728737c91aa340b6c1f657e85390",
+      "lines": 20,
+      "static_statements": 3
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 2 data.do",
+      "sha256": "155e2fa13d1fe0c190871fc14914904148f4d1845d3fc008bbcf001c2647766f",
+      "lines": 38,
+      "static_statements": 16
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 2.do",
+      "sha256": "55ae56c1859f7416ccc38a117e1353c9dd3172df3aea5ef742f95673d12e9017",
+      "lines": 22,
+      "static_statements": 1
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 3.do",
+      "sha256": "2302e044d628a797a30630baeb7c7af8f6e9d2111b6d78646c53d59cd364b0ba",
+      "lines": 48,
+      "static_statements": 2
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 4 data.do",
+      "sha256": "baf290909379fbcff02c66a9c94ddd0391613c848909f5855ebe002b618c4902",
+      "lines": 34,
+      "static_statements": 9
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 4.do",
+      "sha256": "529241b3c6790c5dd747d959fed488f9a5fb87040d015fc4a89f62d81cb1d4b7",
+      "lines": 56,
+      "static_statements": 1
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 6 data.do",
+      "sha256": "e17f16d43afe8fac0264849b4c11b9cd35de800baeef07ea72920cc127abfc34",
+      "lines": 76,
+      "static_statements": 11
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 6.do",
+      "sha256": "3323a75d8ec813efb27833f8d94d5463545161a8fc2f027cd706bcac7054ce5f",
+      "lines": 115,
+      "static_statements": 11
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 7 data.do",
+      "sha256": "7a45a246ba8370fd32de8d0d1474f048e97f50dc55f9168a811acf96a6305845",
+      "lines": 90,
+      "static_statements": 18
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 7.do",
+      "sha256": "43ccf15e8009a231fda96809bd6145460ca5d20a5857d39f38c941293496c21c",
+      "lines": 49,
+      "static_statements": 5
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 8.do",
+      "sha256": "0aef25b2e2b9fa0b6c03475493bab0bd7a2327a01dc61d054f29000a8375bc1f",
+      "lines": 57,
+      "static_statements": 8
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Appendix Figure 9.do",
+      "sha256": "7e203dc6b05f0316152cc395445a85fed6d6c6eec12b116d60439afba0e77a69",
+      "lines": 79,
+      "static_statements": 2
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 10A.do",
+      "sha256": "c4fdcc3ba102cc187af10ce01ac50d86230a495f1014965e3075f187484c467e",
+      "lines": 106,
+      "static_statements": 38
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 10B data.do",
+      "sha256": "e3daed1dd5b1c22ae66848047dfe81cb31c6f80df86a3e8841e8998b78b745d7",
+      "lines": 36,
+      "static_statements": 8
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 10B.do",
+      "sha256": "480bd6a51c73b73f23b824248ee6cda38b08c58ce6199918078b24e4221e8a7c",
+      "lines": 23,
+      "static_statements": 1
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 11.do",
+      "sha256": "763e8ebb4c5700a33b86cf9ae563fdd2f8877302a890ad50a94ddb8d8e19a737",
+      "lines": 119,
+      "static_statements": 48
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 12A-C data.do",
+      "sha256": "0bb40a045347c56476d6779921378607a2d178be52d7f4e32c48ebbf32da0b4b",
+      "lines": 67,
+      "static_statements": 10
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 12A-C.do",
+      "sha256": "20e1e8f6cff6d72f9066f8526da41562130aec214cd6545d42124d2e3a4bfd6b",
+      "lines": 107,
+      "static_statements": 4
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 12D data.do",
+      "sha256": "0e8aec94ec81e01932d1bdae6e70cbb6d395889eac4ffc457d1cb938a9af37bd",
+      "lines": 56,
+      "static_statements": 10
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 12D.do",
+      "sha256": "a970d3462259948c905d7ea8fb5627fc6cb701fd041674770fb8d77a21b09b84",
+      "lines": 70,
+      "static_statements": 4
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 13.do",
+      "sha256": "0499d692e7fdb829a8c878919cf9a6bc15c540e01fab74a0f0d810f6f837828b",
+      "lines": 68,
+      "static_statements": 4
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 14 data.do",
+      "sha256": "a7bb89bbd38fd17af1c4bcda072ec9fa9c098733ea5c0bd3d249d0cb7dd1c447",
+      "lines": 153,
+      "static_statements": 49
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 14.do",
+      "sha256": "c3be058a723a52b7b17e721b9673ff3cc79bf1bf20e418796c14f3b99faa7ad2",
+      "lines": 36,
+      "static_statements": 1
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 1A.do",
+      "sha256": "b7ff7d39203663db732a693189da382b0e28b45ee52e602248cde484262bfa30",
+      "lines": 93,
+      "static_statements": 16
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 1B.do",
+      "sha256": "d4cf422ebd3994b4db22c4d35fe3facd445d42fa81c3c4539f19696bd8ccde1c",
+      "lines": 95,
+      "static_statements": 22
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 2A data.do",
+      "sha256": "380479d0078d42bf163b81359be41f534ea7f3ed311f1e7287c1bdf58b64604c",
+      "lines": 69,
+      "static_statements": 18
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 2A.do",
+      "sha256": "555b4cbbf35996d9dfc97a38819d0bf5f4a6fa7a2c7d71f0b3c2f2cbabe87745",
+      "lines": 95,
+      "static_statements": 12
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 2B.do",
+      "sha256": "d2718b651a7c7c8eb7752cff2b3ebe493c46234e3710504bc6168bf2c43329c1",
+      "lines": 95,
+      "static_statements": 36
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 3.do",
+      "sha256": "3b88cb7025e37785f83c8fb87e14aa55a952582a6069cedb404e1bbb6e1fee05",
+      "lines": 86,
+      "static_statements": 2
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 4A data.do",
+      "sha256": "ff0b16f3d15874d3cbbddb406a3e37edca1b945590219fc25a30c2111503dcae",
+      "lines": 36,
+      "static_statements": 12
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 4A.do",
+      "sha256": "54d7190bc081f411292600e8b8cb9247e711153c4976528ab75ca914db90c466",
+      "lines": 49,
+      "static_statements": 5
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 4B data.do",
+      "sha256": "6b243d8b64461a6c98b40deb4c0c9e8c0444ec8e2e44ff85cdc717309740d7e9",
+      "lines": 34,
+      "static_statements": 12
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 4B.do",
+      "sha256": "04d2b12598b0e0c0a5c42a3b967c7d112b79fc3b38f5bf5b2ef94093995f09ec",
+      "lines": 49,
+      "static_statements": 5
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 5 data.do",
+      "sha256": "431ea243ca62f414fd839215ef5ab12d3f9605c15ed9628024bc78d0b37b981f",
+      "lines": 24,
+      "static_statements": 4
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 5.do",
+      "sha256": "6d4f06852ba9bfbd9eca52828aa5b24b1d39493bd0990454d7a7c1e867274904",
+      "lines": 56,
+      "static_statements": 7
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 6-7 wage work college data.do",
+      "sha256": "81fd96c1014942c0942a80403f4266ebf3a7bf04c5658e83d5d328e8faedcd04",
+      "lines": 38,
+      "static_statements": 6
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 6-7 wage work college.do",
+      "sha256": "cd009ed4e3504794aaa4316739a8557b69958f1f4f672b6fdd5bb09678d3f2b3",
+      "lines": 123,
+      "static_statements": 5
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 6-7, Appendix Figure 5 hours high school spouse rank kfr data.do",
+      "sha256": "53ee3726bf71bbb84f98a8a2df9a7eb28a3321dbb107eab728dd80f9512f9d84",
+      "lines": 36,
+      "static_statements": 6
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 6-7, Appendix Figure 5 hours high school spouse rank kfr.do",
+      "sha256": "183633f8e5bd824c99b271fc70a8584c3db0762c024c3606eb03faa80ddae6f6",
+      "lines": 145,
+      "static_statements": 6
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 7 incarceration data.do",
+      "sha256": "9c696c17d5399d4b801d52332da84822bfd6488fe652971c50fbf42973568f59",
+      "lines": 23,
+      "static_statements": 4
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 7 incarceration.do",
+      "sha256": "64ba9b6d19acaf8c79bd9792dec77bf3b99933de964791327ebccbdd4e7d2f41",
+      "lines": 89,
+      "static_statements": 5
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 8 geographic data.do",
+      "sha256": "a9de92b4cc0504715e1301435555117038f22306053e2c163c5bb5e6e78c4765",
+      "lines": 96,
+      "static_statements": 16
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 8, Appendix Figure 9 individual data.do",
+      "sha256": "c79413c4169482b89263f0ecd4ba167865362e8e3c0a9093dba41058bde42dcd",
+      "lines": 109,
+      "static_statements": 21
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 8.do",
+      "sha256": "60107803da2b93525e91d07b4a9abbf3e792eb027b6ad51c7f12c96dc49bd465",
+      "lines": 69,
+      "static_statements": 13
+    },
+    {
+      "group": "race",
+      "path": "figures/individual_figures/Figure 9, Appendix Figure 11.do",
+      "sha256": "2e0712a93b443637d861541c2c33346979deb35264e1bda432cf38c69d96d9eb",
+      "lines": 50,
+      "static_statements": 9
+    },
+    {
+      "group": "race",
+      "path": "tables/create tables.do",
+      "sha256": "1bc53c4009065745319e5e4173803efd12af6084dced47d13cd94c5de18c5695",
+      "lines": 23,
+      "static_statements": 0
+    },
+    {
+      "group": "race",
+      "path": "tables/individual online tables/Online Data Table 1.do",
+      "sha256": "5536c9eb82174735b9a85a31203677affb7717fb2b56c35ce0d05ad926a9b713",
+      "lines": 660,
+      "static_statements": 162
+    },
+    {
+      "group": "race",
+      "path": "tables/individual online tables/Online Data Table 2, 3.do",
+      "sha256": "58716a9c66492ec2f861de54453ad86bf9ba9b8cb99d42e4c06ccd1c7f01199a",
+      "lines": 20,
+      "static_statements": 4
+    },
+    {
+      "group": "race",
+      "path": "tables/individual online tables/Online Data Table 6, 7.do",
+      "sha256": "b8f060fd26e4c67838f974f6bb2ea446098935e7db14c38d76566b0e5ff45184",
+      "lines": 255,
+      "static_statements": 46
+    },
+    {
+      "group": "race",
+      "path": "tables/individual online tables/Online Data Table 8.do",
+      "sha256": "4e687550cd65cfebabcedf357698b00b7fbd1a44e925a286d377cfd0fc01a135",
+      "lines": 89,
+      "static_statements": 27
+    },
+    {
+      "group": "race",
+      "path": "tables/individual paper tables/Appendix Table 15.do",
+      "sha256": "43d124fb5940a985ec5d33127aba5ffd0c46439b1293b603141ae1cbf374eb2b",
+      "lines": 75,
+      "static_statements": 20
+    },
+    {
+      "group": "race",
+      "path": "tables/individual paper tables/Appendix Table 16.do",
+      "sha256": "3b3cb61e008556154c4364dc60e06cb8f35762060b4e1a981ac2db8f49c8a689",
+      "lines": 223,
+      "static_statements": 39
+    },
+    {
+      "group": "race",
+      "path": "tables/individual paper tables/Table 2.do",
+      "sha256": "79e8bd064b86155c16df3e9923bbfd73a43fc1c3d6d3c3b612303637a631768a",
+      "lines": 91,
+      "static_statements": 8
+    },
+    {
+      "group": "race",
+      "path": "tables/individual paper tables/Table 3, Appendix Table 14.do",
+      "sha256": "78f8e14a04407b3a2f8cef39229e6a50412d410c4180a30f1b8330a4b9f5e042",
+      "lines": 200,
+      "static_statements": 19
+    },
+    {
+      "group": "race",
+      "path": "tables/individual paper tables/table_dta_to_txt.do",
+      "sha256": "831e18c7e1929081bb69e34dfc7d2522d8f00136599954193c1b37170fcde826",
+      "lines": 25,
+      "static_statements": 2
+    },
+    {
+      "group": "health",
+      "path": "code/ado/compute_ci_percentiles.ado",
+      "sha256": "b788c7ab5cca9f5bc0cfbdad0ef019627425e2f79fccb6fd004091d3a72b2420",
+      "lines": 24,
+      "static_statements": 6
+    },
+    {
+      "group": "health",
+      "path": "code/ado/compute_racefracs.ado",
+      "sha256": "3b8a4e29a38820b2fd1e5e2b125f94b22bbc7f0ae5f00f400bc8955c79efc43a",
+      "lines": 62,
+      "static_statements": 11
+    },
+    {
+      "group": "health",
+      "path": "code/ado/compute_raceshares.ado",
+      "sha256": "474043ad79004b31debbb925aca8cac87991de9e8badfa2c00451e23b9737190",
+      "lines": 26,
+      "static_statements": 4
+    },
+    {
+      "group": "health",
+      "path": "code/ado/corr_reg.ado",
+      "sha256": "7be062048064e0beb69d42589d6008604c1ab28d66196660ef62d53376df191d",
+      "lines": 35,
+      "static_statements": 5
+    },
+    {
+      "group": "health",
+      "path": "code/ado/estimate_gompertz2.ado",
+      "sha256": "dd6f5b55c4a649154b7489afb3c6d9b1604566a4a94c54652b2ec9273738e5a8",
+      "lines": 121,
+      "static_statements": 12
+    },
+    {
+      "group": "health",
+      "path": "code/ado/fastregby.ado",
+      "sha256": "04ef1954e681ad8b62cf62a27e20df08c0c076beaa78350d8a998a69e936bd82",
+      "lines": 161,
+      "static_statements": 3
+    },
+    {
+      "group": "health",
+      "path": "code/ado/fastregby_gompMLE_julia.ado",
+      "sha256": "f64c213430be85d40322ec253ebf42815998e7ed006a3bc6917f6b6b3c2e0c57",
+      "lines": 46,
+      "static_statements": 13
+    },
+    {
+      "group": "health",
+      "path": "code/ado/gen_mortrates2.ado",
+      "sha256": "96c6eab5eb7a55d4314dfc767e3eb0a77e34d5a6b67de4b7e892e3257d714b0e",
+      "lines": 86,
+      "static_statements": 15
+    },
+    {
+      "group": "health",
+      "path": "code/ado/generate_le_with_raceadj.ado",
+      "sha256": "c874ead098377e8c0f38f0ea1b902abfa60395bffb8e157fd296f0db25dd7efd",
+      "lines": 521,
+      "static_statements": 43
+    },
+    {
+      "group": "health",
+      "path": "code/ado/mle_gomp_est.ado",
+      "sha256": "d53aeebeac035d4e0d50aeb3b5af709c7d394d8030f2695a4f85a00542a52809",
+      "lines": 28,
+      "static_statements": 2
+    },
+    {
+      "group": "health",
+      "path": "code/ado/scalarout.ado",
+      "sha256": "073d29856f0f69bb6bc53b02fbd35fd2f0d6114e58eea6801aa75482c7bc39af",
+      "lines": 20,
+      "static_statements": 2
+    },
+    {
+      "group": "health",
+      "path": "code/ado/simulated_delta.ado",
+      "sha256": "3119d8111427977e9a4f054d2adb35bbf12b28c82fc0ae6db702f89defc98b0d",
+      "lines": 26,
+      "static_statements": 7
+    },
+    {
+      "group": "health",
+      "path": "code/ado/wsample.ado",
+      "sha256": "b3b7cbf8ffba63ddeed40a5195ef738228d6a6d29ebc2507790674ba5233d291",
+      "lines": 77,
+      "static_statements": 3
+    },
+    {
+      "group": "health",
+      "path": "code/ado_maptile_geo/county1990_maptile.ado",
+      "sha256": "760ccb4de986c9ee94d05f09dd6dd7d7bb84905b6ca37490007882bbca82d917",
+      "lines": 76,
+      "static_statements": 5
+    },
+    {
+      "group": "health",
+      "path": "code/ado_maptile_geo/cz_maptile.ado",
+      "sha256": "6636ea3b3251793ec5f48feec45a40863ff27c204e9e0fb55dda7d38e9a34b7a",
+      "lines": 76,
+      "static_statements": 5
+    },
+    {
+      "group": "health",
+      "path": "code/ado_maptile_geo/state_maptile.ado",
+      "sha256": "727b4136c7e1f6b46d06f5ec6f074d4b906eb923a459b99df6b0dd1ce6dee382",
+      "lines": 66,
+      "static_statements": 5
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/_gwtmean.ado",
+      "sha256": "cc7ec296d8c61800c329a3e9983dd91db44501cdccd56983e342b30e2fe6ccd6",
+      "lines": 48,
+      "static_statements": 2
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/binscatter.ado",
+      "sha256": "22fdea36d927459d3b0a470a088479986040ed31c63fb1b7813f9227582d0496",
+      "lines": 1048,
+      "static_statements": 13
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/fastxtile.ado",
+      "sha256": "9ff703b667f66016174d64b8db8c73fbc967720a42ef30fa8627bd44678cf979",
+      "lines": 209,
+      "static_statements": 6
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/maptile.ado",
+      "sha256": "fb4ea1f8dc1222f9192c20edf201d6ebb43a96932ef9142b27d5012806a701cc",
+      "lines": 666,
+      "static_statements": 14
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/maptile_geohelp.ado",
+      "sha256": "c5995ae3c4feb2f2985905e527e67ce671bd653b56d74722a7f22569a57e3f2a",
+      "lines": 49,
+      "static_statements": 2
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/maptile_geolist.ado",
+      "sha256": "d85ab6a5f74b0c9434bf963609c3422ab9449e4249b685f1bcae92bb1b52bd2d",
+      "lines": 43,
+      "static_statements": 2
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/maptile_install.ado",
+      "sha256": "bda00fad62b7b48941c1dfee09fef3481dbe4405f6abe79d01955c81fcd3d8c2",
+      "lines": 43,
+      "static_statements": 2
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/save12.ado",
+      "sha256": "8a894bf9e7d21ace5a68c8f37855adbf56941ece6a89cc78894ccd54bc2c6841",
+      "lines": 32,
+      "static_statements": 3
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/save13.ado",
+      "sha256": "be7de95b134eefd1db9ca62bc61013dbd73b08233e7a3ad79353341417431ddf",
+      "lines": 29,
+      "static_statements": 3
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/spmap.ado",
+      "sha256": "f3fe55bad216781458fc5664146d23b300bee38562d81e5c3835697cc4685c83",
+      "lines": 1551,
+      "static_statements": 95
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/spmap_arrow.ado",
+      "sha256": "39fab33e6476d683ebedf872f400d04bf81ddc47659cb1772cf4bab25c13bdf9",
+      "lines": 555,
+      "static_statements": 11
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/spmap_color.ado",
+      "sha256": "06bcb96f3db433491c46b359ffb2defb4dd560d59e974e581407d9211dffcc6b",
+      "lines": 2474,
+      "static_statements": 4
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/spmap_diagram.ado",
+      "sha256": "033c9ea9f5b3cb4cc343829665cdb652f34d0067886731bc6f87f05c513ea99f",
+      "lines": 1116,
+      "static_statements": 90
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/spmap_examples.ado",
+      "sha256": "7a834fbb7a4fd669b5ecd8648442b2000768d4875c8af79e48a8903145ddb34f",
+      "lines": 328,
+      "static_statements": 27
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/spmap_label.ado",
+      "sha256": "fd73bd593139a12c31b0ac3e8bbab74cbc2b535c7cfb118412c93fc78a266bed",
+      "lines": 437,
+      "static_statements": 11
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/spmap_line.ado",
+      "sha256": "5a620619cded5f30cab396e5edecf04c0a2d54b80f8a6bc40e11f9aba08cad8c",
+      "lines": 410,
+      "static_statements": 9
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/spmap_point.ado",
+      "sha256": "6bd87eabe440e68f540051fc3f655264a7c09511f1e7f66168d93a102a49c084",
+      "lines": 955,
+      "static_statements": 28
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/spmap_polygon.ado",
+      "sha256": "fa42af5709a5513c1aa7d5fb8bf196120806973be6771ff3f3c02af1c9fa19cd",
+      "lines": 438,
+      "static_statements": 9
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/spmap_psl.ado",
+      "sha256": "94a8aba1f0d5f1f3f8e76386ca1979335cd4c2a8bd7aee41a59a26478b58663a",
+      "lines": 98,
+      "static_statements": 2
+    },
+    {
+      "group": "health",
+      "path": "code/ado_ssc/spmap_scalebar.ado",
+      "sha256": "85a68b0adcd82417afb7045beb9d2c34ab1a02e5333d05f07bce85efb44c7c87",
+      "lines": 285,
+      "static_statements": 2
+    },
+    {
+      "group": "health",
+      "path": "code/assign_fig_tab_numbers.do",
+      "sha256": "e5a7e312ee3fe1127e555f0fae0be079d3175d2c8da3c5b3f7ac2cc672b9f88d",
+      "lines": 379,
+      "static_statements": 3
+    },
+    {
+      "group": "health",
+      "path": "code/covariates/Health behavior maps.do",
+      "sha256": "fa4bd16efdf9d176d58bb8f690c744884cf106fb361ba4b87a55899df739f2ac",
+      "lines": 47,
+      "static_statements": 3
+    },
+    {
+      "group": "health",
+      "path": "code/covariates/clean_brfss.do",
+      "sha256": "9e8cf15f7a39227121b9aeb3a9fd2e3518dc6cf673a7113677d8eb5af01fb718",
+      "lines": 182,
+      "static_statements": 56
+    },
+    {
+      "group": "health",
+      "path": "code/covariates/clean_causeofdeath.do",
+      "sha256": "bae9206cd1846faf1aa155ac60fccfe68737feeff60c17bcbbec8044e86b564b",
+      "lines": 156,
+      "static_statements": 67
+    },
+    {
+      "group": "health",
+      "path": "code/covariates/clean_dartmouthatlas.do",
+      "sha256": "6fba5daee0dd92193733b3720d6d3c0817fa8b6cd2d5bbe4e297ee3ee631b2b6",
+      "lines": 142,
+      "static_statements": 40
+    },
+    {
+      "group": "health",
+      "path": "code/covariates/clean_educ.do",
+      "sha256": "e43a20e8fc4db198aac63f1221be91d4bec610059849e829aca80411a1f9188d",
+      "lines": 47,
+      "static_statements": 8
+    },
+    {
+      "group": "health",
+      "path": "code/covariates/clean_hospquality.do",
+      "sha256": "77aad9e352ac9870782591cd94c4815a8aca5b6e95a0ccc31c55b5d10bd9127c",
+      "lines": 108,
+      "static_statements": 26
+    },
+    {
+      "group": "health",
+      "path": "code/covariates/clean_pop_labforce_change1980to2000.do",
+      "sha256": "f1e2dc594ea18756040ea6a244835226a2c889bec238ef5165d6195dd7a9a580",
+      "lines": 99,
+      "static_statements": 37
+    },
+    {
+      "group": "health",
+      "path": "code/covariates/clean_racefractions.do",
+      "sha256": "d4cfcee076e1108f4a49ecfdd3a3a268f3994375f5dd72bce6397353bb579a6a",
+      "lines": 51,
+      "static_statements": 13
+    },
+    {
+      "group": "health",
+      "path": "code/covariates/clean_uninsurance.do",
+      "sha256": "8722a1a8fa3535a711cd51b58b27d3d1df886e0a3d592d90f8905210007963b9",
+      "lines": 61,
+      "static_statements": 15
+    },
+    {
+      "group": "health",
+      "path": "code/covariates/combine_all_covariates.do",
+      "sha256": "fd685a8b49cde671d3771f8e2f1a226137a7096fae8964d92f40ec4388b7461e",
+      "lines": 346,
+      "static_statements": 98
+    },
+    {
+      "group": "health",
+      "path": "code/covariates/cz_names.do",
+      "sha256": "98a21b2780690647698ef9988cbb8314061d4abcbf054e614400934019565557",
+      "lines": 81,
+      "static_statements": 34
+    },
+    {
+      "group": "health",
+      "path": "code/covariates/list_of_covariates.do",
+      "sha256": "8a2df5ba22206caf3a84058eeb7c69dccb02d5f225b122321cf199950810d62f",
+      "lines": 41,
+      "static_statements": 0
+    },
+    {
+      "group": "health",
+      "path": "code/create_online_tables.do",
+      "sha256": "2ef2c76dbec363d2dbed8589d2f1fbc395122c7b71d622e86ac64645b309d280",
+      "lines": 493,
+      "static_statements": 76
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/Check correlations in CZ LE trends.do",
+      "sha256": "a12575409826da68a564d0e65ca932ac1fa684a23c05d314694d5ad53e1a396b",
+      "lines": 70,
+      "static_statements": 7
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/Compute Years of Social Security Eligibility.do",
+      "sha256": "f81f1e181ff48caf705003b98b7c5a525b054d8d471dd9006ed6a816d35a972c",
+      "lines": 100,
+      "static_statements": 17
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/Estimate NCHS State LEs pooling income groups.do",
+      "sha256": "113077a66b272c955f3ecdca6c492ea70cf40e29f987b49906e9ebdf73ab6eab",
+      "lines": 75,
+      "static_statements": 8
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/Explore national trends at fixed income levels.do",
+      "sha256": "df7b334260d57b5347b4b4cb79b25b924de037443e6016999498113f1b2efd62",
+      "lines": 61,
+      "static_statements": 15
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/Generate Signal Standard Deviations.do",
+      "sha256": "df261f389c55c6a4f0b3ccfe685be59bf66999e1e645a4e7f3393d390c312048",
+      "lines": 327,
+      "static_statements": 70
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/LE ranked lists of states.do",
+      "sha256": "7547d6642d120a0187c9480484978f8669b20166a3676b250e99c2a9a7298434",
+      "lines": 90,
+      "static_statements": 15
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/List top 10 and bottom 10 CZs.do",
+      "sha256": "5c8d9642e2a7fc323932afdac413f596ca179c9ceaddce5305d5a07ff054dd74",
+      "lines": 576,
+      "static_statements": 106
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/National LE profile sensitivity checks.do",
+      "sha256": "6643af33368563e3552081c3ef8cecdca6cdaffb4d444de51f197eaf583651a6",
+      "lines": 130,
+      "static_statements": 11
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/Plot CZ LE trend scatters.do",
+      "sha256": "42c4f585a01e9d536875f042a987e3fbe6549751e0ca1a9e41895cf547f55117",
+      "lines": 243,
+      "static_statements": 4
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/Plot international comparison of LE at age 40.do",
+      "sha256": "2a120cef776b5a7f9e63c4135e8afdd5237745673ce421c9f7baf0495348fb03",
+      "lines": 73,
+      "static_statements": 9
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/Plot major city LE profiles by ventile.do",
+      "sha256": "a8b6fc875adab655c451669d048252cc872cb09b24272f9adfc066b223b2cc37",
+      "lines": 155,
+      "static_statements": 8
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/Plot national LE profiles by percentile.do",
+      "sha256": "b89c3600847abb6f47001f398a60ba8e48fdaf8fbd47eeaae182238f6a81a68f",
+      "lines": 420,
+      "static_statements": 62
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/Plot national LE trends by income.do",
+      "sha256": "4b49a8601a0636f42e6c4bc8aadc511f968238378966ac2d466caa80fe738aa9",
+      "lines": 228,
+      "static_statements": 17
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/Plot signal by local population level.do",
+      "sha256": "0e86ac58f48c91cbb5d494073e2d450f4d4986382c6c786cbd9f4b844fb612be",
+      "lines": 138,
+      "static_statements": 14
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/Sensitivity analyses of local LEs.do",
+      "sha256": "3f8d8969353dc23d81741bde84a1fb89cd16d6ea4df3eb2f4e53dbbe4fb22a33",
+      "lines": 136,
+      "static_statements": 25
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/Standard errors vs population size.do",
+      "sha256": "3551db8e26474778a39e1b1afa99d6238597df993a56fcde0cfb50b83637e30e",
+      "lines": 167,
+      "static_statements": 12
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/State Level Inequality Correlations.do",
+      "sha256": "b12e4d0f04fd2c9facaaf5dba6df4322aa829e27fc16288bb97024d5e000a89f",
+      "lines": 70,
+      "static_statements": 14
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/bootstrap_le.do",
+      "sha256": "87d5803c7528d1faab26cb14d4b409a01da05206769862f684b9e0a3fab620a1",
+      "lines": 249,
+      "static_statements": 9
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/compute_LE_trends.do",
+      "sha256": "1f8b7092737dab0138273d98f5d01d0864b5913576bf490c91a78aa8f368bc81",
+      "lines": 85,
+      "static_statements": 8
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/generate_bootstrap_confidence_estimates.do",
+      "sha256": "e6eb9baf73949ce08a5d7a4bc2029fa0c4d09c5fb013f51d9b8d1e6af23fd76f",
+      "lines": 156,
+      "static_statements": 15
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/generate_life_expectancies.do",
+      "sha256": "e5bd53666ca1848d8577653e891615ecb3db9b7388f37f69bfecc5c7cdff6815",
+      "lines": 208,
+      "static_statements": 3
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/le_correlations.do",
+      "sha256": "e573cfdb8baa63ecd9f78bc2d98d2ab430b9ccd146e7ed96945093dd62791cec",
+      "lines": 496,
+      "static_statements": 88
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/le_levels_maps.do",
+      "sha256": "be8a3ea2344651e8048ccfefa1c5c166eedc37da797e4d6d0c11e441d175206e",
+      "lines": 460,
+      "static_statements": 53
+    },
+    {
+      "group": "health",
+      "path": "code/lifeexpectancy/le_trends_maps.do",
+      "sha256": "434163353b7e908697059510a50573d09526e29aec7945d6556f8b0a05fd45db",
+      "lines": 85,
+      "static_statements": 8
+    },
+    {
+      "group": "health",
+      "path": "code/mortality/Calculate aggregate deaths.do",
+      "sha256": "e275cf352edaf7d153614a9c84ab5bcc4cdcff8ec203da87d56ded03ef356e52",
+      "lines": 56,
+      "static_statements": 5
+    },
+    {
+      "group": "health",
+      "path": "code/mortality/Construct multi-source death and population counts.do",
+      "sha256": "c9079de8479939a42006e36ee8f8e8db3cba43d253e98a91346f887c26785139",
+      "lines": 130,
+      "static_statements": 37
+    },
+    {
+      "group": "health",
+      "path": "code/mortality/Decompose mortality into medical v external.do",
+      "sha256": "0572fc4c29d3eeab25de8b3b0f056862593423117df7a49aa87292fb03f01d1a",
+      "lines": 50,
+      "static_statements": 9
+    },
+    {
+      "group": "health",
+      "path": "code/mortality/Lag invariance.do",
+      "sha256": "ee19608fe8de6f7bcfc77536f256b4b7de2c9f66d001ffbb383eb38afba7d0db",
+      "lines": 110,
+      "static_statements": 16
+    },
+    {
+      "group": "health",
+      "path": "code/mortality/Output income means by national income quantile.do",
+      "sha256": "c2c24fa1301e312bc095c74fc99d4b3748baed42cf09d78d9a699ceeb2b658ab",
+      "lines": 88,
+      "static_statements": 8
+    },
+    {
+      "group": "health",
+      "path": "code/mortality/Plot observed mortality and survival profiles.do",
+      "sha256": "4dc34c26596b3fdb23fd46f275a48816be29bcafb14b73c5f5a893065247240a",
+      "lines": 371,
+      "static_statements": 45
+    },
+    {
+      "group": "health",
+      "path": "code/mortality/Sample comparison - NCHS SSA IRS.do",
+      "sha256": "32b0d9f726bb51b05b5370ffcd47f055191359432fa67199b7021089ac91102c",
+      "lines": 157,
+      "static_statements": 21
+    },
+    {
+      "group": "health",
+      "path": "code/mortality/Summary stats on number of obs and income.do",
+      "sha256": "0fd1eaf6058bf2543e12e2ba5441b4bd0ac085ad4b99bb38e23876cee9a62839",
+      "lines": 51,
+      "static_statements": 2
+    },
+    {
+      "group": "health",
+      "path": "code/mortality/construct_cdc_mortrates.do",
+      "sha256": "2957493143963d8c9ca0c5f8ee319655ffbb8543b40248c862b06dc2b122933a",
+      "lines": 58,
+      "static_statements": 5
+    },
+    {
+      "group": "health",
+      "path": "code/mortality/convert_IRScollapses_to_mortrates.do",
+      "sha256": "77f6d7a79667250f12e95d2139402d37ba56b65995712488ea19fb8b4994ae45",
+      "lines": 523,
+      "static_statements": 142
+    },
+    {
+      "group": "health",
+      "path": "code/mortality/estimate_irs_gompertz_parameters.do",
+      "sha256": "8d1bf64549e96dc0a13823ff2abd362e7e3e48d52ac10a7565e776082a64ce9b",
+      "lines": 435,
+      "static_statements": 57
+    },
+    {
+      "group": "health",
+      "path": "code/nlms/Explore mortality profiles implied by race shifters.do",
+      "sha256": "9d652ad0850cc22f23cacaccc6094c5adb2d464105950d94b5ded9f6e71763e6",
+      "lines": 45,
+      "static_statements": 1
+    },
+    {
+      "group": "health",
+      "path": "code/nlms/nlms_analyze_raceshifters_BYincq_BYcsregion.do",
+      "sha256": "23c9917aa7d2771e497068cbf8cb11c5d9b987192eb9887e5c93b4d99aaea5ab",
+      "lines": 177,
+      "static_statements": 14
+    },
+    {
+      "group": "health",
+      "path": "code/nlms/nlms_bootstrap_shifters.do",
+      "sha256": "06a94f240faa162f7ca8f41f4f8125b1a9424604f9410e69c69557b28e9982e1",
+      "lines": 191,
+      "static_statements": 20
+    },
+    {
+      "group": "health",
+      "path": "code/nlms/nlms_createsample.do",
+      "sha256": "8d341667959d75bfaf5454e333d6998304c46efd3398f5efee31431ad2f4ebad",
+      "lines": 152,
+      "static_statements": 32
+    },
+    {
+      "group": "health",
+      "path": "code/nlms/nlms_generate_shifters.do",
+      "sha256": "bf10bb57f80c6a8ef1b949748142da47e840a40039739550be7983d5f082aa69",
+      "lines": 135,
+      "static_statements": 7
+    },
+    {
+      "group": "health",
+      "path": "code/nlms/nlms_loaddata.do",
+      "sha256": "bc1127056e6f7e1a84e98998a7ec184028123d025335382ce520b3c15d052c8f",
+      "lines": 68,
+      "static_statements": 1
+    },
+    {
+      "group": "health",
+      "path": "code/nlms/nlms_mortality_profiles_BYrace.do",
+      "sha256": "4526ff08700c5062ef3c9ee97d8055126dbdf28c47d47d4f27bb9ce19a0769c4",
+      "lines": 98,
+      "static_statements": 11
+    },
+    {
+      "group": "health",
+      "path": "code/raceshares/Explore CZ race share maps.do",
+      "sha256": "517301e42695efa86c486c926debc4bc5dc831f175e882e14ecb3187bf20b730",
+      "lines": 86,
+      "static_statements": 6
+    },
+    {
+      "group": "health",
+      "path": "code/raceshares/Explore income distribution over 16 income bins in County SF3 data.do",
+      "sha256": "c5fe3d1ed618cff47bad953c9d0e8de19105d0819fcb0df9fc75266148d05d59",
+      "lines": 68,
+      "static_statements": 13
+    },
+    {
+      "group": "health",
+      "path": "code/raceshares/SF3 incbin weights for national income quantiles.do",
+      "sha256": "4d891fb5cbcfef077274bed8725de331ca294afb014bb6e435cfbfa25106eaac",
+      "lines": 165,
+      "static_statements": 11
+    },
+    {
+      "group": "health",
+      "path": "code/raceshares/cty_cz_st_racefracBY_workingagebin_hhincquantile.do",
+      "sha256": "249de0bcfd745d03afa304a6b71e442302e6a24334f5af3e04fd97dd1daf2cd4",
+      "lines": 155,
+      "static_statements": 21
+    },
+    {
+      "group": "health",
+      "path": "code/raceshares/cty_cz_st_racepopBY_year_agebin_gnd_hhincquantile.do",
+      "sha256": "d9f6e5abe74c5843e36c9c364f77520eaceded67cfbb1f56cb9b7eb5859a929a",
+      "lines": 206,
+      "static_statements": 30
+    },
+    {
+      "group": "health",
+      "path": "code/raceshares/cty_cz_st_raceshareBY_year_agebin_gnd_hhincquantile.do",
+      "sha256": "b00fadfa626347edd90aece5c18e11c60820782a712d89827b289e39dcea6729",
+      "lines": 94,
+      "static_statements": 6
+    },
+    {
+      "group": "health",
+      "path": "code/raceshares/cty_racepopBY_workingagebin_hhincbin.do",
+      "sha256": "ef4fe6482e8569d826c70a9b5dd99ad7998943480c5b08d6554dba652ff40c26",
+      "lines": 135,
+      "static_statements": 32
+    },
+    {
+      "group": "health",
+      "path": "code/raceshares/cty_racepopBY_year_agebin_gnd.do",
+      "sha256": "95e57677419119279a4f6e18b8723c8365ec95b512c41211059988239eef92fc",
+      "lines": 134,
+      "static_statements": 23
+    },
+    {
+      "group": "health",
+      "path": "code/raceshares/national_Explore race fraction smoothing.do",
+      "sha256": "22f35d15d632d064fc0f859cecc57cfee2a85fd7497dabf6d2c7a8e3f8650a09",
+      "lines": 121,
+      "static_statements": 17
+    },
+    {
+      "group": "health",
+      "path": "code/raceshares/national_Race share extrapolation check - nonparametric age 51 test.do",
+      "sha256": "66ddedfbfec33233775b6dd5dbda13f011199ca9db6c14a76e3a8d15ab4b01df",
+      "lines": 73,
+      "static_statements": 3
+    },
+    {
+      "group": "health",
+      "path": "code/raceshares/national_racefracBY_workingage_gnd_incpctile.do",
+      "sha256": "1dff5f5d32146066b966edb08b6e01c9962a8431f01d01ccf4bb8bab9c99bbea",
+      "lines": 181,
+      "static_statements": 26
+    },
+    {
+      "group": "health",
+      "path": "code/raceshares/national_racepopBY_year_age_gnd.do",
+      "sha256": "30438f5dd3de63a908de93f03fef690e8ab38fa19172cabdd63e1c5a934efec3",
+      "lines": 165,
+      "static_statements": 21
+    },
+    {
+      "group": "health",
+      "path": "code/raceshares/national_racepopBY_year_age_gnd_incpctile.do",
+      "sha256": "58b43a9124ee3e1762d71e52cde63364b8f3f1554d191d27d4275d4297f3e01d",
+      "lines": 131,
+      "static_statements": 12
+    },
+    {
+      "group": "health",
+      "path": "code/raceshares/national_raceshareBY_gnd.do",
+      "sha256": "bfdbbff4455a672d839628b054cb040942612f0d005457e2d68684bb483b15e6",
+      "lines": 25,
+      "static_statements": 1
+    },
+    {
+      "group": "health",
+      "path": "code/raceshares/national_raceshareBY_year_age_gnd_incpctile.do",
+      "sha256": "7036c3b02260b4bf6cc770014607b8357efe54bac4ed7f9961dbf1b5268ac638",
+      "lines": 122,
+      "static_statements": 12
+    },
+    {
+      "group": "health",
+      "path": "code/set_bootstrap.do",
+      "sha256": "db77c9a4508197fc2d84cbb590ed5afbcebe6f6c8e3ae92d8593cf4607cb48f3",
+      "lines": 2,
+      "static_statements": 0
+    },
+    {
+      "group": "health",
+      "path": "code/set_environment.do",
+      "sha256": "91d0a0060ed86e99ffda2e21151c4c49d302899bc2e26ccce181f2ec80c91c86",
+      "lines": 15,
+      "static_statements": 2
+    },
+    {
+      "group": "health",
+      "path": "code/tests/Check completeness of mortality data.do",
+      "sha256": "aacd29706623a3208b79aa451edeb269f08efbfeb6110bf85b4edc6fc5593f63",
+      "lines": 116,
+      "static_statements": 18
+    },
+    {
+      "group": "health",
+      "path": "code/tests/Explore runtimes for estimating race shifters.do",
+      "sha256": "0bf8a42f2aa5d31a299ffea1e9559d0e100f2adda5e3e729a0a724fb8de73d13",
+      "lines": 67,
+      "static_statements": 1
+    },
+    {
+      "group": "health",
+      "path": "code/tests/Simulate various methods of deriving LE from Gompertz parameters.do",
+      "sha256": "87b4eee4752b8aac0d5b433ba3f996cf65555f7350f99b9b2abd3e13e58ee8d9",
+      "lines": 88,
+      "static_statements": 22
+    },
+    {
+      "group": "health",
+      "path": "code/tests/Test Julia Gompertz matches Stata Gompertz.do",
+      "sha256": "4ef964005544521b5d653097639e5094e6ec75d1af909c8d8b65472bfa68310d",
+      "lines": 93,
+      "static_statements": 12
+    },
+    {
+      "group": "health",
+      "path": "code/tests/Test gen_mortrates.do",
+      "sha256": "9d36ed5e19d9c89b8b8e2ebb4e0b1cb3be93fcd0d20475c657f925ff6b463dd1",
+      "lines": 168,
+      "static_statements": 28
+    },
+    {
+      "group": "health",
+      "path": "mortality.do",
+      "sha256": "6f78e1f85bf6c9f2de13dc71dff5f086a9e5fe604e30d5400d480176ceeb93ba",
+      "lines": 113,
+      "static_statements": 0
+    },
+    {
+      "group": "health",
+      "path": "mortality_datagen.do",
+      "sha256": "eab15e64d49c1f3fb2841a6c05b37c60c12cf27fe9764e8aea49c353e69c6e42",
+      "lines": 104,
+      "static_statements": 0
+    },
+    {
+      "group": "health",
+      "path": "mortality_init.do",
+      "sha256": "6ba17e17c2d21e8de479459473bd346d08f95523f173c6d24b0c7643d216433d",
+      "lines": 29,
+      "static_statements": 0
+    },
+    {
+      "group": "health",
+      "path": "mortality_tests.do",
+      "sha256": "95a2ecc3de8dcfbc4fe0e51ecc60f187108d755fb2a70c42fb997609a99c69b5",
+      "lines": 22,
+      "static_statements": 0
+    }
+  ],
+  "datasets": {
+    "inventors_college": {
+      "status": "construction_and_release_export",
+      "notes": "Internal raw table_4 is explicitly formatted and exported as released table_3.csv; do not bind raw table numbers by filename alone. Restricted upstream data not reproduced.",
+      "excerpts": [
+        {
+          "source_path": "code_and_data/code/Code for Online Tables/format_online_tables_v3.do",
+          "line_start": 223,
+          "line_end": 267,
+          "source_text": "* Table 3 - Patent Rates by College\n*-------------------------------------------------------------------------------\n\nuse \"${online_tables}/raw/table_4.dta\", clear\nsort super_opeid\nrename count_par_q* count_pq*\nrename share_inventor_q* inventor_pq*\nrename share_* *\nrename lifetime* total*\ndrop top5cita\nlab var instnm \"Name of institution / Super-OPEID cluster\"\nreplace instnm = \"Ohio State University \" if super_opeid == 3090\nlab var total_patents \"Total number of patents granted to students\"\nlab var total_cites \"Total number of patent citations obtained by students\"\nlab var top5cit \"Share of individuals with citations in top 5% of their birth cohort\"\n\n* Drop colleges from the Everest college system (institutions all over the US)\ndrop if super_opeid == 6 \ndrop if instnm == \"\"\n\n* Round lifetime citations and patents granted\nreplace total_patents = round(total_patents)\nreplace total_cites   = round(total_cites)\n\n* I. Generate counts\nforvalues i=1/5 {\n\tgen num_inv_`i'    = round(count_pq`i' * inventor_pq`i')\n\tgen num_noninv_`i' = round(count_pq`i' * (1-inventor_pq`i'))\n}\negen tot_count = rowtotal(num_*)\negen tot_inventor = rowtotal(num_inv*)\ndrop if tot_inventor < 10\n\n*Construct Joint and Marginal Probabilities\nreplace count = tot_count\nreplace inventor = tot_inventor / count\nforvalues i=1/5 { \n\treplace count_pq`i' = num_noninv_`i' + num_inv_`i'\n\treplace inventor_pq`i' = num_inv_`i' / count_pq`i'\n}\n* Drop variables\ndrop num* tot_* \t\t\ncompress\nsave \"${online_tables}/table_3.dta\", replace\noutsheet using \"${online_tables}/table_3.csv\", comma replace",
+          "file_sha256": "620b5a0e3a6a01608615c05248cb12d296e0ad5a44c0a89eae49247a603d8a40",
+          "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/11/patents_paper_code_and_data.zip",
+          "role": "construction_or_release_formatting",
+          "executed": false,
+          "evidence_id": "S001",
+          "exact_schema_tokens": [
+            "count",
+            "instnm",
+            "inventor",
+            "super_opeid",
+            "top5cit",
+            "total_cites",
+            "total_patents"
+          ],
+          "unresolved_macros": [
+            "${online_tables}",
+            "`i'"
+          ]
+        },
+        {
+          "source_path": "code_and_data/code/Code for Online Tables/make_online_table_4.do",
+          "line_start": 54,
+          "line_end": 82,
+          "source_text": "\nuse * if super_opeid>0 using \"${int_data}/table4_input\", clear\ncollapse (count) count=tin kid_q* ///\n\t\t (sum) inventor* lifetime_patents lifetime_cites top5cit top5cita ///\n\t, by(super_opeid)\nrename kid_q* count_par_q*\n\n* Restrict to schools with at least 10 inventors and save\nkeep if inventor>=10\n\n* Generate share outcomes\ngen share_inventor = inventor / count\nforval i=1/5 {\n\tgen share_inventor_q`i' = inventor_q`i' / count_par_q`i'\n}\ngen share_top5cit  = top5cit/count\ngen share_top5cita = top5cita/count\n\n* Merge on college characteristics and format them\nmerge 1:1 super_opeid using \"${int_data}/college_covariates_grouped.dta\", keep(3) nogen\ndrop group_id group_name group_size opeid college_tier instnm opeid usn_bin enrollment exact_match\nrename mn_earn_wne_* mnew_*\nrename notfirstgen_rpy_3yr_rt_supp not1stgen_rpy_3y_rt_supp\nqui sum super_opeid if ~mi(count)\nlocal num_schools = r(N)\n\nsum if ~mi(count) \n\n* Generate arbitrary grouping",
+          "file_sha256": "0640c5dd2d04d0a3fd5a7985f2e0ed18258a6ebf36910b4f27b6be34f351775f",
+          "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/11/patents_paper_code_and_data.zip",
+          "role": "construction_or_release_formatting",
+          "executed": false,
+          "evidence_id": "S002",
+          "exact_schema_tokens": [
+            "count",
+            "instnm",
+            "inventor",
+            "super_opeid",
+            "top5cit"
+          ],
+          "unresolved_macros": [
+            "${int_data}",
+            "`i'"
+          ]
+        }
+      ]
+    },
+    "inventors_childhood_cz": {
+      "status": "construction_and_release_export",
+      "notes": "Explicit table_1a.csv export plus named cleaning helper; macros and restricted microdata remain unresolved.",
+      "excerpts": [
+        {
+          "source_path": "code_and_data/code/Code for Online Tables/format_online_tables_v3.do",
+          "line_start": 16,
+          "line_end": 117,
+          "source_text": "*-------------------------------------------------------------------------------\n\n* Convenient macro for cleaning table 1a and 1b\ncap program drop cleantab1\nprogram define cleantab1\n\tdrop *top5cita*\n\trename (state_id stateabbrv) (par_state par_stateabbrv)\n\tforvalues q = 1/5{\n\t\t\trename kid_count_q_`q' kid_count_pq_`q'\n\t}\t\n\tforeach stub in inventor top5cit {\n\t\tforvalues q = 1/5{\n\t\t\trename `stub'_q_`q' `stub'_pq_`q'\n\t\t}\n\t\tforvalues i = 1/7 {\n\t\tforvalues q = 1/5 {\n\t\t\trename `stub'_cat_`i'_q_`q' `stub'_cat_`i'_pq_`q'\n\t\t}\n\t\t}\n\t}\n\tlab var par_state\t\t\t\"Childhood state FIPS code\"\n\tlab var par_stateabbrv\t\t\"State abbreviation\"\n\tlab var kid_count \t  \t\t\"Number of children\" \n\tlab var kid_count_g_f \t\t\"Number of female children\" \n\tlab var kid_count_g_m \t\t\"Number of male children\" \n\tforvalues q = 1/5{\n\t\tlab var kid_count_pq_`q' \"Number of children with parents in Q`q'\" \n\t}\n\tforeach stub in inventor top5cit {\n\t\tif \"`stub'\" == \"inventor\"   local outcome \"who become inventors\"\n\t\tif \"`stub'\" == \"top5cit\"    local outcome \"with total citations in top 5%\"\n\t\tlab var `stub' \t   \t\t\"Share of children `outcome'\"\n\t\tlab var `stub'_g_m \t\t\"Share of males `outcome'\"\n\t\tlab var `stub'_g_f \t\t\"Share of females `outcome'\"\n\t\tforvalues q = 1/5{\n\t\t\tlab var inventor_pq_`q' \"Share of children who invent among those with parents in Q`q'\"\n\t\t\tlab var top5cit_pq_`q'  \"Share of children with citations in top 5% given parents in Q`q'\"\n\t\t}\n\t\tforvalues i = 1/7 {\n\t\t\tif `i' == 1 local cat \"chemical\"\n\t\t\tif `i' == 2 local cat \"computers and communications\"\n\t\t\tif `i' == 3 local cat \"drugs and medical\"\n\t\t\tif `i' == 4 local cat \"electrical and electronic\"\n\t\t\tif `i' == 5 local cat \"mechanical\"\n\t\t\tif `i' == 6 local cat \"others\"\n\t\t\tif `i' == 7 local cat \"design and plant\"\n\t\t\tif \"`stub'\" == \"inventor\" local outcome \"\"\n\t\t\tif \"`stub'\" == \"top5cit\"  local outcome \" and have citations in top 5%\"\n\t\t\tforeach gender in \"\" \"_g_m\" \"_g_f\"{\n\t\t\t\tlocal sample \"\"\n\t\t\t\tif \"`gender'\" == \"_g_m\" local sample \" of males\"\n\t\t\t\tif \"`gender'\" == \"_g_f\" local sample \" of females\"\n\t\t\t\tlab var inventor_cat_`i'`gender' \"Share`sample' who patent in category `i' (`cat')\"\n\t\t\t\tlab var top5cit_cat_`i'`gender'\t \"Share`sample' who patent in category `i' and have total citations in top 5%\"\t\n\t\t\t\tforvalues q = 1/5 {\n\t\t\t\t\tlab var `stub'_cat_`i'_pq_`q' ///\n\t\t\t\t\t\"Share who patent in cat `i'`outcome' given parents in Q`q' \"\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\t\n\t* Mask vars at 250\n\tforeach v of varlist inventor-top5cit_cat_7_pq_5 kid_count {\n\t\tqui replace `v'=. if kid_count<250 | mi(kid_count)\n\t}\n\t* mask quintile-specific vars at 250\n\tforval i=1/5 {\n\t\tforeach v of varlist *_pq_`i' {\n\t\t\treplace `v'=. if kid_count_pq_`i'<250 | mi(kid_count_pq_`i')\n\t\t}\n\t\treplace kid_count_pq_`i'=. if kid_count_pq_`i'<250\n\t}\t\n\t* mask gender-specific vars at 250\n\tforeach g in m f {\n\t\trename kid_count_g_`g' temp\n\t\tforeach v of varlist *_g_`g' {\n\t\t\treplace `v'=. if temp<250 | mi(temp)\n\t\t}\n\t\trename temp kid_count_g_`g'\n\t\treplace kid_count_g_`g'=. if kid_count_g_`g'<250\n\t}\nend\t\n\n* Table 1a\nuse \"${online_tables}/raw/table_1a.dta\", clear\nrename par_cz cz\nmerge 1:1 cz using \"${online_tables}/cw/cz_czname.dta\", nogen\nrename (cz czname) (par_cz par_czname)\nlab var par_cz\t\t\t\"Childhood CZ\"\nlab var par_czname\t\t\"Childhood CZ name\"\t\ncleantab1\norder par_cz par_czname par_state par_stateabbrv\ndrop if par_cz == .\ncompress\nsave \"${online_tables}/table_1a.dta\", replace\noutsheet using \"${online_tables}/table_1a.csv\", comma replace\n\n* Table 1b\nuse \"${online_tables}/raw/table_1b.dta\", clear\nrename par_st stateabbrv\nmerge 1:1 stateabbrv using \"${online_tables}/cw/statename.dta\", nogen keep(3)",
+          "file_sha256": "620b5a0e3a6a01608615c05248cb12d296e0ad5a44c0a89eae49247a603d8a40",
+          "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/11/patents_paper_code_and_data.zip",
+          "role": "construction_or_release_formatting",
+          "executed": false,
+          "evidence_id": "S001",
+          "exact_schema_tokens": [
+            "inventor",
+            "kid_count",
+            "kid_count_g_f",
+            "kid_count_g_m",
+            "par_cz",
+            "par_czname",
+            "par_state",
+            "par_stateabbrv",
+            "top5cit",
+            "top5cit_cat_7_pq_5"
+          ],
+          "unresolved_macros": [
+            "${online_tables}",
+            "`cat'",
+            "`g'",
+            "`gender'",
+            "`i'",
+            "`outcome'",
+            "`q'",
+            "`sample'",
+            "`stub'",
+            "`v'"
+          ]
+        },
+        {
+          "source_path": "code_and_data/code/Code for Online Tables/make_online_table_1.do",
+          "line_start": 24,
+          "line_end": 105,
+          "source_text": "\n* Define lifetime_cites and lifetime_cites_adj manually\n* Need to do this because lifetime_cites_adj doesnt exist\n* Note that lifetime_cites defined this way lines up with inv_precollapse, as expected\negen lcit \t  = sum(fcit), by(kid_tin)\negen lcit_adj = sum(fcit_adj), by(kid_tin)\n\n* Define ranks for lifetime_cites and lifetime_cits_adj by cohort\npreserve\n\tkeep if inventor==1\n\tkeep cohort kid_tin lcit lcit_adj\n\tforeach v of varlist lcit lcit_adj {\n\t\tegen rank_`v' = rank(`v'), by(cohort)\n\t\tforvalues i=1980/1984 {\n\t\t\tqui sum rank_`v' if cohort == `i'\n\t\t\tif \"`r(max)'\"!=\"\" {\n\t\t\t\tqui replace rank_`v' = rank_`v' / `r(max)' if cohort == `i'\n\t\t\t}\n\t\t}\n\t}\n\tkeep kid_tin rank*\n\ttempfile inventor_ranks\n\tsave `inventor_ranks'\nrestore\n\n* Merge on inventor ranks and define top 5% citation indicators\nmerge 1:1 kid_tin using `inventor_ranks', keepusing(rank_*) keep(1 3) nogen\ngen top5cit  = 1 if (rank_lcit > 0.95 & ~mi(rank_lcit))\ngen top5cita = 1 if (rank_lcit_adj > 0.95 & ~mi(rank_lcit_adj))\nrename par_cz_1996 par_cz\nreplace inventor=. if inventor==0\nforvalues i = 1/7 {\n\tgen cat_prim_kid_`i' = 1 if cat_prim_kid == `i' \n\tgen top5cit_cat_`i' = 1 if cat_prim_kid == `i' & top5cit ==1\n\tgen top5cita_cat_`i' = 1 if cat_prim_kid == `i' & top5cita ==1\n}\n\n* Save prepped microdata for table 1\nsave \"${int_data}/table1_input\", replace\n\n*--------------------------------------------------------------------------------\n* 2. Loop over CZ and state geographies, collapse counts by geo\n*--------------------------------------------------------------------------------\n\nforeach geo in cz st {\n\n\t* Load input data\n\tuse \"${int_data}/table1_input\", clear\n\t\n\t* Counts, pooled gender and income\n\tpreserve\n\t\tcollapse ///\n\t\t\t(count) kid_count=kid_tin inventor top5cit top5cita ///\n\t\t\t\t\tinventor_cat_1=cat_prim_kid_1 inventor_cat_2=cat_prim_kid_2 inventor_cat_3=cat_prim_kid_3 ///\n\t\t\t\t\tinventor_cat_4=cat_prim_kid_4 inventor_cat_5=cat_prim_kid_5 inventor_cat_6=cat_prim_kid_6 ///\n\t\t\t\t\tinventor_cat_7=cat_prim_kid_7 ///\n\t\t\t\t\ttop5cit_cat_1 top5cit_cat_2 top5cit_cat_3 top5cit_cat_4 top5cit_cat_5 top5cit_cat_6 top5cit_cat_7 ///\n\t\t\t\t\ttop5cita_cat_1 top5cita_cat_2 top5cita_cat_3 top5cita_cat_4 top5cita_cat_5 top5cita_cat_6 top5cita_cat_7 ///\n\t\t\t, by(par_`geo')\n\t\tlocal count inventor top5cit top5cita inventor_cat_1 inventor_cat_2 inventor_cat_3 inventor_cat_4 inventor_cat_5 ///\n\t\t\tinventor_cat_6 inventor_cat_7 top5cit_cat_1 top5cit_cat_2 top5cit_cat_3 top5cit_cat_4 top5cit_cat_5 ///\n\t\t\ttop5cit_cat_6 top5cit_cat_7 top5cita_cat_1 top5cita_cat_2 top5cita_cat_3 top5cita_cat_4 ///\n\t\t\ttop5cita_cat_5 top5cita_cat_6 top5cita_cat_7\n\t\n\t\tforeach i of local count {\n\t\t\treplace `i' = `i'/kid_count\n\t\t}\n\t\ttempfile kid_count_`geo'_total\n\t\tsave `kid_count_`geo'_total', replace\n\trestore\n\t\n\t* Counts, by gender\n\treplace kid_gnd=\"m\" if kid_gnd==\"M\"\n\treplace kid_gnd=\"f\" if kid_gnd==\"F\"\n\tforeach gnd in m f {\n\t\tpreserve\n\t\t\tkeep if kid_gnd==\"`gnd'\"\n\t\t\tcollapse ///\n\t\t\t\t(count) kid_count=kid_tin inventor top5cit top5cita ///\n\t\t\t\t\tinventor_cat_1=cat_prim_kid_1 inventor_cat_2=cat_prim_kid_2 inventor_cat_3=cat_prim_kid_3 ///\n\t\t\t\t\tinventor_cat_4=cat_prim_kid_4 inventor_cat_5=cat_prim_kid_5 inventor_cat_6=cat_prim_kid_6 ///\n\t\t\t\t\tinventor_cat_7=cat_prim_kid_7 ///",
+          "file_sha256": "3b392970f806b2245fe1193fab556c06bd0817a7f0b16a91328a90d3d25a5cf8",
+          "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/11/patents_paper_code_and_data.zip",
+          "role": "construction_or_release_formatting",
+          "executed": false,
+          "evidence_id": "S002",
+          "exact_schema_tokens": [
+            "inventor",
+            "inventor_cat_1",
+            "inventor_cat_2",
+            "inventor_cat_3",
+            "inventor_cat_4",
+            "inventor_cat_5",
+            "inventor_cat_6",
+            "inventor_cat_7",
+            "kid_count",
+            "par_cz",
+            "top5cit",
+            "top5cit_cat_1",
+            "top5cit_cat_2",
+            "top5cit_cat_3",
+            "top5cit_cat_4",
+            "top5cit_cat_5",
+            "top5cit_cat_6",
+            "top5cit_cat_7"
+          ],
+          "unresolved_macros": [
+            "${int_data}",
+            "`geo'",
+            "`gnd'",
+            "`i'",
+            "`inventor_ranks'",
+            "`kid_count_`geo'",
+            "`r(max)'",
+            "`v'"
+          ]
+        }
+      ]
+    },
+    "race_national_statistics": {
+      "status": "release_assembly_with_filename_difference",
+      "notes": "Source header explicitly names National Statistics by Parent Income Percentile, Gender and Race; output is pctile_clps_complete.csv rather than released table_1.csv. Semantic/schema-family link, not byte-for-byte lineage reproduction.",
+      "excerpts": [
+        {
+          "source_path": "tables/individual online tables/Online Data Table 1.do",
+          "line_start": 1,
+          "line_end": 44,
+          "source_text": "/*\n\nThis .do file creates Online Data Table 1: National Statistics by Parent Income \nPercentile, Gender and Race. \n\n*/\n\n\n* ----------------------------\n* SET-UP \n* ----------------------------\n* local races and local to label all races \nlocal races asian black hisp aian white \nlocal races_label Asian Black Hispanic \"American Indian&Alaska Natives\" White \n\n* local genders and local to label all genders \nlocal genders male female\nlocal genders_label Males Females\n\n* ----------------------------\n* PREP DATA \n* ----------------------------\n* kfr rank rank\nuse \"${final}/bin_kfr_par_rank\", clear\n\nforeach var of varlist kfr* {\n\trename `var' `var'_pooled\n}\n\nrenvars _all, subst(native_american aian)\nrenvars _all, subst(hispanic hisp)\n\nlabel var par_pctile \"Parent Household Income Rank\"\n\nlocal i=1 \nforeach race in `races' {\n\tcap confirm var kfr_`race'_pooled \n\tif !_rc {\n\t\tlocal label : word `i' of `races_label'\n\t\tlabel var kfr_`race'_pooled \"`label': Household Income Rank\" \n\t\t}\n\tlocal ++i\n\t}\n",
+          "file_sha256": "5536c9eb82174735b9a85a31203677affb7717fb2b56c35ce0d05ad926a9b713",
+          "source_url": "https://github.com/OpportunityInsights/race-and-economic-opportunity/blob/12423add9e45c8683b49f81b5d10fb40fda95ac3/tables/individual online tables/Online Data Table 1.do",
+          "role": "construction_or_release_assembly",
+          "executed": false,
+          "evidence_id": "S001",
+          "exact_schema_tokens": [
+            "par_pctile"
+          ],
+          "unresolved_macros": [
+            "${final}",
+            "`i'",
+            "`label'",
+            "`race'",
+            "`races'",
+            "`races_label'",
+            "`var'"
+          ]
+        },
+        {
+          "source_path": "tables/individual online tables/Online Data Table 1.do",
+          "line_start": 548,
+          "line_end": 625,
+          "source_text": "gen kid_lab = \"xx\"\nreplace kid_lab = \"_white\" if kid_race == 1\nreplace kid_lab = \"_black\" if kid_race == 2\nreplace kid_lab = \"_asian\" if kid_race == 3\nreplace kid_lab = \"_hisp\" if kid_race == 4\nreplace kid_lab = \"_aian\" if kid_race == 5\ndrop kid_race\nreshape wide count, i(gender) j(kid_lab) string\ngen sample = 1\nreshape wide count*, i(sample) j(gender) string\t\ndrop sample\nrename *xx* **\nforeach var of varlist *{\n\tcount if !mi(`var')\n\tif `r(N)' == 0 drop `var'\n}\nexpand 100\ngen par_pctile = _n\ntempfile countsprep\nsave `countsprep'\n\n\nuse \"${final}/density_byrace\", clear\nren density_natam density_aian\ngen density_pooled = 0.01\nmerge 1:1 par_pctile using `countsprep', nogen\nqui: replace count_pooled = count_pooled * 0.01\nlabel var count_pooled \"Number of Children\"\n\nlocal i=1 \nforeach race in `races' {\n\tlocal label : word `i' of `races_label'\n\tqui: replace count_`race'_pooled = count_`race'_pooled*density_`race' \n\tlabel var count_`race'_pooled \"Number of `label' Children\" \n\tlocal ++i\n}\ndrop density* *_male *_female\ntempfile counts\nsave `counts'\n\n* density of parent income by race\nuse \"${data}/density_byrace\", clear\nren density_natam density_aian\n\nlocal i=1 \nforeach race in `races' {\n\tcap confirm var density_`race'\n\tif !_rc {\n\t\tqui: replace density_`race' = density_`race' * 100\n\t\tlocal label : word `i' of `races_label'\n\t\tlabel var density_`race' \"`label': Percentage of Parents in a Given Inc. Percentile\" \n\t\t}\n\t\trename density_`race' density_`race'_pooled\n\tlocal ++i\n\t}\n\ntempfile density\nsave `density'\n\n* ----------------------------\n* MERGE \n* ----------------------------\n\n* local prepared files\nlocal files kfr_native_par_rank kfr_gender kfr_pooled ///\n\tkid_hours_gender kid_married kid_no_hs kid_college kid_pos_hours /// \n\tkid_wage_rank kir_1par kir_2par kir_par_nohome ///\n\tkir_pooled kir_male kir_female spouse_rank kid_jail_male kid_jail_female ///\n\tcounts density\n\nuse `kfr_par_rank', clear\n\nforeach f of local files {\n\tmerge 1:1 par_pctile using ``f'', nogen\n}\n\n* ----------------------------\n* FORMAT ",
+          "file_sha256": "5536c9eb82174735b9a85a31203677affb7717fb2b56c35ce0d05ad926a9b713",
+          "source_url": "https://github.com/OpportunityInsights/race-and-economic-opportunity/blob/12423add9e45c8683b49f81b5d10fb40fda95ac3/tables/individual online tables/Online Data Table 1.do",
+          "role": "construction_or_release_assembly",
+          "executed": false,
+          "evidence_id": "S002",
+          "exact_schema_tokens": [
+            "count_pooled",
+            "kfr_pooled",
+            "par_pctile"
+          ],
+          "unresolved_macros": [
+            "${data}",
+            "${final}",
+            "``f'",
+            "`counts'",
+            "`countsprep'",
+            "`density'",
+            "`i'",
+            "`kfr_par_rank'",
+            "`label'",
+            "`r(N)'",
+            "`race'",
+            "`races'",
+            "`races_label'",
+            "`var'"
+          ]
+        },
+        {
+          "source_path": "tables/individual online tables/Online Data Table 1.do",
+          "line_start": 628,
+          "line_end": 660,
+          "source_text": "* tostring vars to avoid weird rounding things and save (+export csv)\nqui: ds par_pctile count*, not\nforeach var in `r(varlist)' {\n\tformat `var' %4.2f\n\ttostring `var', replace force\n\treplace `var' =substr(`var', 1, 5) \n}\n\n* counts - rounded to nearest 100 \nforeach var of varlist count*{\n\treplace `var' = round(`var',100)\n\ttostring `var', replace force\n}\n\t\ndestring *, replace \n\n* Order variables\nds count* par_pctile* density*, not\norder `r(varlist)', alphabetic \norder kir_*par*, after(kir_white_pooled) alphabetic\norder kfr_*, alphabetic\norder density*, alphabetic \norder count*, alphabetic \norder count_pooled\norder par_pctile\norder kir_black* kir_white*, after(kid_wage_rank_white_male)\n\n* ----------------------------\n* EXPORT \n* ----------------------------\t\ncompress\nsave \"${online_data_tables}/pctile_clps_complete\", replace\t\nexport delimited \"${online_data_tables}/pctile_clps_complete.csv\", replace",
+          "file_sha256": "5536c9eb82174735b9a85a31203677affb7717fb2b56c35ce0d05ad926a9b713",
+          "source_url": "https://github.com/OpportunityInsights/race-and-economic-opportunity/blob/12423add9e45c8683b49f81b5d10fb40fda95ac3/tables/individual online tables/Online Data Table 1.do",
+          "role": "construction_or_release_assembly",
+          "executed": false,
+          "evidence_id": "S003",
+          "exact_schema_tokens": [
+            "count_pooled",
+            "kid_wage_rank_white_male",
+            "kir_white_pooled",
+            "par_pctile"
+          ],
+          "unresolved_macros": [
+            "${online_data_tables}",
+            "`r(varlist)'",
+            "`var'"
+          ]
+        }
+      ]
+    },
+    "race_cz_income": {
+      "status": "construction_with_filename_difference",
+      "notes": "Explicit online CZ collapse, matching field families and definitions; output cz_collapse.csv rather than released table_4.csv. Private inputs and macros unresolved; no identity claim for recomputed output.",
+      "excerpts": [
+        {
+          "source_path": "build data/national analysis/indiv/cz_collapse.do",
+          "line_start": 1,
+          "line_end": 154,
+          "source_text": "/*\n\nThis .do file creates a CZ-level collapse of certain variables. \nAlthough the CZ collapse is used as one of the online data tables, \nwe make it with the build data because it is used to create various other \nfigures and tables. \n\n*/\n\n* -------------------------------------------------------------\n* Construct population counts by CZ  \n* -------------------------------------------------------------\nimport delimited \"${ext}/county_pop_by_race_gender2000.csv\", clear\negen cz_pop_white2000 = rowtotal(fuq001-fuq206)\negen cz_pop_black2000 = rowtotal(fuq207-fuq412)\negen cz_pop_hisp2000 = rowtotal(fm3001-fm3046)\ndrop state county\ngen cty = string(statea,\"%02.0f\") + string(countya,\"%03.0f\")\nkeep cty cz_pop*\ndestring cty, replace\nmerge m:1 cty using \"${ext}/cty_cz_cw.dta\", keep(3) nogen\ncollapse (rawsum) cz_pop*, by(cz)\nlab var cz_pop_white2000 \"CZ Population - White (2000)\"\nlab var cz_pop_black2000 \"CZ Population - Black (2000)\"\nlab var cz_pop_hisp2000  \"CZ Population - Hispanic (2000)\"\ntempfile counts\nsave `counts'\n\n* -------------------------------------------------------------\n* Load 100 bin min and max values for CZ map  \n* -------------------------------------------------------------\nuse \"${final}/map_cz_bin_min_max\", clear\n\n* list covariates to use\nlocal list kir_p25_black_F kir_p75_black_F kir_p25_hispanic_F kir_p75_hispanic_F ///\n\t\t\tkir_p25_white_F kir_p75_white_F kir_p25_black_M kir_p75_black_M ///\n\t\t\tkir_p25_hispanic_M kir_p75_hispanic_M kir_p25_white_M kir_p75_white_M ///\n\t\t\tkfr_p25_black_P kfr_p25_pooled_P kfr_p25_white_P\n\n* save the mean of the min and max bins\nforeach var of local list {\n\tegen mean_`var' = rowmean(min_`var' max_`var')\n\t\n}\ndrop min* max*\ntempfile mean\nsave `mean'\n\n* load CZ's matched to 100 bins\nuse \"${final}/map_cz_estimate\", clear\n\n* merge bins to mean bin values\nforeach var of local list {\n\trename bin_`var' bin\n\tmerge m:1 bin using `mean', nogen keepusing(mean_`var') \n\trename bin bin_`var'\n}\ndrop bin*\nrenvars mean_*, presub(mean_ )\n\n* rename variables\nforeach p in 25 75{\n\trenvars *p`p'*, postfix(_p`p')\n\trenvars *p`p'*, subst(\"_p`p'_\" \"_\")\n}\n\nrenvars *F*, subst(\"F\" \"female\")\nrenvars *M*, subst(\"M\" \"male\")\nrenvars *P*, subst(\"P\" \"pooled\")\n\nrenvars *hisp*, subst(\"hispanic\" \"hisp\")\nrenvars *pooled_pooled*, subst(\"pooled_pooled\" \"pooled\")\n\n* label variables\nlabel var kfr_pooled_p25 ///\n\t\"Kid Household Income Rank for Children with Parents at 25th Pct\"\n\n* loop through variables\nforeach kr in kir kfr{\nforeach p in 25 75{\nforeach race in white black hisp {\nforeach gender in male female pooled {\n\n\t* set string variables for different subgroups\n\tif \"`kr'\" == \"kir\" local kr_lab \"Kid Individual Income Rank\"\n\tif \"`kr'\" == \"kfr\" local kr_lab \"Kid Household Income Rank\"\n\tif \"`race'\" == \"white\" local race_lab \"White\"\n\tif \"`race'\" == \"black\" local race_lab \"Black\"\n\tif \"`race'\" == \"hisp\" local race_lab \"Hispanic\"\n\tif \"`gender'\" == \"male\" local gender_lab \"Males\"\n\tif \"`gender'\" == \"female\" local gender_lab \"Females\"\n\tif \"`gender'\" == \"pooled\" local gender_lab \"Children\"\n\n\t* confirm variable exists\n\tcap confirm var `kr'_`race'_`gender'_p`p'\n\tif !_rc{\n\t\n\t* label it if it exists\n\tlabel var `kr'_`race'_`gender'_p`p' ///\n\t\"`kr_lab' for `race_lab' `gender_lab' with Parents at the `p'th Pct\"\n\t\n\t}\n}\n}\n}\n}\n\n* order variables\norder cz* kfr_pooled* kfr* *black* *hisp* *white*\n\n* drop missing cz \ndrop if cz ==. \n\n* multiply with 100 \nqui: ds cz , not\nforeach var in `r(varlist)' {\n\tqui: replace `var' = `var' * 100\n\t}\n\t\n\n* tostring vars and save (+export csv)\nqui: ds cz, not\nforeach var in `r(varlist)' {\n\tformat `var' %4.2f\n\ttostring `var', replace force\n\treplace `var' =substr(`var', 1, 5) \n\t}\n\t\ntempfile cz_collapse\nsave `cz_collapse' \n\nkeep cz czname pop2000\nrename czname cz_name\n\n* label variables\nlabel var cz_name \"Name of Commuting Zone\"\nrename pop2000 cz_pop2000 \nlabel var cz_pop2000 \"CZ Population (2000)\"\ntempfile names\nsave `names'\n\nuse `cz_collapse', clear\ndestring *, replace \nmerge 1:1 cz using `counts', nogen\nmerge 1:1 cz using `names', nogen\t\nlabel var cz \"Childhood Commuting Zone\"\t\n\norder cz cz_name cz_pop2000\norder cz_pop_*, alpha after(cz_pop2000)\ncompress\n\n* export data tables\nsave \"${online_data_tables}/cz_collapse\", replace\nexport delimited \"${online_data_tables}/cz_collapse.csv\", replace",
+          "file_sha256": "29a39b7e23cf75a53cf6e5210f5262aa320303fc1bafdaf7578e745e3c752f99",
+          "source_url": "https://github.com/OpportunityInsights/race-and-economic-opportunity/blob/12423add9e45c8683b49f81b5d10fb40fda95ac3/build data/national analysis/indiv/cz_collapse.do",
+          "role": "construction_or_release_assembly",
+          "executed": false,
+          "evidence_id": "S001",
+          "exact_schema_tokens": [
+            "cz",
+            "cz_name",
+            "cz_pop2000",
+            "cz_pop_black2000",
+            "cz_pop_hisp2000",
+            "cz_pop_white2000",
+            "kfr_pooled_p25"
+          ],
+          "unresolved_macros": [
+            "${ext}",
+            "${final}",
+            "${online_data_tables}",
+            "`counts'",
+            "`cz_collapse'",
+            "`gender'",
+            "`gender_lab'",
+            "`kr'",
+            "`kr_lab'",
+            "`mean'",
+            "`names'",
+            "`p'",
+            "`r(varlist)'",
+            "`race'",
+            "`race_lab'",
+            "`var'"
+          ]
+        }
+      ]
+    },
+    "college_access_mobility": {
+      "status": "related_downstream_analysis_only",
+      "notes": "Package replicates exhibits from already published tables; college_collapse points to mrc_table2, not our selected mrc_table1. The joint=conditional\u00d7parent-share expression is a related mathematical check, not direct construction lineage for selected table_1. Not used as construction evidence.",
+      "excerpts": [
+        {
+          "source_path": "exhibit_replication/code/header.do",
+          "line_start": 38,
+          "line_end": 65,
+          "source_text": "\n* College collapse\nglobal college_collapse \"${data}/mrc_table2.dta\" \n\n* College collapse by tax year\nglobal college_taxyr \"${data}/mrc_table3.dta\" \n\n* College collapse robustness checks\nglobal robustness \"${data}/mrc_table4.dta\"\n\n* Table 5: Robustness by Cohort\nglobal robustness_cohort \"${data}/mrc_table5.dta\"\n\n* Tier-Paragi - pooled\nglobal tier_paragi_pooled \"${data}/mrc_table6.dta\"\n\n* Tier kid-wagse \nglobal tier_kid_pooled \"${data}/mrc_table7.dta\"\n\n* Paragi tier by cohort - quintile\nglobal tier_paragi_cohort \"${data}/mrc_table8.dta\"\n\n* Cutoffs\nglobal cutoffs \"${data}/mrc_table9.dta\"\n\n* College Covariates \nglobal covariates \"${data}/mrc_table10.dta\"\n",
+          "file_sha256": "426d11560a0adb186fe4bbf5032bac977b00c6ec5eed635c46d1dc4d49412bb2",
+          "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/03/replicate.zip",
+          "role": "downstream_input_bindings",
+          "executed": false,
+          "evidence_id": "S001",
+          "exact_schema_tokens": [],
+          "unresolved_macros": [
+            "${data}"
+          ]
+        },
+        {
+          "source_path": "exhibit_replication/code/figures/paper_fig_4.do",
+          "line_start": 1,
+          "line_end": 13,
+          "source_text": "* Children\u2019s Outcomes vs. Fraction of Low Income Students, by College\n\n************************************************************\n* Panel A: Top Quintile Outcomes - Ivy-Plus and Public Flagships\n************************************************************\nuse \"${college_collapse}\", clear\nkeep if super>0\nmerge 1:1 super using \"${covariates}\", nogen keepusing(tier flagship)\ng kq5_parq1 = kq5_cond_parq1 * par_q1\n\nforeach v of varlist kq5_cond_parq1 par_q1 kq5_parq1 {\n\treplace `v'= `v'*100\n}",
+          "file_sha256": "a1b0083e17e7c1ae1827b50671453c62001f474adc04fbbc20195cabdd2ac9d2",
+          "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/03/replicate.zip",
+          "role": "related_formula_not_selected_table_lineage",
+          "executed": false,
+          "evidence_id": "S002",
+          "exact_schema_tokens": [
+            "kq5_cond_parq1",
+            "par_q1"
+          ],
+          "unresolved_macros": [
+            "${college_collapse}",
+            "${covariates}",
+            "`v'"
+          ]
+        }
+      ]
+    },
+    "college_characteristics": {
+      "status": "selected_table_consumed_not_constructed",
+      "notes": "header.do binds covariates to mrc_table10.dta; downstream code consumes covariates. No selected table10 construction source in downloaded package. Do not infer per-student units from figure code.",
+      "excerpts": [
+        {
+          "source_path": "exhibit_replication/code/header.do",
+          "line_start": 62,
+          "line_end": 65,
+          "source_text": "\n* College Covariates \nglobal covariates \"${data}/mrc_table10.dta\"\n",
+          "file_sha256": "426d11560a0adb186fe4bbf5032bac977b00c6ec5eed635c46d1dc4d49412bb2",
+          "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/03/replicate.zip",
+          "role": "selected_table_input_only",
+          "executed": false,
+          "evidence_id": "S001",
+          "exact_schema_tokens": [],
+          "unresolved_macros": [
+            "${data}"
+          ]
+        }
+      ]
+    },
+    "life_county_expectancy": {
+      "status": "construction_and_release_export",
+      "notes": "Exact selected online table export section; static source only, no restricted microdata or Stata execution.",
+      "excerpts": [
+        {
+          "source_path": "code/create_online_tables.do",
+          "line_start": 379,
+          "line_end": 401,
+          "source_text": "*** Online Data Table 11\n* County-level life expectancy estimates for men and women, by income quartile\n\ncombine_counts_and_LE, type(levelspooled) by(cty gnd hh_inc_q) ///\n\tcounts(\"${derived}/Mortality Sample Counts/cty_mortcountsBY_gnd_hhincquartile_age_year.dta\") ///\n\tle(\"$derived/le_estimates_stderr/cty_SEleBY_gnd_hhincquartile.dta\")\n\nreshape_wide_gnd_quartile, targetid(cty)\n\n* Merge in local characteristics\nproject, uses(\"$derived/final_covariates/cty_full_covariates.dta\") preserve\nmerge 1:1 cty using \"$derived/final_covariates/cty_full_covariates.dta\", assert(2 3) keep(3) ///\n\tkeepusing(county_name cty_pop2000 cz cz_name cz_pop2000 statename state_id stateabbrv) nogen\n\n* Output\nsort cty\norder sd*, last\norder count*, last\norder cty county_name cty_pop2000 cz cz_name cz_pop2000 statename state_id stateabbrv\nsave12 \"${online}/health_ineq_online_table_11.dta\", replace\nproject, creates(\"${online}/health_ineq_online_table_11.dta\")\n\n",
+          "source_url": "https://github.com/michaelstepner/healthinequality-code/blob/ea86c0d2f8762c8738d1ee8ca506c21d5a1c4ef7/code/create_online_tables.do",
+          "file_sha256": "2ef2c76dbec363d2dbed8589d2f1fbc395122c7b71d622e86ac64645b309d280",
+          "binding": "explicit table export section",
+          "role": "construction_or_release_export",
+          "executed": false,
+          "evidence_id": "S001",
+          "exact_schema_tokens": [
+            "county_name",
+            "cty",
+            "cty_pop2000",
+            "cz",
+            "cz_name",
+            "cz_pop2000",
+            "state_id",
+            "stateabbrv",
+            "statename"
+          ],
+          "unresolved_macros": [
+            "$derived",
+            "${derived}",
+            "${online}"
+          ]
+        },
+        {
+          "source_path": "code/create_online_tables.do",
+          "line_start": 22,
+          "line_end": 103,
+          "source_text": "*** Programs ***\n****************\n\ncap program drop combine_counts_and_LE\nprogram define combine_counts_and_LE\n\n\tsyntax, by(namelist) type(string) [ withmeaninc ] ///\n\t\t\tcounts(string) le(string)\n\t\t\t\n\tif !inlist(\"`type'\",\"levelspooled\",\"levelsbyyear\",\"trends\") {\n\t\tdi as error \"type() must either be levelspooled, levelsbyyear or trends\"\n\t\texit 198\n\t}\n\n\tif !regexm(`\"`: subinstr local counts \"\\\" \"/\", all'\"',`\"^`=subinstr(c(tmpdir),\"\\\",\"/\",.)'\"') project, original(`\"`counts'\"')  // avoid tempfiles\n\tproject, uses(`\"`le'\"')\n\t\n\t* Load counts\n\tif (\"`type'\"==\"levelspooled\") {  // neither Levels x Year nor Trends\n\t\tuse `\"`counts'\"' if age_at_d >= 40, clear\n\t\tassert inrange(age_at_d,40,76)\n\t}\n\telse {\n\t\tuse `\"`counts'\"' if inrange(age_at_d, 40, 63), clear\n\t}\n\trename yod year\n\t\t\n\tif (\"`withmeaninc'\"==\"\") collapse (rawsum) count, by(`by')\n\telse collapse (rawsum) count (mean) hh_inc [w=count], by(`by')\n\trecast long count\n\t\n\ttempfile counts\n\tsave `counts'\n\t\n\t* Load race-adjusted and unadjusted LE; point estimate and SD\n\tuse `\"`le'\"', clear\n\tisid `by'\n\tif (\"`type'\"==\"trends\") {\n\t\tkeep `by' le_agg_b_year le_raceadj_b_year sd_le_agg_b_year sd_le_raceadj_b_year\n\t\tren *b_year *slope\n\t}\n\telse keep `by' le_agg le_raceadj sd_le_agg sd_le_raceadj\n\t\n\t* Merge together counts & LEs\n\tmerge 1:1 `by' using \"`counts'\", assert(2 3) keep(3) nogen  // _merge==2 happens for masked data\n\torder `by' count\n\tsort `by'\n\t\nend\n\ncap program drop reshape_wide_gnd_quartile\nprogram define reshape_wide_gnd_quartile\n\n\tsyntax, targetid(namelist)\n\t\n\t* Reshape income quartile wide\n\tcap confirm variable hh_inc_q\n\tif _rc==0 {\n\t\tds `targetid' gnd hh_inc_q, not\n\t\tforeach var of varlist `r(varlist)' {\n\t\t\trename `var' `var'_q\n\t\t}\n\t\t\n\t\tds `targetid' gnd hh_inc_q, not\n\t\treshape wide `r(varlist)', i(`targetid' gnd) j(hh_inc_q)\n\t}\n\telse if _rc==111 {  // no income quartile var, label data as pooled\n\t\tds `targetid' gnd, not\n\t\tforeach var of varlist `r(varlist)' {\n\t\t\trename `var' `var'_pool\n\t\t}\n\t}\n\telse confirm variable hh_inc_q  // unexpected error, throw it\n\t\n\t* Reshape gender wide\n\tds `targetid' gnd, not\n\tforeach var of varlist `r(varlist)' {\n\t\trename `var' `var'_\n\t}\n\t\n\tds `targetid' gnd, not\n\treshape wide `r(varlist)', i(`targetid') j(gnd) string",
+          "source_url": "https://github.com/michaelstepner/healthinequality-code/blob/ea86c0d2f8762c8738d1ee8ca506c21d5a1c4ef7/code/create_online_tables.do",
+          "file_sha256": "2ef2c76dbec363d2dbed8589d2f1fbc395122c7b71d622e86ac64645b309d280",
+          "binding": "helper definitions called by table export; unresolved macros retained",
+          "role": "construction_or_release_export",
+          "executed": false,
+          "evidence_id": "S002",
+          "exact_schema_tokens": [],
+          "unresolved_macros": [
+            "`\"^`=subinstr(c(tmpdir),\"\\\",\"/\",.)'",
+            "`\"`: subinstr local counts \"\\\" \"/\", all'",
+            "`\"`counts'",
+            "`\"`le'",
+            "`by'",
+            "`counts'",
+            "`r(varlist)'",
+            "`targetid'",
+            "`type'",
+            "`var'",
+            "`withmeaninc'"
+          ]
+        }
+      ]
+    },
+    "life_national_mortality": {
+      "status": "construction_and_release_export",
+      "notes": "Exact selected online table export section; static source only, no restricted microdata or Stata execution.",
+      "excerpts": [
+        {
+          "source_path": "code/create_online_tables.do",
+          "line_start": 447,
+          "line_end": 456,
+          "source_text": "*** Online Data Table 15\n* National mortality rates by gender, age, year, and household income percentile\n\nproject, original(\"${root}/data/derived/Mortality Rates/mskd_national_mortratesBY_gnd_hhincpctile_age_year.dta\")\nuse \"${root}/data/derived/Mortality Rates/mskd_national_mortratesBY_gnd_hhincpctile_age_year.dta\", clear\n\nsave12 \"${online}/health_ineq_online_table_15.dta\", replace \nproject, creates(\"${online}/health_ineq_online_table_15.dta\")\n\n",
+          "source_url": "https://github.com/michaelstepner/healthinequality-code/blob/ea86c0d2f8762c8738d1ee8ca506c21d5a1c4ef7/code/create_online_tables.do",
+          "file_sha256": "2ef2c76dbec363d2dbed8589d2f1fbc395122c7b71d622e86ac64645b309d280",
+          "binding": "explicit table export section",
+          "role": "construction_or_release_export",
+          "executed": false,
+          "evidence_id": "S001",
+          "exact_schema_tokens": [],
+          "unresolved_macros": [
+            "${online}",
+            "${root}"
+          ]
+        }
+      ]
+    },
+    "atlas_county_covariates": {
+      "status": "not_acquired",
+      "notes": "Official Dataverse release contains data/codebooks, not scripts. Separate AEA deposit https://doi.org/10.3886/E232764V1 has build code listings; download requires a terms-of-use step. Not acquired; no assertion that code does not exist.",
+      "excerpts": []
+    },
+    "atlas_county_outcomes": {
+      "status": "not_acquired",
+      "notes": "Official Dataverse release contains data/codebooks, not scripts. Separate AEA deposit https://doi.org/10.3886/E232764V1 has build code listings; download requires a terms-of-use step. Not acquired; no assertion that code does not exist.",
+      "excerpts": []
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "stage": "Before either unseen-study generation",
+  "code_freeze_commit": "75f5d5f",
+  "checks_sha256": "77b13ee12809d7af8539d515c14ca6b69a7d29889edba56fd0b50d1bb4566802",
+  "sources_sha256": "945d35b60e6781d2edeacd90ba6ca1c8b9be6591f90ffb044f2858cacde9cc07",
+  "selector_sha256": "d50ea653993f30fa7ac99bc1edd15b93cd10b31ca2b52778ae205297d08e8138"
+}

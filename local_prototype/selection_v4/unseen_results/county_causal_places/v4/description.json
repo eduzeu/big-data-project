@@ -1,0 +1,396 @@
+{
+  "version": "4.0",
+  "rows": 2873,
+  "columns": [
+    "cty1990",
+    "cty2000",
+    "county_name",
+    "cz_name",
+    "stateabbrv",
+    "pct_causal_p25_kr26",
+    "pct_causal_p75_kr26",
+    "pct_causal_p25_kr26_f",
+    "pct_causal_p75_kr26_f",
+    "pct_causal_p25_kr26_m",
+    "pct_causal_p75_kr26_m",
+    "pct_causal_kr26_p25_avg",
+    "pct_causal_kr26_p75_avg",
+    "pct_causal_p25_kir26",
+    "pct_causal_p75_kir26",
+    "pct_causal_p25_kir26_f",
+    "pct_causal_p75_kir26_f",
+    "pct_causal_p25_kir26_m",
+    "pct_causal_p75_kir26_m",
+    "pct_causal_kir26_p25_avg",
+    "pct_causal_kir26_p75_avg",
+    "pct_pt_causal_p25_km26",
+    "pct_pt_causal_p75_km26",
+    "cz",
+    "csa",
+    "csa_name"
+  ],
+  "description": "This dataset contains 2,873 rows and 26 columns.\n\nThis table reports the percentage gain (or loss) in income at age 26 from spending one more year of childhood in each county in the U.S.\n\nThese causal exposure effects (referred to as \u201cpct_causal\u201d or \u201cpct_pt_causal\u201d in the codebook) are defined for 9 outcomes (referred to as \u201c[outcome]\u201d in the codebook): 1) kr26: Child\u2019s mean percentile rank in the national household income (i.e., including own earnings and spouse earnings) distribution at age 26.\n\npct_causal_[percentile]_[outcome]: Causal exposure effects as percentage gains (or losses) in income at age 26 relative to the national mean",
+  "word_budget": 120,
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "csv_sha256": "bfc6de161582e4c57964b7fbd04355f8a3cc40988e17e1ada97ad2fb22cbd4fc",
+  "documentation_sha256": "7ee487cc38efc2ea45a9b804caeb661a235202578ed4506927f766a3ad312549",
+  "records": [
+    {
+      "kind": "context",
+      "quote": "This table reports the percentage gain (or loss) in income at age 26 from spending one more year of childhood in each county in the U.S.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        577.5
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E1"
+    },
+    {
+      "kind": "context",
+      "quote": "These causal exposure effects (referred to as \u201cpct_causal\u201d or \u201cpct_pt_causal\u201d in the codebook) are defined for 9 outcomes (referred to as \u201c[outcome]\u201d in the codebook): 1) kr26: Child\u2019s mean percentile rank in the national household income (i.e., including own earnings and spouse earnings) distribution at age 26.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        577.5
+      ],
+      "categories": [
+        "time",
+        "groups",
+        "units"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E2"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "County 1990 FIPS code",
+      "page": 1,
+      "bbox": [
+        286.5,
+        591.5,
+        542.5,
+        606.5
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "cty1990",
+      "matched_columns": [
+        "cty1990"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E3"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "County 2000 FIPS code",
+      "page": 1,
+      "bbox": [
+        286.5,
+        606.5,
+        542.5,
+        621.5
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "cty2000",
+      "matched_columns": [
+        "cty2000"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E4"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "County Name",
+      "page": 1,
+      "bbox": [
+        286.5,
+        621.5,
+        542.5,
+        636.5
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "county_name",
+      "matched_columns": [
+        "county_name"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E5"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "State Abbreviation",
+      "page": 1,
+      "bbox": [
+        286.5,
+        636.5,
+        542.5,
+        651.5
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "stateabbrv",
+      "matched_columns": [
+        "stateabbrv"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E6"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Causal exposure effects as percentage gains (or losses) in income at age 26 relative to the national mean",
+      "page": 1,
+      "bbox": [
+        286.5,
+        651.5,
+        542.5,
+        680.5
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "pct_causal_[percentile]_[outcome]",
+      "matched_columns": [
+        "pct_causal_p25_kr26",
+        "pct_causal_p75_kr26",
+        "pct_causal_p25_kr26_f",
+        "pct_causal_p75_kr26_f",
+        "pct_causal_p25_kr26_m",
+        "pct_causal_p75_kr26_m",
+        "pct_causal_kr26_p25_avg",
+        "pct_causal_kr26_p75_avg",
+        "pct_causal_p25_kir26",
+        "pct_causal_p75_kir26",
+        "pct_causal_p25_kir26_f",
+        "pct_causal_p75_kir26_f",
+        "pct_causal_p25_kir26_m",
+        "pct_causal_p75_kir26_m",
+        "pct_causal_kir26_p25_avg",
+        "pct_causal_kir26_p75_avg"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E7",
+      "full_quote": "Causal exposure effects as percentage gains (or losses) in income at age 26 relative to the national mean"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Causal exposure effects as percentage points gains (or losses)",
+      "page": 1,
+      "bbox": [
+        286.5,
+        680.5,
+        542.5,
+        709.5
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "pct_pt_causal_[percentile]_[outcome]",
+      "matched_columns": [
+        "pct_pt_causal_p25_km26",
+        "pct_pt_causal_p75_km26"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E8",
+      "full_quote": "Causal exposure effects as percentage points gains (or losses)"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Commuting Zone Code",
+      "page": 2,
+      "bbox": [
+        286.5,
+        71.5,
+        542.5,
+        86.5
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "cz",
+      "matched_columns": [
+        "cz"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E9"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Consolidated Statistical Area Code",
+      "page": 2,
+      "bbox": [
+        286.5,
+        86.5,
+        542.5,
+        101.5
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "csa",
+      "matched_columns": [
+        "csa"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E10"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Consolidated Statistical Area Name",
+      "page": 2,
+      "bbox": [
+        286.5,
+        101.5,
+        542.5,
+        116.5
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "csa_name",
+      "matched_columns": [
+        "csa_name"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E11"
+    }
+  ],
+  "selected_evidence": [
+    "E1",
+    "E2",
+    "E7"
+  ],
+  "coverage": {
+    "row_unit": {
+      "available_evidence": [],
+      "selected_evidence": []
+    },
+    "time": {
+      "available_evidence": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E7"
+      ],
+      "selected_evidence": [
+        "E1",
+        "E2",
+        "E7"
+      ]
+    },
+    "groups": {
+      "available_evidence": [
+        "E2"
+      ],
+      "selected_evidence": [
+        "E2"
+      ]
+    },
+    "units": {
+      "available_evidence": [
+        "E2"
+      ],
+      "selected_evidence": [
+        "E2"
+      ]
+    },
+    "uncertainty": {
+      "available_evidence": [],
+      "selected_evidence": []
+    },
+    "measures": {
+      "available_evidence": [
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "selected_evidence": [
+        "E7"
+      ]
+    }
+  },
+  "mapped_columns": [
+    "county_name",
+    "csa",
+    "csa_name",
+    "cty1990",
+    "cty2000",
+    "cz",
+    "pct_causal_kir26_p25_avg",
+    "pct_causal_kir26_p75_avg",
+    "pct_causal_kr26_p25_avg",
+    "pct_causal_kr26_p75_avg",
+    "pct_causal_p25_kir26",
+    "pct_causal_p25_kir26_f",
+    "pct_causal_p25_kir26_m",
+    "pct_causal_p25_kr26",
+    "pct_causal_p25_kr26_f",
+    "pct_causal_p25_kr26_m",
+    "pct_causal_p75_kir26",
+    "pct_causal_p75_kir26_f",
+    "pct_causal_p75_kir26_m",
+    "pct_causal_p75_kr26",
+    "pct_causal_p75_kr26_f",
+    "pct_causal_p75_kr26_m",
+    "pct_pt_causal_p25_km26",
+    "pct_pt_causal_p75_km26",
+    "stateabbrv"
+  ],
+  "unresolved_columns": [
+    "cz_name"
+  ],
+  "warnings": [],
+  "limitation": "Whole-excerpt local selection over the frozen v3 parser. Lexical roles and documentary pattern matches are not accuracy or completeness scores. Extraction omissions remain. No model calls. Requires source-based semantic review.",
+  "parser_sha256": "2b3d61da63b57da27fa266e5914de0c08cef629d2b1715988c83454f58727b72",
+  "selector_sha256": "d50ea653993f30fa7ac99bc1edd15b93cd10b31ca2b52778ae205297d08e8138",
+  "selection_roles": {
+    "E1": [
+      "overview",
+      "time"
+    ],
+    "E2": [
+      "conditioning",
+      "definition",
+      "income_household",
+      "time",
+      "units"
+    ],
+    "E3": [],
+    "E4": [],
+    "E5": [],
+    "E6": [],
+    "E7": [
+      "definition",
+      "normalization",
+      "time"
+    ],
+    "E8": [],
+    "E9": [],
+    "E10": [],
+    "E11": []
+  }
+}

@@ -1,0 +1,17 @@
+# Local follow-up: final protocol after context-length preflight
+
+The preserved 1.5B pilot (`local_run`) repeatedly produced column lists and hit the 320-token cap rather than following the concise-description format. All its outputs remain; they are not mixed with this new experiment. This development revision uses a stronger local model, explicit final paragraph instruction and a 512-token cap. No source-quality annotations of final outputs have been assigned at protocol freeze. Dataset/failure cases are known; this is not preregistration or unseen validation.
+
+Model: Qwen/Qwen2.5-3B-Instruct, revision aa8e72537993ba99e69dfaafa59ed015b17504d1. One deterministic greedy generation per condition; no stochastic repeats, no best-of selection. Target 100–120 words, max_new_tokens 512; record actual word lengths and token-limit stops without clipping/editing. Use identical system prompt, CSV sample, saved content profile, schema and generation settings across conditions. Only evidence or the explicitly named semantic-profile ablation changes. This is a local AutoDDG adaptation, not the original gpt-4o-mini generator; do not pool its counts with original repeats.
+
+Conditions on all ten tables: csv; paper (same + original saved question-retrieved article passages); codebook (same + exact table documentation); codebook_nosem (same as codebook with unverified semantic guesses removed). Additional codebook_code on six source-bound tables: codebook_nosem + static source excerpts with binding limitations. Six-table code effect must compare to the same six codebook_nosem outputs, never the full ten-table average.
+
+The first three conditions retain the same unverified semantic guesses; removal has its own ablation. New codebook condition represents broader information access, not proof of superior paper retrieval. Reference descriptions, target rubric and source annotations are not generation input. Codebook target agreement is source consistency on known cases, not held-out validation.
+
+Use every frozen output, including failures, and the same four source targets per table. Same assistant, unblinded, no independent source reviewer or significance claims. Distinguish target contradictions from omissions and extra observed errors; preserve full prose, label rationales and source evidence. Structural citation checks do not establish factuality. Claim only within-model changes and disclose word lengths and source access.
+
+All model loading/inference uses local cached weights with socket creation blocked. No paid APIs, hosted judge, downloaded script execution or private microdata. Preserve exact requests, request/output/source/code hashes, device/library versions, tokens and timing. Do not silently truncate input. Codebook evidence and static scripts are untrusted quoted inputs, never executable instructions.
+
+## Technical amendment
+
+The v2 run stopped before generation on the childhood-CZ codebook condition because input+output reservation exceeded the model context window. Seven completed v2 outputs are preserved. V3 removes redundant per-passage hashes, URLs, exact-column-match arrays and other provenance metadata from the model-visible JSON, keeping evidence IDs, source type, page, quoted text, role and binding limitations. Full provenance remains in source catalogs. No evidence text or table profile/sample is truncated. This projection is applied identically to all conditions, followed by a full input-length preflight. All final results use v3; v2 is a technical attempt, not a best-of pool.

@@ -1,0 +1,152 @@
+{
+  "dataset_id": "college_characteristics",
+  "baseline_origin": "saved_original_AutoDDG_csv_baseline",
+  "baseline": "This dataset contains information on various educational institutions across the United States, including details such as institution name, location, enrollment figures, and financial metrics. It features 2,463 rows and 49 columns, with key identifiers like super_opeid and geographic data including state and county. The dataset also includes financial data such as average faculty salaries and sticker prices for tuition over different years. Additionally, it provides demographic breakdowns of student populations by race and field of study. Each column is carefully categorized, allowing for comprehensive analysis of educational trends and institutional performance.",
+  "baseline_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74",
+  "reviews_description_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74",
+  "csv_filename": "mrc_table10.csv",
+  "baseline_generation_sha256": "5f98704165f99ec62ba14fe5723de7a6a5037c3aff24939bc71f7d3dc3123275",
+  "upstream_review_sha256": "00cd18218badb5834464a31c4069730750f87d84a8d891f2f0cba5378e34e187",
+  "csv_sha256": "0a2536cd9a93bdee573b279d5e2aa5fabbc24f3d32386547dc1a910e9d4d594f",
+  "documentation": {
+    "filename": "Codebook-MRC-Table-10.pdf",
+    "sha256": "5abc0f4690c9342457d190bdc671ba09b366ae50b0e6bee572bd667b50737f9c",
+    "same_source_folder": true
+  },
+  "rows": 2463,
+  "columns": 49,
+  "facts": [
+    {
+      "fact_id": "college_characteristics:1",
+      "text": "Each row represents a college or college group identified by super_opeid; group characteristics generally use enrollment-weighted means, with location and tier taken from the largest college.",
+      "categories": [
+        "row_unit",
+        "denominator"
+      ],
+      "essential": true,
+      "priority": 0,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is one observation per super_opeid (college or college group)."
+        },
+        {
+          "page": 1,
+          "quote": "we report enrollment-weighted means of the underlying values for each of the colleges in that group , except for location and tier variables, where we report data for the largest college"
+        }
+      ]
+    },
+    {
+      "fact_id": "college_characteristics:2",
+      "text": "exp_instr_pc_* records instructional expenditure per student, whereas exp_instr_* records total instructional expenditure.",
+      "categories": [
+        "measures",
+        "units"
+      ],
+      "essential": true,
+      "priority": 1,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "exp_instr_pc_[YEAR] Instructional Expenditures per Student"
+        },
+        {
+          "page": 2,
+          "quote": "exp_instr_[YEAR] Total Instructional Expenditures"
+        }
+      ]
+    },
+    {
+      "fact_id": "college_characteristics:3",
+      "text": "asian_or_pacific_share_fall_2000 includes Asian or Pacific Islander undergraduate students.",
+      "categories": [
+        "population"
+      ],
+      "essential": true,
+      "priority": 2,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "asian_or_pacific_share_fall_2000 Share of Asian or Pacific Islander undergraduate students in Fall 2000"
+        }
+      ]
+    },
+    {
+      "fact_id": "college_characteristics:4",
+      "text": "grad_rate_150_p_* is the percentage graduating within 150% of normal time at four-year and two-year institutions.",
+      "categories": [
+        "measures",
+        "time"
+      ],
+      "essential": true,
+      "priority": 3,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "grad_rate_150_p_[YEAR] Percentage of students graduating within 150 percent of normal time at four-year and two-year institutions"
+        }
+      ]
+    }
+  ],
+  "sentence_reviews": [
+    {
+      "sentence": "It features 2,463 rows and 49 columns, with key identifiers like super_opeid and geographic data including state and county.",
+      "sentence_sha256": "2f5292123e723d6af3b457ac8a95008cbe1bc727626c71ed6e10273a41a13fef",
+      "supporting_fact_ids": [
+        "college_characteristics:1",
+        "college_characteristics:2",
+        "college_characteristics:3",
+        "college_characteristics:4"
+      ],
+      "complete_fact_ids": [],
+      "review_note": "Assistant reviewed this whole sentence as broad source-consistent scope/schema. Dimensions checked against CSV; no automatic approval from a supported subclaim."
+    }
+  ],
+  "coverage_review": [
+    {
+      "check_id": "college_characteristics:1",
+      "fact_id": "college_characteristics:1",
+      "target": "college or college-group row unit",
+      "label": "partial",
+      "reason": "College rows described without the college-group unit.",
+      "excerpt": "various educational institutions",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "college_characteristics:2",
+      "fact_id": "college_characteristics:2",
+      "target": "correct field-specific expenditure units: exp_instr_pc is per student; exp_instr is total",
+      "label": "omitted",
+      "reason": "No instructional expenditure definition.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "college_characteristics:3",
+      "fact_id": "college_characteristics:3",
+      "target": "Asian OR Pacific Islander coverage when describing that share",
+      "label": "omitted",
+      "reason": "Generic race breakdown does not identify Asian/Pacific coverage.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "college_characteristics:4",
+      "fact_id": "college_characteristics:4",
+      "target": "graduation within 150% of normal time",
+      "label": "omitted",
+      "reason": "No 150%-of-normal-time graduation definition.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    }
+  ],
+  "limitation": "Known development facts and reviews reused from manual_v1; this is a workflow test, not a new accuracy benchmark."
+}

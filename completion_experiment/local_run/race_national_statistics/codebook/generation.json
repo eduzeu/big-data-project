@@ -1,0 +1,21 @@
+{
+  "dataset_id": "race_national_statistics",
+  "condition": "codebook",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 20385,
+  "output_tokens": 320,
+  "hit_token_limit": true,
+  "seconds": 25.510769791999337,
+  "words": 144,
+  "request_sha256": "6ee83a4538d5d78cfc004f2d13aebf45c101c678f52a23239c66e31f718058c5",
+  "description_sha256": "b16f63f192327c7041bc11db2e7e195d27c5f3f8c4a5ecf3d1b29dc6c12cc1d0",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 320
+}

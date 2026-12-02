@@ -1,0 +1,159 @@
+{
+  "method": "Codex source-based semantic review after generation. The same assistant developed the rules and assessed the results; no independent/blind rater. Evidence copying is assessed separately from contextual support. Baseline column-name lists do not count as semantic definitions.",
+  "paid_api_calls": 0,
+  "model_calls": 0,
+  "versions": {
+    "v1": {
+      "tables": 4,
+      "prototype_targets": {
+        "partial": 2,
+        "omitted": 8,
+        "supported": 6
+      },
+      "schema_only_targets": {
+        "omitted": 16
+      },
+      "excerpt_support": {
+        "ambiguous": 2,
+        "supported": 6,
+        "unsupported": 2,
+        "contradicted": 2
+      }
+    },
+    "v2": {
+      "tables": 2,
+      "prototype_targets": {
+        "partial": 1,
+        "supported": 3,
+        "omitted": 4
+      },
+      "schema_only_targets": {
+        "omitted": 8
+      },
+      "excerpt_support": {
+        "supported": 5
+      }
+    }
+  },
+  "datasets": [
+    {
+      "version": "v1",
+      "dataset_id": "credit_county",
+      "prototype_target_labels": {
+        "partial": 1,
+        "omitted": 3
+      },
+      "baseline_target_labels": {
+        "omitted": 4
+      },
+      "excerpt_labels": {
+        "ambiguous": 1
+      },
+      "baseline_words": 16,
+      "prototype_words": 28,
+      "rows": 58940,
+      "columns": 6
+    },
+    {
+      "version": "v1",
+      "dataset_id": "student_loan_cz",
+      "prototype_target_labels": {
+        "partial": 1,
+        "omitted": 3
+      },
+      "baseline_target_labels": {
+        "omitted": 4
+      },
+      "excerpt_labels": {
+        "ambiguous": 1
+      },
+      "baseline_words": 15,
+      "prototype_words": 28,
+      "rows": 15712,
+      "columns": 5
+    },
+    {
+      "version": "v1",
+      "dataset_id": "selective_colleges",
+      "prototype_target_labels": {
+        "supported": 4
+      },
+      "baseline_target_labels": {
+        "omitted": 4
+      },
+      "excerpt_labels": {
+        "supported": 5,
+        "unsupported": 1
+      },
+      "baseline_words": 22,
+      "prototype_words": 118,
+      "rows": 1946,
+      "columns": 81
+    },
+    {
+      "version": "v1",
+      "dataset_id": "gender_childhood_cz",
+      "prototype_target_labels": {
+        "supported": 2,
+        "omitted": 2
+      },
+      "baseline_target_labels": {
+        "omitted": 4
+      },
+      "excerpt_labels": {
+        "supported": 1,
+        "contradicted": 2,
+        "unsupported": 1
+      },
+      "baseline_words": 22,
+      "prototype_words": 119,
+      "rows": 742,
+      "columns": 130
+    },
+    {
+      "version": "v2",
+      "dataset_id": "hope_vi_candidates",
+      "prototype_target_labels": {
+        "partial": 1,
+        "supported": 1,
+        "omitted": 2
+      },
+      "baseline_target_labels": {
+        "omitted": 4
+      },
+      "excerpt_labels": {
+        "supported": 2
+      },
+      "baseline_words": 21,
+      "prototype_words": 36,
+      "rows": 1333,
+      "columns": 11
+    },
+    {
+      "version": "v2",
+      "dataset_id": "changing_opportunity_national",
+      "prototype_target_labels": {
+        "supported": 2,
+        "omitted": 2
+      },
+      "baseline_target_labels": {
+        "omitted": 4
+      },
+      "excerpt_labels": {
+        "supported": 3
+      },
+      "baseline_words": 22,
+      "prototype_words": 69,
+      "rows": 15,
+      "columns": 553
+    }
+  ],
+  "limitations": [
+    "Small development process with assistant-authored source checks and same-assistant review, not blind or independent.",
+    "The schema-only comparator is conservative and contains no semantic definitions; these are not new AutoDDG baseline results.",
+    "Version-1 test tables became development inputs for version 2; do not pool the versions as independent evidence for one frozen model.",
+    "Both conditions have a 120-word ceiling, but the schema-only comparator uses fewer words. Input information differs.",
+    "Verbatim text can still be attached to the wrong field; exact-source provenance alone is not accuracy.",
+    "Five supported excerpts in the second test are too few to establish a general accuracy rate."
+  ]
+}

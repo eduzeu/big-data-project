@@ -1,0 +1,21 @@
+{
+  "dataset_id": "life_national_mortality",
+  "condition": "codebook",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 12316,
+  "output_tokens": 167,
+  "hit_token_limit": false,
+  "seconds": 12.543722750000597,
+  "words": 127,
+  "request_sha256": "871d48b094573e9336a21ce822456fec1646970ebedd739ebe25a75f5df42d8d",
+  "description_sha256": "f01f6ee563c734defab2bf5abb1ea69d1d87bba18738827b05ebb12f035d766b",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 512
+}

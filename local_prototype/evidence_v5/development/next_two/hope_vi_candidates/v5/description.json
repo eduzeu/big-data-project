@@ -1,0 +1,358 @@
+{
+  "rows": 1333,
+  "columns": [
+    "tract_code_2010",
+    "tract_code_2020",
+    "lat",
+    "lon",
+    "city",
+    "state",
+    "msa_name",
+    "opportunity_gap",
+    "upward_mobility",
+    "poverty_rate_2020",
+    "median_household_income_2020"
+  ],
+  "records": [
+    {
+      "kind": "context",
+      "quote": "This dataset contains 1,333 low-income, low-opportunity Census tracts that are surrounded by higher-opportunity neighborhoods and therefore candidates for connection-based revitalization.",
+      "page": 1,
+      "bbox": [
+        71.9,
+        152.6,
+        481.866,
+        194.08
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E1",
+      "selection_roles": [
+        "overview",
+        "sample"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "There is one row per Census tract.",
+      "page": 1,
+      "bbox": [
+        71.9,
+        152.6,
+        481.866,
+        194.08
+      ],
+      "categories": [
+        "row_unit"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E2",
+      "selection_roles": [
+        "row_unit"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Census Tract FIPS Code (2010)",
+      "page": 1,
+      "bbox": [
+        387.001,
+        312.0,
+        522.72,
+        341.76
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "tract_code_2010",
+      "matched_columns": [
+        "tract_code_2010"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E3",
+      "selection_roles": [
+        "geography_vintage"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Most Overlapping Census Tract FIPS Code (2020)",
+      "page": 1,
+      "bbox": [
+        387.001,
+        341.76,
+        522.72,
+        386.279
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "tract_code_2020",
+      "matched_columns": [
+        "tract_code_2020"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E4",
+      "selection_roles": [
+        "geography_vintage"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Tract Centroid Latitude",
+      "page": 1,
+      "bbox": [
+        387.001,
+        386.279,
+        522.72,
+        401.399
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "lat",
+      "matched_columns": [
+        "lat"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E5",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Tract Centroid Longitude",
+      "page": 1,
+      "bbox": [
+        387.001,
+        401.399,
+        522.72,
+        431.16
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "lon",
+      "matched_columns": [
+        "lon"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E6",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "City",
+      "page": 1,
+      "bbox": [
+        387.001,
+        431.16,
+        522.72,
+        446.28
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "city",
+      "matched_columns": [
+        "city"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E7",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "State",
+      "page": 1,
+      "bbox": [
+        387.001,
+        446.28,
+        522.72,
+        461.52
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "state",
+      "matched_columns": [
+        "state"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E8",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Metropolitan Statistical Area (MSA) Name",
+      "page": 1,
+      "bbox": [
+        387.001,
+        461.52,
+        522.72,
+        491.28
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "msa_name",
+      "matched_columns": [
+        "msa_name"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E9",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Income Difference with 10 Nearest Tracts (Opportunity Atlas)",
+      "page": 1,
+      "bbox": [
+        387.001,
+        491.28,
+        522.72,
+        535.679
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "opportunity_gap",
+      "matched_columns": [
+        "opportunity_gap"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E10",
+      "selection_roles": [
+        "definition",
+        "mobility"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Upward Mobility (HH Income Rank at P25, Opportunity Atlas)",
+      "page": 1,
+      "bbox": [
+        387.001,
+        535.679,
+        522.72,
+        580.2
+      ],
+      "categories": [
+        "units",
+        "measures"
+      ],
+      "field_pattern": "upward_mobility",
+      "matched_columns": [
+        "upward_mobility"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E11",
+      "selection_roles": [
+        "definition",
+        "mobility",
+        "units"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Poverty Rate (2019- 2023 in %, ACS)",
+      "page": 1,
+      "bbox": [
+        387.001,
+        580.2,
+        522.72,
+        609.96
+      ],
+      "categories": [
+        "time",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "poverty_rate_2020",
+      "matched_columns": [
+        "poverty_rate_2020"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E12",
+      "selection_roles": [
+        "definition",
+        "percentage",
+        "poverty",
+        "time",
+        "units"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Median Household Income (2019-2023 in 2023 $, ACS)",
+      "page": 1,
+      "bbox": [
+        387.001,
+        609.96,
+        522.72,
+        654.48
+      ],
+      "categories": [
+        "time",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "median_household_income_2020",
+      "matched_columns": [
+        "median_household_income_2020"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E13",
+      "selection_roles": [
+        "definition",
+        "dollars",
+        "income_household",
+        "time",
+        "units"
+      ]
+    }
+  ],
+  "mapped_columns": [
+    "city",
+    "lat",
+    "lon",
+    "median_household_income_2020",
+    "msa_name",
+    "opportunity_gap",
+    "poverty_rate_2020",
+    "state",
+    "tract_code_2010",
+    "tract_code_2020",
+    "upward_mobility"
+  ],
+  "unresolved_columns": [],
+  "warnings": [],
+  "csv_sha256": "3796b3d096031005dd9c8641324e3dc94dd43dc9ffb9365c46387b509482be9b",
+  "documentation_sha256": "9151c3626fd36284f1f76febbb382874c84dede6577057f4ac0c64c82814022d",
+  "selected_evidence": [
+    "E1",
+    "E2",
+    "E3",
+    "E10",
+    "E11",
+    "E12",
+    "E13"
+  ],
+  "description": "This dataset contains 1,333 rows and 11 columns.\n\nThis dataset contains 1,333 low-income, low-opportunity Census tracts that are surrounded by higher-opportunity neighborhoods and therefore candidates for connection-based revitalization.\n\nThere is one row per Census tract.\n\ntract_code_2010: Census Tract FIPS Code (2010)\n\nopportunity_gap: Income Difference with 10 Nearest Tracts (Opportunity Atlas)\n\nupward_mobility: Upward Mobility (HH Income Rank at P25, Opportunity Atlas)\n\npoverty_rate_2020: Poverty Rate (2019- 2023 in %, ACS)\n\nmedian_household_income_2020: Median Household Income (2019-2023 in 2023 $, ACS)",
+  "condition": "v5",
+  "word_budget": 120,
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "available_but_unselected_roles": [],
+  "unselected_evidence": [
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9"
+  ]
+}

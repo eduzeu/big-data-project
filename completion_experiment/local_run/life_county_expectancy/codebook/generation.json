@@ -1,0 +1,21 @@
+{
+  "dataset_id": "life_county_expectancy",
+  "condition": "codebook",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 23923,
+  "output_tokens": 320,
+  "hit_token_limit": true,
+  "seconds": 16.21793920900018,
+  "words": 122,
+  "request_sha256": "270720a8ffe4829aac9c592057f38af980c80748ce1ffbe0f0499d19cf66bc49",
+  "description_sha256": "a2f9406114a6816e91287fea113c3dcdff2743d458a3d26fbe7726e5311d1f24",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 320
+}

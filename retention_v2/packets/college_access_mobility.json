@@ -1,0 +1,445 @@
+{
+  "dataset_id": "college_access_mobility",
+  "baseline_origin": "saved_original_AutoDDG_csv_baseline",
+  "baseline": "This dataset contains information on various educational institutions across the United States, with 2,202 entries and 15 columns. Each entry includes a unique identifier, the name of the institution, its location, and various financial metrics such as median parental income and median student income. The dataset also features key measurements like the first quartile of parental income and the top 1% income share. Additionally, it provides insights into trends and counts related to these institutions. The data is structured to facilitate analysis of educational and economic factors at both city and state levels, making it a valuable resource for researchers and policymakers.",
+  "baseline_sha256": "25b548788685f4ac52f3a3bf00aa902961605a84ad65cee3df2676953e7ac710",
+  "reviews_description_sha256": "25b548788685f4ac52f3a3bf00aa902961605a84ad65cee3df2676953e7ac710",
+  "csv_filename": "mrc_table1.csv",
+  "baseline_generation_sha256": "3923c16affc716505cd182aacbca074dbf2fec75a966d67cf384aa6cd8abd879",
+  "upstream_review_sha256": "00cd18218badb5834464a31c4069730750f87d84a8d891f2f0cba5378e34e187",
+  "csv_sha256": "0ccc030b1e91f9372fa4d7b05db971dfc2c842643dce0ec3ad7ad1f5fa9a604d",
+  "documentation": {
+    "filename": "Codebook-MRC-Table-1.pdf",
+    "sha256": "763ea87999be324f4de707e849e4f092afc04e89ccc9e090908e10a35a5123e3",
+    "same_source_folder": true
+  },
+  "rows": 2202,
+  "columns": 15,
+  "facts": [
+    {
+      "fact_id": "college_access_mobility:1",
+      "text": "Rows represent colleges, college groups or the special attendance categories identified by super_opeid.",
+      "categories": [
+        "row_unit"
+      ],
+      "essential": true,
+      "priority": 0,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "name Name of college (or college group)"
+        },
+        {
+          "page": 1,
+          "quote": "super_opeid Institution OPEID / Cluster ID when combining multiple OPEIDs: -99 = late goers"
+        },
+        {
+          "page": 1,
+          "quote": "-9 = Never attended college up to and including 2013"
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Rows represent colleges, college groups or the special attendance categories identified by super_opeid.",
+          "text_sha256": "5cce94db760da662dd179f0c3bb1529018e760f98b2c13e9bc7de5416d12758b",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "super_opeid identifies colleges/groups and special attendance categories.",
+          "text_sha256": "328fe5d8cd0d043bd23f93adf5511dad2ed56e5c0dc2c5a15130a373473efb95",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "college_access_mobility:2",
+      "text": "par_q1 is the share of students whose parents fall in the bottom income quintile.",
+      "categories": [
+        "measures",
+        "conditioning"
+      ],
+      "essential": true,
+      "priority": 1,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "par_q1 Fraction of parents in the Bottom 20% of the income distribution"
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "par_q1 is the share of students whose parents fall in the bottom income quintile.",
+          "text_sha256": "7e2c5f0785e62d4ee7d0fa92f3d6f4302f10d69bafb1db7202e905a3b60a0e41",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "par_q1 is the share of students with parents in the bottom income quintile.",
+          "text_sha256": "8f020fd12bc611b08677afb4fb7d18e7a72d6856dc1060215cd185665b99c87f",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "college_access_mobility:3",
+      "text": "mr_kq5_pq1 measures the joint share: bottom-quintile parents and top-quintile child income, divided by all students. kq5_cond_parq1 instead divides by students with bottom-quintile parents.",
+      "categories": [
+        "denominator",
+        "conditioning"
+      ],
+      "essential": true,
+      "priority": 2,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "mr_kq5_pq1 Mobility Rate: Percent of students who have parents in the Bottom 20% of the income distribution and reach the Top 20% of the income distribution"
+        },
+        {
+          "page": 1,
+          "quote": "kq5_cond_parq1 Percent of children who reach the Top 20% of the income distribution among children with parents in the Bottom 20% of the income distribution"
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "mr_kq5_pq1 measures the joint share: bottom-quintile parents and top-quintile child income, divided by all students. kq5_cond_parq1 instead divides by students with bottom-quintile parents.",
+          "text_sha256": "cd971be005e988bc9e73e35628952f90b008d0aa6476c640deac781d8e875ce3",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "mr_kq5_pq1 is the share of all students with bottom-quintile parents and top-quintile earnings; kq5_cond_parq1 conditions on bottom-quintile parents.",
+          "text_sha256": "b2bffd777f8d96eef60b44c45effd911647db0f0753aadd0de62258422141bfa",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "college_access_mobility:4",
+      "text": "par_median is the median across students\u2019 parent-household incomes, where each household\u2019s income is its average annual income over the child\u2019s ages 15\u201319, adjusted to 2015 dollars.",
+      "categories": [
+        "measures",
+        "time",
+        "units"
+      ],
+      "essential": true,
+      "priority": 3,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "par_median Median parent household income"
+        },
+        {
+          "page": 1,
+          "quote": "We measure parental income as the average annual household total income before taxes and transfers (defined as Adjusted Gross Income) and adjusted for inflation to 2015 dollars over the five years when the child turned 15 -19."
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "par_median is the median across students\u2019 parent-household incomes, where each household\u2019s income is its average annual income over the child\u2019s ages 15\u201319, adjusted to 2015 dollars.",
+          "text_sha256": "6b6a10847dbc984a015c46fab034fc089d14d8269e0cfc7cfb7d496a5c29d428",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "par_median is the median across parents\u2019 household incomes, each averaged over child ages 15\u201319 in 2015 dollars.",
+          "text_sha256": "b573c81c0db0c2f54639b05b903c6be24622fe73c83e33666472a0eceaecfcc8",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "college_access_mobility:child_median",
+      "text": "k_median reports median 2014 individual earnings (wages plus self-employment).",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "k_median reports median 2014 individual earnings (wages plus self-employment).",
+          "text_sha256": "903d30142d664bfb84cbdc02a49a7a91738aa8554801fe26b20387a231effc63",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "k_median reports median 2014 individual earnings (wages plus self-employment).",
+          "text_sha256": "903d30142d664bfb84cbdc02a49a7a91738aa8554801fe26b20387a231effc63",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "k_median Median child individual earnings in 2014"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "We define child income as individual labor earnings"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "self - employment earnings) in 2014"
+        }
+      ],
+      "categories": [
+        "measures",
+        "time"
+      ],
+      "essential": true,
+      "purpose": "retained_original_information",
+      "retains_original_spans": [
+        {
+          "text": "median student income",
+          "baseline_sha256": "25b548788685f4ac52f3a3bf00aa902961605a84ad65cee3df2676953e7ac710"
+        }
+      ],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "college_access_mobility:trends_counts",
+      "text": "Trend fields describe changes in parent-income shares; count is average children per cohort.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Trend fields describe changes in parent-income shares; count is average children per cohort.",
+          "text_sha256": "60f9e21d6f7fee892ff5c500af5b769f3c9a4f768d4370441580f78240f3cf30",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Trend fields describe changes in parent-income shares; count is average children per cohort.",
+          "text_sha256": "60f9e21d6f7fee892ff5c500af5b769f3c9a4f768d4370441580f78240f3cf30",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "Change in % of Parents"
+        },
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "count Average number of children per cohort"
+        }
+      ],
+      "categories": [
+        "measures"
+      ],
+      "essential": true,
+      "purpose": "retained_original_information",
+      "retains_original_spans": [
+        {
+          "text": "trends and counts",
+          "baseline_sha256": "25b548788685f4ac52f3a3bf00aa902961605a84ad65cee3df2676953e7ac710"
+        }
+      ],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "college_access_mobility:location",
+      "text": "name, czname and state describe college/group names and locations.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "name, czname and state describe college/group names and locations.",
+          "text_sha256": "4842237c88a769bf87de1a0e84bc86f95a09feb29e85740407dc6bc1c48c3a97",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "name, czname and state describe college/group names and locations.",
+          "text_sha256": "4842237c88a769bf87de1a0e84bc86f95a09feb29e85740407dc6bc1c48c3a97",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "name Name of college (or college group)"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "state State in which college is located"
+        }
+      ],
+      "categories": [
+        "row_unit"
+      ],
+      "essential": false,
+      "purpose": "retained_original_detail",
+      "retains_original_spans": [
+        {
+          "text": "the name of the institution, its location",
+          "baseline_sha256": "25b548788685f4ac52f3a3bf00aa902961605a84ad65cee3df2676953e7ac710"
+        }
+      ],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "college_access_mobility:cohorts",
+      "text": "Primary cohorts are 1980\u20131982, using 1983\u20131984 when data are incomplete.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Primary cohorts are 1980\u20131982, using 1983\u20131984 when data are incomplete.",
+          "text_sha256": "84167234c724abb000af8cbe862d07c4ea2e6aa7d47983501549b6d009877daa",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Primary cohorts are 1980\u20131982, using 1983\u20131984 when data are incomplete.",
+          "text_sha256": "84167234c724abb000af8cbe862d07c4ea2e6aa7d47983501549b6d009877daa",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "1980, 1981 and 1982 birth cohorts"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "we use data from 1983 and 1984 cohorts"
+        }
+      ],
+      "categories": [
+        "population",
+        "time"
+      ],
+      "essential": true,
+      "purpose": "missing_source_detail",
+      "retains_original_spans": [],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "college_access_mobility:assignment",
+      "text": "College assignment uses most frequent attendance at ages 19\u201322.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "College assignment uses most frequent attendance at ages 19\u201322.",
+          "text_sha256": "22d79bbe29950b8c27503e4c2061730f3a1ae7a97fbae9bb0ac12027fab5fe0c",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "College assignment uses most frequent attendance at ages 19\u201322.",
+          "text_sha256": "22d79bbe29950b8c27503e4c2061730f3a1ae7a97fbae9bb0ac12027fab5fe0c",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "institution the child attended most frequently"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "child turned 19-22"
+        }
+      ],
+      "categories": [
+        "row_unit",
+        "time"
+      ],
+      "essential": true,
+      "purpose": "missing_source_detail",
+      "retains_original_spans": [],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    }
+  ],
+  "sentence_reviews": [],
+  "coverage_review": [
+    {
+      "check_id": "college_access_mobility:1",
+      "fact_id": "college_access_mobility:1",
+      "target": "college reporting unit",
+      "label": "supported",
+      "reason": "Explicit institutional entries.",
+      "excerpt": "various educational institutions",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "college_access_mobility:2",
+      "fact_id": "college_access_mobility:2",
+      "target": "bottom parent income quintile rather than quartile",
+      "label": "incorrect",
+      "reason": "Calls par_q1 first quartile, although this table uses bottom quintile.",
+      "excerpt": "first quartile of parental income",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "college_access_mobility:3",
+      "fact_id": "college_access_mobility:3",
+      "target": "joint mobility share of all students versus conditional success rate",
+      "label": "omitted",
+      "reason": "No joint versus conditional denominator distinction.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "college_access_mobility:4",
+      "fact_id": "college_access_mobility:4",
+      "target": "per-household five-year income average versus across-student median",
+      "label": "partial",
+      "reason": "Mentions median incomes but not per-household five-year averaging.",
+      "excerpt": "median parental income and median student income",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    }
+  ],
+  "limitation": "Known development facts and reviews reused from manual_v1; this is a workflow test, not a new accuracy benchmark.",
+  "policy_version": "2.0",
+  "packet_note": "Existing semantic assertions plus explicit source-reviewed retention and missing-detail units. This is known-data engineering validation, not independent generalization."
+}

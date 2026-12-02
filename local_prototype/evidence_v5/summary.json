@@ -1,0 +1,32 @@
+{
+  "checks": 12,
+  "counts": {
+    "v4": {
+      "partial": 1,
+      "omitted": 8,
+      "contradicted": 2,
+      "supported": 1
+    },
+    "extraction_only": {
+      "partial": 1,
+      "omitted": 8,
+      "contradicted": 2,
+      "supported": 1
+    },
+    "selection_only": {
+      "partial": 1,
+      "omitted": 8,
+      "contradicted": 2,
+      "supported": 1
+    },
+    "v5": {
+      "contradicted": 2,
+      "omitted": 9,
+      "supported": 1
+    }
+  },
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "generation_socket_attempts": 0,
+  "interpretation": "Failed unseen-study test; subsequently moved into development."
+}

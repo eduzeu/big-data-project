@@ -1,0 +1,309 @@
+{
+  "packet_sha256": "a6a5cf525b09f20412fa663c5da6045d2bd904eb927e5a714239e65dcc324843",
+  "verification": {
+    "csv_sha256": "4e8f7f9c6664f560a3fc4a51716f796c72db99eb1badeda901db04c144178ebf",
+    "documentation_sha256": "edaf72a75770edea01d87529d9f8de2167f79a4a7cb603adff4acc6d4938d88b",
+    "verified_quotes": 14,
+    "observed_rows": 741,
+    "observed_columns": 21,
+    "source_files_verified": true,
+    "csv_checks": [],
+    "packet_sha256": "fbd727aa7c244938533a89d09f6617101c493d0bd17b1ab35f46402914cf79cb"
+  },
+  "version": "2.0",
+  "status": "draft_requires_review",
+  "description": "This dataset contains 741 rows and 21 columns. Rows are childhood commuting zones (cz/cz_name). kfr_* gives mean child household-income rank; kir_* gives child individual-income rank, with field-specific race/gender distinctions. Predictions condition on parents\u2019 national 25th/75th percentile for 1978\u20131983 birth cohorts. cz_pop2000/race-specific fields aggregate Census 2000 county population counts to commuting zones. Population counts distinguish Black, Hispanic and White residents. Income metrics use 100 privacy bins, reported as midpoints and rounded to two decimals. Bins with fewer than twenty children are omitted.",
+  "full_description": "This dataset contains 741 rows and 21 columns. Each row represents the commuting zone where children grew up, identified by cz and cz_name. kfr_* reports mean adult household-income rank and kir_* mean individual-income rank, with race and gender distinctions specified by field. Predictions use parents at the national 25th or 75th income percentile for children born in 1978\u20131983. cz_pop2000 and race-specific population fields contain counts from the 2000 Census, aggregated from counties to commuting zones. Population counts distinguish Black, Hispanic and White residents. Income metrics use 100 privacy bins, reported as midpoints and rounded to two decimals. Bins with fewer than twenty children are omitted.",
+  "word_budget": 120,
+  "brief_words": 81,
+  "full_words": 105,
+  "brief_characters": 626,
+  "full_characters": 716,
+  "included_fact_ids": [
+    "race_cz_income:1",
+    "race_cz_income:2",
+    "race_cz_income:3",
+    "race_cz_income:4",
+    "race_cz_income:binning",
+    "race_cz_income:population_races",
+    "race_cz_income:suppression"
+  ],
+  "full_included_fact_ids": [
+    "race_cz_income:1",
+    "race_cz_income:2",
+    "race_cz_income:3",
+    "race_cz_income:4",
+    "race_cz_income:population_races",
+    "race_cz_income:binning",
+    "race_cz_income:suppression"
+  ],
+  "brief_omissions": [],
+  "unreviewed_fact_ids": [],
+  "edit_trace": [
+    {
+      "fact_id": "race_cz_income:1",
+      "variant_id": "compact",
+      "text": "Rows are childhood commuting zones (cz/cz_name).",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is one row in each of these tables per CZ."
+        },
+        {
+          "page": 2,
+          "quote": "cz Unique identifier for commuting zone (analogous to metro area) where child grew up cz_name Name of commuting zone where child grew up"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "race_cz_income:2",
+      "variant_id": "compact",
+      "text": "kfr_* gives mean child household-income rank; kir_* gives child individual-income rank, with field-specific race/gender distinctions.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "kfr_pooled_p25 Mean kid household income rank"
+        },
+        {
+          "page": 2,
+          "quote": "kir_[race]_[gender]_p[pctile] Mean kid individual income rank"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "race_cz_income:3",
+      "variant_id": "compact",
+      "text": "Predictions condition on parents\u2019 national 25th/75th percentile for 1978\u20131983 birth cohorts.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "for children born in years 1978-1983."
+        },
+        {
+          "page": 1,
+          "quote": "at the 25th (corresponding to the outcomes of children of below-median-income parents) and 75th percentile (above-median-income parents) in the national income distribution using a linear specification."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "race_cz_income:4",
+      "variant_id": "compact",
+      "text": "cz_pop2000/race-specific fields aggregate Census 2000 county population counts to commuting zones.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "We obtain population counts by race and ethnicity for each county from the 2000 decennial Census"
+        },
+        {
+          "page": 1,
+          "quote": "We then aggregate the counts to the CZ-level using a county to CZ crosswalk."
+        },
+        {
+          "page": 2,
+          "quote": "cz_pop2000 CZ population in 2000 Census"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "race_cz_income:population_races",
+      "variant_id": "compact",
+      "text": "Population counts distinguish Black, Hispanic and White residents.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "CZ population of race/ethnicity [race] in 2000 decennial Census"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "Black, Hispanic, and White populations",
+          "baseline_sha256": "96f8ef80bd2c35224c73f20a4c6075bdf462b8073829d63497af248c4241bcea"
+        }
+      ],
+      "reason": "retained_original_detail"
+    },
+    {
+      "fact_id": "race_cz_income:binning",
+      "variant_id": "compact",
+      "text": "Income metrics use 100 privacy bins, reported as midpoints and rounded to two decimals.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "we group the mean child income metrics of all CZs into 100 bins"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "we report the midpoint of the bin"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "All income ranks are rounded to the second decimal."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    },
+    {
+      "fact_id": "race_cz_income:suppression",
+      "variant_id": "compact",
+      "text": "Bins with fewer than twenty children are omitted.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Bins with fewer than 20 children are omitted."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    }
+  ],
+  "full_edit_trace": [
+    {
+      "fact_id": "race_cz_income:1",
+      "variant_id": "full",
+      "text": "Each row represents the commuting zone where children grew up, identified by cz and cz_name.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is one row in each of these tables per CZ."
+        },
+        {
+          "page": 2,
+          "quote": "cz Unique identifier for commuting zone (analogous to metro area) where child grew up cz_name Name of commuting zone where child grew up"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "race_cz_income:2",
+      "variant_id": "full",
+      "text": "kfr_* reports mean adult household-income rank and kir_* mean individual-income rank, with race and gender distinctions specified by field.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "kfr_pooled_p25 Mean kid household income rank"
+        },
+        {
+          "page": 2,
+          "quote": "kir_[race]_[gender]_p[pctile] Mean kid individual income rank"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "race_cz_income:3",
+      "variant_id": "full",
+      "text": "Predictions use parents at the national 25th or 75th income percentile for children born in 1978\u20131983.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "for children born in years 1978-1983."
+        },
+        {
+          "page": 1,
+          "quote": "at the 25th (corresponding to the outcomes of children of below-median-income parents) and 75th percentile (above-median-income parents) in the national income distribution using a linear specification."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "race_cz_income:4",
+      "variant_id": "full",
+      "text": "cz_pop2000 and race-specific population fields contain counts from the 2000 Census, aggregated from counties to commuting zones.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "We obtain population counts by race and ethnicity for each county from the 2000 decennial Census"
+        },
+        {
+          "page": 1,
+          "quote": "We then aggregate the counts to the CZ-level using a county to CZ crosswalk."
+        },
+        {
+          "page": 2,
+          "quote": "cz_pop2000 CZ population in 2000 Census"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "race_cz_income:population_races",
+      "variant_id": "full",
+      "text": "Population counts distinguish Black, Hispanic and White residents.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "CZ population of race/ethnicity [race] in 2000 decennial Census"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "Black, Hispanic, and White populations",
+          "baseline_sha256": "96f8ef80bd2c35224c73f20a4c6075bdf462b8073829d63497af248c4241bcea"
+        }
+      ],
+      "reason": "retained_original_detail"
+    },
+    {
+      "fact_id": "race_cz_income:binning",
+      "variant_id": "full",
+      "text": "Income metrics use 100 privacy bins, reported as midpoints and rounded to two decimals.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "we group the mean child income metrics of all CZs into 100 bins"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "we report the midpoint of the bin"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "All income ranks are rounded to the second decimal."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    },
+    {
+      "fact_id": "race_cz_income:suppression",
+      "variant_id": "full",
+      "text": "Bins with fewer than twenty children are omitted.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Bins with fewer than 20 children are omitted."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    }
+  ],
+  "dimension_statements": 1,
+  "duplicate_sentences": [],
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "limitation": "Known, assistant-reviewed fact and wording bank. Coverage counts are assembly/retention checks, not independent semantic accuracy. The full view has no comparable word cap; assess the brief separately."
+}

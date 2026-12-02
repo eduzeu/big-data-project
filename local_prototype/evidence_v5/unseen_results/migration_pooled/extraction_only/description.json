@@ -1,0 +1,390 @@
+{
+  "rows": 549081,
+  "columns": [
+    "o_cz",
+    "o_cz_name",
+    "o_state_name",
+    "d_cz",
+    "d_cz_name",
+    "d_state_name",
+    "n",
+    "n_tot_o",
+    "n_tot_d",
+    "pool",
+    "pr_d_o",
+    "pr_o_d"
+  ],
+  "records": [
+    {
+      "kind": "context",
+      "quote": "These data are unique at the OD level.",
+      "page": 1,
+      "bbox": [
+        89.9,
+        143.132,
+        536.967,
+        185.332
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E1",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "These data are unique at the OD x race level.",
+      "page": 1,
+      "bbox": [
+        89.9,
+        188.732,
+        536.274,
+        260.692
+      ],
+      "categories": [
+        "groups"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E2",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "\u2022 od_inc.csv (migration patterns by parental income) \u2013 Dataset contains count and fractions of people who move between each origin and destination commuting zone pair separately by parental income quintile.",
+      "page": 1,
+      "bbox": [
+        89.9,
+        264.092,
+        538.615,
+        335.812
+      ],
+      "categories": [
+        "groups"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E3",
+      "selection_roles": [
+        "conditioning"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "These data are unique at the OD x income quintile level.",
+      "page": 1,
+      "bbox": [
+        89.9,
+        264.092,
+        538.615,
+        335.812
+      ],
+      "categories": [
+        "groups"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E4",
+      "selection_roles": [
+        "conditioning"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "The variable pool takes the values \u201cQ1\u201d (poorest parental income quintile), \u2026, \u201cQ5\u201d (richest parental income quintile).",
+      "page": 1,
+      "bbox": [
+        89.9,
+        264.092,
+        538.615,
+        335.812
+      ],
+      "categories": [
+        "groups"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E5",
+      "selection_roles": [
+        "conditioning"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "\u2022 od.csv (migration patterns by race and parental income) \u2013 Dataset contains count and fractions of people who move between each origin and destination commuting zone pair separately by race/ethnicity and parental income quintile.",
+      "page": 1,
+      "bbox": [
+        89.9,
+        339.452,
+        536.572,
+        455.812
+      ],
+      "categories": [
+        "groups"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E6",
+      "selection_roles": [
+        "conditioning"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "These data are unique at the OD x race/ethnicity x parental income level.",
+      "page": 1,
+      "bbox": [
+        89.9,
+        339.452,
+        536.572,
+        455.812
+      ],
+      "categories": [
+        "groups"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E7",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "The variable pool takes the values of the pairwise combinations of race (\u201cAsian\u201d, \u201cBlack\u201d, \u201cHispanic\u201d, \u201cWhite\u201d, and \u201cOther\u201d) and parental income quintile (\u201cQ1\u201d - \u201cQ5\u201d).",
+      "page": 1,
+      "bbox": [
+        89.9,
+        339.452,
+        536.572,
+        455.812
+      ],
+      "categories": [
+        "groups"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E8",
+      "selection_roles": [
+        "coding",
+        "conditioning"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "The sample includes all children in the Census Numerical Identification Database (Numident) of Social Security Number holders who are born in the U.S. between 1984-92.",
+      "page": 1,
+      "bbox": [
+        71.9,
+        512.492,
+        535.938,
+        599.092
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E9",
+      "selection_roles": [
+        "population",
+        "sample",
+        "time"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "To ensure our estimates preserve anonymity and satisfy differential privacy requirements we infuse a small amount of noise to each cell.",
+      "page": 1,
+      "bbox": [
+        71.9,
+        512.492,
+        535.938,
+        599.092
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E10",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "Location at age 16 and 26 is assigned using Census, tax, and HUD information.",
+      "page": 1,
+      "bbox": [
+        71.9,
+        609.692,
+        534.996,
+        666.532
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E11",
+      "selection_roles": [
+        "time"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "Child race is measured using information from the 2010 Decennial Census and American Community Survey (ACS).",
+      "page": 1,
+      "bbox": [
+        71.9,
+        609.692,
+        534.996,
+        666.532
+      ],
+      "categories": [
+        "time",
+        "groups"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E12",
+      "selection_roles": [
+        "time"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "Parental income is measured as a 5-year average of family income when the children are aged 14-18 based on the tax form 1040 of the parent who claims them as a dependent.",
+      "page": 1,
+      "bbox": [
+        71.9,
+        609.692,
+        534.996,
+        666.532
+      ],
+      "categories": [
+        "time",
+        "groups"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E13",
+      "selection_roles": [
+        "population",
+        "time"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "\u2022 o_cz: The numeric identifier of the commuting zone (CZ) in which the individual resided in childhood/at age 16 (referred to as origin CZ hereafter).",
+      "page": 2,
+      "bbox": [
+        89.9,
+        97.292,
+        539.955,
+        124.612
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E14",
+      "selection_roles": [
+        "time"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "\u2022 d_cz: The numeric identifier of the CZ in which the individual resides in young adulthood/at age 26 (referred to as destination CZ hereafter).",
+      "page": 2,
+      "bbox": [
+        89.9,
+        159.452,
+        493.342,
+        186.772
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E15",
+      "selection_roles": [
+        "time"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "The probability an individual lives in destination d given they grew up in origin o.",
+      "page": 2,
+      "bbox": [
+        89.9,
+        352.412,
+        537.297,
+        379.732
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E16",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "The probability an individual is from origin o given they live in destination d.",
+      "page": 2,
+      "bbox": [
+        89.9,
+        383.132,
+        503.973,
+        410.452
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E17",
+      "selection_roles": []
+    }
+  ],
+  "mapped_columns": [],
+  "unresolved_columns": [
+    "o_cz",
+    "o_cz_name",
+    "o_state_name",
+    "d_cz",
+    "d_cz_name",
+    "d_state_name",
+    "n",
+    "n_tot_o",
+    "n_tot_d",
+    "pool",
+    "pr_d_o",
+    "pr_o_d"
+  ],
+  "warnings": [],
+  "csv_sha256": "b6fd675015cb44b8cb05ad455b8d6cc2db9b0b9f52a99ee763506871597d9788",
+  "documentation_sha256": "4ace7eae0410ae6c1f897869ae8a75b95f7a658e4456b574f6728eee85732d99",
+  "selected_evidence": [
+    "E8",
+    "E9"
+  ],
+  "description": "This dataset contains 549,081 rows and 12 columns.\n\nThe variable pool takes the values of the pairwise combinations of race (\u201cAsian\u201d, \u201cBlack\u201d, \u201cHispanic\u201d, \u201cWhite\u201d, and \u201cOther\u201d) and parental income quintile (\u201cQ1\u201d - \u201cQ5\u201d).\n\nThe sample includes all children in the Census Numerical Identification Database (Numident) of Social Security Number holders who are born in the U.S. between 1984-92.",
+  "condition": "extraction_only",
+  "word_budget": 120,
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "available_but_unselected_roles": [],
+  "unselected_evidence": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17"
+  ]
+}

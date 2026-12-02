@@ -1,0 +1,365 @@
+{
+  "packet_sha256": "8add5da82057d0dcf2080fa4f42031cda4888aa226b1ef71201e0e4c6811e2dc",
+  "verification": {
+    "csv_sha256": "4e8f7f9c6664f560a3fc4a51716f796c72db99eb1badeda901db04c144178ebf",
+    "documentation_sha256": "edaf72a75770edea01d87529d9f8de2167f79a4a7cb603adff4acc6d4938d88b",
+    "verified_quotes": 9,
+    "observed_rows": 741,
+    "observed_columns": 21,
+    "source_files_verified": true
+  },
+  "status": "draft_requires_independent_review",
+  "description": "This dataset contains 741 rows and 21 columns. Each row represents the commuting zone where children grew up, identified by cz and cz_name. kfr_* reports mean adult household-income rank and kir_* mean individual-income rank, with race and gender distinctions specified by field. Predictions use parents at the national 25th or 75th income percentile for children born in 1978\u20131983. cz_pop2000 and race-specific population fields contain counts from the 2000 Census, aggregated from counties to commuting zones.",
+  "words": 75,
+  "word_budget": 120,
+  "audit": {
+    "description_sha256": "96f8ef80bd2c35224c73f20a4c6075bdf462b8073829d63497af248c4241bcea",
+    "prior_reviews_bound_to_this_description": true,
+    "sentence_audit": [
+      {
+        "sentence_id": "S1",
+        "text": "This dataset contains demographic information from various cities, focusing on population statistics from the year 2000.",
+        "sentence_sha256": "4866d7c4678c5c091d98e712c95814e872e237a95b87702b300e8b3c3c3a57d2",
+        "status": "contains_prior_reviewed_error",
+        "supporting_fact_ids": [
+          "race_cz_income:1"
+        ],
+        "rule_alerts": [
+          {
+            "rule": "possible_geographic_unit_mismatch",
+            "fact_ids": [
+              "race_cz_income:1"
+            ],
+            "reason": "Reviewed row unit is commuting zone; sentence may call those units cities. Review scope before deciding."
+          }
+        ],
+        "imported_review_findings": [
+          {
+            "check_id": "race_cz_income:1",
+            "label": "incorrect",
+            "reason": "Calls CZs cities."
+          },
+          {
+            "check_id": "race_cz_income:4",
+            "label": "supported",
+            "reason": "Explicit 2000 population and race counts."
+          }
+        ]
+      },
+      {
+        "sentence_id": "S2",
+        "text": "It includes total population figures as well as breakdowns by race, specifically Black, Hispanic, and White populations.",
+        "sentence_sha256": "6fff75d3f843191fcd5a43a8b65f7267c4939a5ef7850b81ab425acf35f7b2d1",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S3",
+        "text": "The dataset features 741 rows and 21 columns, with key metrics such as the mean population and specific population percentages for different racial groups.",
+        "sentence_sha256": "3f225d7e7c027f8e8e542dc929f7771699ca95c319630439de7334c240f2cf0f",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S4",
+        "text": "Each city is represented by its name and a unique identifier.",
+        "sentence_sha256": "32c9d48c30863cf50a3b7395a3962818994f5db86a0a1da80b5e12baccc5bdb4",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [
+          {
+            "rule": "possible_geographic_unit_mismatch",
+            "fact_ids": [
+              "race_cz_income:1"
+            ],
+            "reason": "Reviewed row unit is commuting zone; sentence may call those units cities. Review scope before deciding."
+          }
+        ],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S5",
+        "text": "The data is primarily used for demographic measurement and analysis, providing insights into the racial composition and population dynamics of urban areas.",
+        "sentence_sha256": "4e3fb823a4d09b71b1cca7629a8304a3b6327947f3d058d61e80d3c5869238b4",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      }
+    ],
+    "checklist": {
+      "row_unit": {
+        "fact_ids": [
+          "race_cz_income:1"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "population": {
+        "fact_ids": [
+          "race_cz_income:3"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "time": {
+        "fact_ids": [
+          "race_cz_income:3",
+          "race_cz_income:4"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "measures": {
+        "fact_ids": [
+          "race_cz_income:2",
+          "race_cz_income:4"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "units": {
+        "fact_ids": [
+          "race_cz_income:2"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "denominator": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      },
+      "conditioning": {
+        "fact_ids": [
+          "race_cz_income:3"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "uncertainty": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      }
+    },
+    "imported_target_reviews": [
+      {
+        "check_id": "race_cz_income:1",
+        "fact_id": "race_cz_income:1",
+        "target": "CZ row unit rather than cities",
+        "label": "incorrect",
+        "reason": "Calls CZs cities.",
+        "excerpt": "various cities",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "race_cz_income:2",
+        "fact_id": "race_cz_income:2",
+        "target": "adult individual and household income ranks",
+        "label": "omitted",
+        "reason": "No adult individual/household income ranks.",
+        "excerpt": "",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "race_cz_income:3",
+        "fact_id": "race_cz_income:3",
+        "target": "predictions at parent income percentiles 25 and 75",
+        "label": "omitted",
+        "reason": "No parent percentile conditions.",
+        "excerpt": "",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "race_cz_income:4",
+        "fact_id": "race_cz_income:4",
+        "target": "2000 Census population counts",
+        "label": "supported",
+        "reason": "Explicit 2000 population and race counts.",
+        "excerpt": "population statistics from the year 2000",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      }
+    ],
+    "blocked_fact_ids": [],
+    "unreviewed_fact_ids": [],
+    "limitation": "Imported findings are existing source-review annotations, not automatic judgments. Unverified does not mean false. Category availability is not a semantic completeness score."
+  },
+  "edits": [
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S1",
+      "text": "This dataset contains demographic information from various cities, focusing on population statistics from the year 2000.",
+      "reason": "Not verified as a whole sentence",
+      "status": "contains_prior_reviewed_error"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S2",
+      "text": "It includes total population figures as well as breakdowns by race, specifically Black, Hispanic, and White populations.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S3",
+      "text": "The dataset features 741 rows and 21 columns, with key metrics such as the mean population and specific population percentages for different racial groups.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S4",
+      "text": "Each city is represented by its name and a unique identifier.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S5",
+      "text": "The data is primarily used for demographic measurement and analysis, providing insights into the racial composition and population dynamics of urban areas.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "race_cz_income:1",
+      "text": "Each row represents the commuting zone where children grew up, identified by cz and cz_name.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is one row in each of these tables per CZ."
+        },
+        {
+          "page": 2,
+          "quote": "cz Unique identifier for commuting zone (analogous to metro area) where child grew up cz_name Name of commuting zone where child grew up"
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "race_cz_income:2",
+      "text": "kfr_* reports mean adult household-income rank and kir_* mean individual-income rank, with race and gender distinctions specified by field.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "kfr_pooled_p25 Mean kid household income rank"
+        },
+        {
+          "page": 2,
+          "quote": "kir_[race]_[gender]_p[pctile] Mean kid individual income rank"
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "race_cz_income:3",
+      "text": "Predictions use parents at the national 25th or 75th income percentile for children born in 1978\u20131983.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "for children born in years 1978-1983."
+        },
+        {
+          "page": 1,
+          "quote": "at the 25th (corresponding to the outcomes of children of below-median-income parents) and 75th percentile (above-median-income parents) in the national income distribution using a linear specification."
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "race_cz_income:4",
+      "text": "cz_pop2000 and race-specific population fields contain counts from the 2000 Census, aggregated from counties to commuting zones.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "We obtain population counts by race and ethnicity for each county from the 2000 decennial Census"
+        },
+        {
+          "page": 1,
+          "quote": "We then aggregate the counts to the CZ-level using a county to CZ crosswalk."
+        },
+        {
+          "page": 2,
+          "quote": "cz_pop2000 CZ population in 2000 Census"
+        }
+      ]
+    }
+  ],
+  "included_fact_ids": [
+    "race_cz_income:1",
+    "race_cz_income:2",
+    "race_cz_income:3",
+    "race_cz_income:4"
+  ],
+  "omitted_reviewed_fact_ids": [],
+  "unresolved_essential_fact_ids": [],
+  "checklist": {
+    "row_unit": {
+      "fact_ids": [
+        "race_cz_income:1"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "race_cz_income:1"
+      ]
+    },
+    "population": {
+      "fact_ids": [
+        "race_cz_income:3"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "race_cz_income:3"
+      ]
+    },
+    "time": {
+      "fact_ids": [
+        "race_cz_income:3",
+        "race_cz_income:4"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "race_cz_income:4",
+        "race_cz_income:3"
+      ]
+    },
+    "measures": {
+      "fact_ids": [
+        "race_cz_income:2",
+        "race_cz_income:4"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "race_cz_income:4",
+        "race_cz_income:2"
+      ]
+    },
+    "units": {
+      "fact_ids": [
+        "race_cz_income:2"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "race_cz_income:2"
+      ]
+    },
+    "denominator": {
+      "fact_ids": [],
+      "state": "not_established_in_packet",
+      "included_fact_ids": []
+    },
+    "conditioning": {
+      "fact_ids": [
+        "race_cz_income:3"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "race_cz_income:3"
+      ]
+    },
+    "uncertainty": {
+      "fact_ids": [],
+      "state": "not_established_in_packet",
+      "included_fact_ids": []
+    }
+  },
+  "independent_human_review_completed": false,
+  "method": "Deterministic assembly of reviewed facts with whole-sentence preservation. Not fresh model generation or an automatic semantic accuracy result."
+}

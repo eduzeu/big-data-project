@@ -1,0 +1,5 @@
+condition,targets,supported,partial,omitted,incorrect,ambiguous,mean_words,seconds
+csv,40,10,4,9,16,1,110.3,119.15426454300541
+paper,40,7,9,14,10,0,108.8,132.44903141899704
+codebook,40,22,10,6,2,0,112.2,143.00960141700125
+codebook_nosem,40,23,10,4,3,0,118.7,137.99381874999744

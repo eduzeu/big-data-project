@@ -1,0 +1,160 @@
+{
+  "dataset_id": "inventors_college",
+  "baseline_origin": "saved_original_AutoDDG_csv_baseline",
+  "baseline": "This dataset contains information from 423 educational institutions, detailing various metrics related to their patent activities. Each entry includes a unique identifier for the institution, the institution's name, and counts of patents filed over five different periods. Additionally, it provides insights into the number of inventors associated with these patents and their citation metrics. The dataset features a range of values for total patents and total citations, highlighting the varying levels of innovation across institutions. The semantic profile indicates that the data is primarily used for measurement and aggregation, making it valuable for analyzing trends in educational patenting.",
+  "baseline_sha256": "ac2604e0d919a55941d3b285aad2e26055fe1cbc6bb5fe802c7c7edb75683a76",
+  "reviews_description_sha256": "ac2604e0d919a55941d3b285aad2e26055fe1cbc6bb5fe802c7c7edb75683a76",
+  "csv_filename": "table_3.csv",
+  "baseline_generation_sha256": "6dcc2579f042a8866bcfc03b1c88edd32697ac455a8677757321d5fa24386fd8",
+  "upstream_review_sha256": "00cd18218badb5834464a31c4069730750f87d84a8d891f2f0cba5378e34e187",
+  "csv_sha256": "174862d1ebedc009cde7945ac455d476fd7b6e3c39b3e82852ada5b6b94ba4a3",
+  "documentation": {
+    "filename": "Inventors-Codebook-Table-3.pdf",
+    "sha256": "8923d34722f3dadf5eac03f5484185713f227aa614e749b43dfaa947de2e67c8",
+    "same_source_folder": true
+  },
+  "rows": 423,
+  "columns": 17,
+  "facts": [
+    {
+      "fact_id": "inventors_college:1",
+      "text": "Each row represents a college or institution cluster, identified by super_opeid.",
+      "categories": [
+        "row_unit"
+      ],
+      "essential": true,
+      "priority": 0,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is one row in this table for each college."
+        },
+        {
+          "page": 2,
+          "quote": "super_opeid Institution OPEID / Cluster ID when combining multiple OPEIDs"
+        }
+      ]
+    },
+    {
+      "fact_id": "inventors_college:2",
+      "text": "inventor measures the share of students who are inventors; total_patents and total_cites are totals of patents granted to students and citations received.",
+      "categories": [
+        "measures",
+        "units"
+      ],
+      "essential": true,
+      "priority": 1,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "inventor Share of inventors among students"
+        },
+        {
+          "page": 2,
+          "quote": "total_patents Total number of patents granted to students total_cites Total number of patent citations obtained by students"
+        }
+      ]
+    },
+    {
+      "fact_id": "inventors_college:3",
+      "text": "count_pq1 through count_pq5 count students by parental income quintile, while inventor_pq1 through inventor_pq5 give inventor shares within those groups.",
+      "categories": [
+        "conditioning",
+        "denominator"
+      ],
+      "essential": true,
+      "priority": 2,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "count_pq_[quintile] Number of students with parents in quintile [quintile] of the income distribution"
+        },
+        {
+          "page": 2,
+          "quote": "inventor_pq_[quintile] Share of inventors among students with parents in quintile [quintile] of the income distribution"
+        }
+      ]
+    },
+    {
+      "fact_id": "inventors_college:4",
+      "text": "Students are assigned to the college they attended longest during ages 19\u201322; the sample covers the 1980\u20131984 birth cohorts.",
+      "categories": [
+        "population",
+        "time"
+      ],
+      "essential": true,
+      "priority": 3,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "the institution the child attended for the greatest amount of time during the four calendar years in which the child turned 19-22."
+        },
+        {
+          "page": 1,
+          "quote": "The sample includes all children born in the 1980-84 birth cohorts"
+        }
+      ]
+    }
+  ],
+  "sentence_reviews": [
+    {
+      "sentence": "This dataset contains information from 423 educational institutions, detailing various metrics related to their patent activities.",
+      "sentence_sha256": "504b4fc61ab511be2cf56c4f8d2b925a85b49726cc3d1ae0f4170e630511ab6e",
+      "supporting_fact_ids": [
+        "inventors_college:1",
+        "inventors_college:2",
+        "inventors_college:3",
+        "inventors_college:4"
+      ],
+      "complete_fact_ids": [],
+      "review_note": "Assistant reviewed this whole sentence as broad source-consistent scope/schema. Dimensions checked against CSV; no automatic approval from a supported subclaim."
+    }
+  ],
+  "coverage_review": [
+    {
+      "check_id": "inventors_college:1",
+      "fact_id": "inventors_college:1",
+      "target": "college row unit",
+      "label": "supported",
+      "reason": "Institutions are the entries.",
+      "excerpt": "423 educational institutions",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "inventors_college:2",
+      "fact_id": "inventors_college:2",
+      "target": "inventor shares and patent/citation totals rather than counts of filings in five periods",
+      "label": "incorrect",
+      "reason": "Invents counts of patents filed in five periods.",
+      "excerpt": "counts of patents filed over five different periods",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "inventors_college:3",
+      "fact_id": "inventors_college:3",
+      "target": "parent income quintiles",
+      "label": "omitted",
+      "reason": "No parental income grouping definition.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "inventors_college:4",
+      "fact_id": "inventors_college:4",
+      "target": "college assigned by most attendance in ages 19-22",
+      "label": "omitted",
+      "reason": "No attendance-age assignment definition.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    }
+  ],
+  "limitation": "Known development facts and reviews reused from manual_v1; this is a workflow test, not a new accuracy benchmark."
+}

@@ -1,0 +1,1 @@
+This dataset contains 742 rows and 130 columns. Columns include cz, czname, stateabbrv, state_id, w2_or_sc_nz_30_q1_f, w2_or_sc_nz_30_q1_m, w2_or_sc_nz_30_q2_f, w2_or_sc_nz_30_q2_m, w2_or_sc_nz_30_q3_f, w2_or_sc_nz_30_q3_m, w2_or_sc_nz_30_q4_f, w2_or_sc_nz_30_q4_m.

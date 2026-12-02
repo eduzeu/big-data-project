@@ -1,0 +1,358 @@
+{
+  "packet_sha256": "84486beaae3c45a7f215c9e7a4190bc809c049b5a36645e16e0ddbc446e4b370",
+  "verification": {
+    "csv_sha256": "af9a8ad1f208c10e62079db19b4d01a79c2c15ba668cdd9a98c4ef705f671565",
+    "documentation_sha256": "524c45a0a273e73224abd9e08a19e238b25b6d9850c7395fba95fcd882341099",
+    "verified_quotes": 8,
+    "observed_rows": 1559,
+    "observed_columns": 49,
+    "source_files_verified": true
+  },
+  "status": "draft_requires_independent_review",
+  "description": "This dataset contains 1,559 rows and 49 columns. This dataset contains demographic and spatial information across various counties in the United States, with a total of 1,559 rows and 49 columns. Each row represents a county of residence; CZ and state fields supply geographic identifiers for that county. Life expectancy is measured at age 40 for women and men in each quartile of the national income distribution. le_raceadj_* contains race-adjusted estimates; le_agg_* contains unadjusted estimates. sd_le_* fields are standard errors of those life-expectancy estimates, with separate fields for income quartile, gender and adjustment status.",
+  "words": 94,
+  "word_budget": 120,
+  "audit": {
+    "description_sha256": "56f5689bc93f06e00004f449abad0e6b0160321deab033a559641a97c9d38741",
+    "prior_reviews_bound_to_this_description": true,
+    "sentence_audit": [
+      {
+        "sentence_id": "S1",
+        "text": "This dataset contains demographic and spatial information across various counties in the United States, with a total of 1,559 rows and 49 columns.",
+        "sentence_sha256": "d6bbab34debc23973ad0d1b09da3f1273d040539fc26a85fc5c6aafd083cf826",
+        "status": "reviewed_supported_sentence",
+        "supporting_fact_ids": [
+          "life_county_expectancy:1",
+          "life_county_expectancy:2",
+          "life_county_expectancy:3",
+          "life_county_expectancy:4"
+        ],
+        "rule_alerts": [],
+        "imported_review_findings": [
+          {
+            "check_id": "life_county_expectancy:1",
+            "label": "supported",
+            "reason": "Opening sentence identifies county-level observations. The unsupported later mention of city identifiers is an additional error outside this narrowly defined row-unit target."
+          }
+        ]
+      },
+      {
+        "sentence_id": "S2",
+        "text": "It includes key variables such as county names, populations from the year 2000, and life expectancy metrics for both females and males across four quarters.",
+        "sentence_sha256": "2dbc94b0133546582a517d7121d444a449c6a31147e65710694b0a40a56d712d",
+        "status": "contains_prior_reviewed_error",
+        "supporting_fact_ids": [
+          "life_county_expectancy:2"
+        ],
+        "rule_alerts": [
+          {
+            "rule": "possible_income_group_vs_calendar_period_mismatch",
+            "fact_ids": [
+              "life_county_expectancy:2",
+              "life_county_expectancy:4"
+            ],
+            "reason": "Reviewed grouping is income quartiles; sentence uses quarters in the life-expectancy description."
+          }
+        ],
+        "imported_review_findings": [
+          {
+            "check_id": "life_county_expectancy:2",
+            "label": "incorrect",
+            "reason": "Calls income groups four quarters."
+          }
+        ]
+      },
+      {
+        "sentence_id": "S3",
+        "text": "The dataset also features unique identifiers for states and cities, allowing for detailed geographic analysis.",
+        "sentence_sha256": "749fd807c4dc915751ce51f2d6d61260055ce8551148ea6d5ab5980afb1e6a3c",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S4",
+        "text": "Each column represents specific types of data, including population counts and life expectancy measures, which are essential for demographic studies and public health assessments.",
+        "sentence_sha256": "ada7f8485b0add02049ef855c98f1016ff13a0f7d6d0206ba9e37367c211837e",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      },
+      {
+        "sentence_id": "S5",
+        "text": "Overall, this dataset serves as a valuable resource for researchers and policymakers.",
+        "sentence_sha256": "d691134ebd3412f5dd96fde18beb0c7b586e33f07bcaf1eeac1b674c0a92b691",
+        "status": "unverified_sentence",
+        "supporting_fact_ids": [],
+        "rule_alerts": [],
+        "imported_review_findings": []
+      }
+    ],
+    "checklist": {
+      "row_unit": {
+        "fact_ids": [
+          "life_county_expectancy:1"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "population": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      },
+      "time": {
+        "fact_ids": [
+          "life_county_expectancy:2"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "measures": {
+        "fact_ids": [
+          "life_county_expectancy:2",
+          "life_county_expectancy:3"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "units": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      },
+      "denominator": {
+        "fact_ids": [],
+        "state": "not_established_in_packet"
+      },
+      "conditioning": {
+        "fact_ids": [
+          "life_county_expectancy:2",
+          "life_county_expectancy:4"
+        ],
+        "state": "reviewed_evidence_available"
+      },
+      "uncertainty": {
+        "fact_ids": [
+          "life_county_expectancy:4"
+        ],
+        "state": "reviewed_evidence_available"
+      }
+    },
+    "imported_target_reviews": [
+      {
+        "check_id": "life_county_expectancy:1",
+        "fact_id": "life_county_expectancy:1",
+        "target": "county row unit rather than city/CZ/state observations",
+        "label": "supported",
+        "reason": "Opening sentence identifies county-level observations. The unsupported later mention of city identifiers is an additional error outside this narrowly defined row-unit target.",
+        "excerpt": "across various counties in the United States",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "life_county_expectancy:2",
+        "fact_id": "life_county_expectancy:2",
+        "target": "income quartiles rather than calendar quarters",
+        "label": "incorrect",
+        "reason": "Calls income groups four quarters.",
+        "excerpt": "across four quarters",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "life_county_expectancy:3",
+        "fact_id": "life_county_expectancy:3",
+        "target": "both adjusted and unadjusted estimates",
+        "label": "omitted",
+        "reason": "No adjusted/unadjusted distinction.",
+        "excerpt": "",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      },
+      {
+        "check_id": "life_county_expectancy:4",
+        "fact_id": "life_county_expectancy:4",
+        "target": "uncertainty fields are standard errors",
+        "label": "omitted",
+        "reason": "No uncertainty-field definition.",
+        "excerpt": "",
+        "origin": "imported_prior_source_review_not_auto_judgment"
+      }
+    ],
+    "blocked_fact_ids": [],
+    "unreviewed_fact_ids": [],
+    "limitation": "Imported findings are existing source-review annotations, not automatic judgments. Unverified does not mean false. Category availability is not a semantic completeness score."
+  },
+  "edits": [
+    {
+      "operation": "keep",
+      "sentence_id": "S1",
+      "text": "This dataset contains demographic and spatial information across various counties in the United States, with a total of 1,559 rows and 49 columns.",
+      "fact_ids": [
+        "life_county_expectancy:1",
+        "life_county_expectancy:2",
+        "life_county_expectancy:3",
+        "life_county_expectancy:4"
+      ]
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S2",
+      "text": "It includes key variables such as county names, populations from the year 2000, and life expectancy metrics for both females and males across four quarters.",
+      "reason": "Not verified as a whole sentence",
+      "status": "contains_prior_reviewed_error"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S3",
+      "text": "The dataset also features unique identifiers for states and cities, allowing for detailed geographic analysis.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S4",
+      "text": "Each column represents specific types of data, including population counts and life expectancy measures, which are essential for demographic studies and public health assessments.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "remove_from_draft",
+      "sentence_id": "S5",
+      "text": "Overall, this dataset serves as a valuable resource for researchers and policymakers.",
+      "reason": "Not verified as a whole sentence",
+      "status": "unverified_sentence"
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "life_county_expectancy:1",
+      "text": "Each row represents a county of residence; CZ and state fields supply geographic identifiers for that county.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "by county of residence."
+        },
+        {
+          "page": 1,
+          "quote": "cz Commuting Zone ID"
+        },
+        {
+          "page": 1,
+          "quote": "state_id State FIPS"
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "life_county_expectancy:2",
+      "text": "Life expectancy is measured at age 40 for women and men in each quartile of the national income distribution.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "life expectancy point estimates and standard errors for men and women at age 40 for each quartile of the national income distribution"
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "life_county_expectancy:3",
+      "text": "le_raceadj_* contains race-adjusted estimates; le_agg_* contains unadjusted estimates.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Both race- adjusted and unadjusted estimates are reported."
+        },
+        {
+          "page": 1,
+          "quote": "le_raceadj_q1_F Female Life Expectancy by Income Quartile Race-Adjusted, Q1 le_agg_q1_F Unadjusted, Q1"
+        }
+      ]
+    },
+    {
+      "operation": "add_reviewed_fact",
+      "fact_id": "life_county_expectancy:4",
+      "text": "sd_le_* fields are standard errors of those life-expectancy estimates, with separate fields for income quartile, gender and adjustment status.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "sd_le_raceadj_q1_F Standard Error of Female Life Expectancy by Income Quartile Race-Adjusted, Q1 sd_le_agg_q1_F Unadjusted, Q1"
+        },
+        {
+          "page": 2,
+          "quote": "sd_le_raceadj_q1_M Standard Error of Male Life Expectancy by Income Quartile Race-Adjusted, Q1"
+        }
+      ]
+    }
+  ],
+  "included_fact_ids": [
+    "life_county_expectancy:1",
+    "life_county_expectancy:2",
+    "life_county_expectancy:3",
+    "life_county_expectancy:4"
+  ],
+  "omitted_reviewed_fact_ids": [],
+  "unresolved_essential_fact_ids": [],
+  "checklist": {
+    "row_unit": {
+      "fact_ids": [
+        "life_county_expectancy:1"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "life_county_expectancy:1"
+      ]
+    },
+    "population": {
+      "fact_ids": [],
+      "state": "not_established_in_packet",
+      "included_fact_ids": []
+    },
+    "time": {
+      "fact_ids": [
+        "life_county_expectancy:2"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "life_county_expectancy:2"
+      ]
+    },
+    "measures": {
+      "fact_ids": [
+        "life_county_expectancy:2",
+        "life_county_expectancy:3"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "life_county_expectancy:3",
+        "life_county_expectancy:2"
+      ]
+    },
+    "units": {
+      "fact_ids": [],
+      "state": "not_established_in_packet",
+      "included_fact_ids": []
+    },
+    "denominator": {
+      "fact_ids": [],
+      "state": "not_established_in_packet",
+      "included_fact_ids": []
+    },
+    "conditioning": {
+      "fact_ids": [
+        "life_county_expectancy:2",
+        "life_county_expectancy:4"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "life_county_expectancy:2",
+        "life_county_expectancy:4"
+      ]
+    },
+    "uncertainty": {
+      "fact_ids": [
+        "life_county_expectancy:4"
+      ],
+      "state": "reviewed_evidence_available",
+      "included_fact_ids": [
+        "life_county_expectancy:4"
+      ]
+    }
+  },
+  "independent_human_review_completed": false,
+  "method": "Deterministic assembly of reviewed facts with whole-sentence preservation. Not fresh model generation or an automatic semantic accuracy result."
+}

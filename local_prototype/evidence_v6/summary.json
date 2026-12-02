@@ -1,0 +1,24 @@
+{
+  "checks": 11,
+  "counts": {
+    "v4": {
+      "supported": 6,
+      "partial": 2,
+      "omitted": 3
+    },
+    "v5": {
+      "supported": 7,
+      "partial": 1,
+      "omitted": 3
+    },
+    "v6": {
+      "supported": 7,
+      "partial": 1,
+      "omitted": 3
+    }
+  },
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "generation_socket_attempts": 0,
+  "interpretation": "Unused tables/codebooks in known study families; modest targeted gain, not broad new-study generalization or independently rated accuracy."
+}

@@ -1,0 +1,19 @@
+{
+  "tests": 114,
+  "tests_passed": true,
+  "known_development_datasets": 10,
+  "fact_units_in_briefs": 77,
+  "all_below_120_words": true,
+  "reviewed_mapping_checks_passed": true,
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "generation_socket_attempts": 0,
+  "original_evaluated_descriptions_preserved": true,
+  "module_hashes": {
+    "revision_policy_v2.py": "e0c443910d20310889d8a6774807aa9bc84cab961e4c6a7bf03ef3742ec7a0ac",
+    "prepare_retention_packets.py": "b0b56facc2ece369fea68b31ee1d1fbe2bb293672ab352a26807e172bc73a3d6",
+    "run_retention_revision.py": "5e92384259813c2031fdf84e6af977f56a74447920d9d6c64909af87503320f5",
+    "evaluate_retention_revision.py": "84796d5c481d6db3b3264bc2cc58e2b470e33355fd0ac6e2f5f18704812f0d6f"
+  },
+  "limitation": "Assembly/provenance/regression checks, not an independent semantic evaluation."
+}

@@ -1,0 +1,311 @@
+{
+  "packet_sha256": "a85f97ce0f084fe3254ee67b71336a06890d68aa11dbb5629157120f9514726f",
+  "verification": {
+    "csv_sha256": "174862d1ebedc009cde7945ac455d476fd7b6e3c39b3e82852ada5b6b94ba4a3",
+    "documentation_sha256": "8923d34722f3dadf5eac03f5484185713f227aa614e749b43dfaa947de2e67c8",
+    "verified_quotes": 12,
+    "observed_rows": 423,
+    "observed_columns": 17,
+    "source_files_verified": true,
+    "csv_checks": [],
+    "packet_sha256": "2d0624626ddd0a8b2715acb0ff0b567ec0fc9196bbddcc927efb5c94b5c4fb81"
+  },
+  "version": "2.0",
+  "status": "draft_requires_review",
+  "description": "This dataset contains 423 rows and 17 columns. Rows are colleges/clusters identified by super_opeid. inventor measures the share of students who are inventors; total_patents and total_cites count their granted patents and citations. count_pq1\u20135 count students by parent income quintile; inventor_pq1\u20135 give within-quintile inventor shares. College assignment uses longest attendance at ages 19\u201322; birth cohorts are 1980\u20131984. instnm identifies institution/cluster names. The sample includes U.S. citizens as of 2013. Inventors are listed on applications (2001\u20132012) or grants (1996\u20132014). Colleges with fewer than ten inventors are omitted.",
+  "full_description": "This dataset contains 423 rows and 17 columns. Each row represents a college or institution cluster, identified by super_opeid. inventor measures the share of students who are inventors; total_patents and total_cites are totals of patents granted to students and citations received. count_pq1 through count_pq5 count students by parental income quintile, while inventor_pq1 through inventor_pq5 give inventor shares within those groups. Students are assigned to the college they attended longest during ages 19\u201322; the sample covers the 1980\u20131984 birth cohorts. instnm identifies institution/cluster names. The sample includes U.S. citizens as of 2013. Inventors are listed on applications (2001\u20132012) or grants (1996\u20132014). Colleges with fewer than ten inventors are omitted.",
+  "word_budget": 120,
+  "brief_words": 85,
+  "full_words": 108,
+  "brief_characters": 641,
+  "full_characters": 776,
+  "included_fact_ids": [
+    "inventors_college:1",
+    "inventors_college:2",
+    "inventors_college:3",
+    "inventors_college:4",
+    "inventors_college:citizenship",
+    "inventors_college:exclusion",
+    "inventors_college:inventor_window",
+    "inventors_college:name"
+  ],
+  "full_included_fact_ids": [
+    "inventors_college:1",
+    "inventors_college:2",
+    "inventors_college:3",
+    "inventors_college:4",
+    "inventors_college:name",
+    "inventors_college:citizenship",
+    "inventors_college:inventor_window",
+    "inventors_college:exclusion"
+  ],
+  "brief_omissions": [],
+  "unreviewed_fact_ids": [],
+  "edit_trace": [
+    {
+      "fact_id": "inventors_college:1",
+      "variant_id": "compact",
+      "text": "Rows are colleges/clusters identified by super_opeid.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is one row in this table for each college."
+        },
+        {
+          "page": 2,
+          "quote": "super_opeid Institution OPEID / Cluster ID when combining multiple OPEIDs"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "inventors_college:2",
+      "variant_id": "compact",
+      "text": "inventor measures the share of students who are inventors; total_patents and total_cites count their granted patents and citations.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "inventor Share of inventors among students"
+        },
+        {
+          "page": 2,
+          "quote": "total_patents Total number of patents granted to students total_cites Total number of patent citations obtained by students"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "inventors_college:3",
+      "variant_id": "compact",
+      "text": "count_pq1\u20135 count students by parent income quintile; inventor_pq1\u20135 give within-quintile inventor shares.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "count_pq_[quintile] Number of students with parents in quintile [quintile] of the income distribution"
+        },
+        {
+          "page": 2,
+          "quote": "inventor_pq_[quintile] Share of inventors among students with parents in quintile [quintile] of the income distribution"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "inventors_college:4",
+      "variant_id": "compact",
+      "text": "College assignment uses longest attendance at ages 19\u201322; birth cohorts are 1980\u20131984.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "the institution the child attended for the greatest amount of time during the four calendar years in which the child turned 19-22."
+        },
+        {
+          "page": 1,
+          "quote": "The sample includes all children born in the 1980-84 birth cohorts"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "inventors_college:name",
+      "variant_id": "compact",
+      "text": "instnm identifies institution/cluster names.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "instnm Name of Institution / Super-OPEID Cluster"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "the institution's name",
+          "baseline_sha256": "ac2604e0d919a55941d3b285aad2e26055fe1cbc6bb5fe802c7c7edb75683a76"
+        }
+      ],
+      "reason": "retained_original_detail"
+    },
+    {
+      "fact_id": "inventors_college:citizenship",
+      "variant_id": "compact",
+      "text": "The sample includes U.S. citizens as of 2013.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "We restrict the sample to U.S. citizens as of 2013"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    },
+    {
+      "fact_id": "inventors_college:inventor_window",
+      "variant_id": "compact",
+      "text": "Inventors are listed on applications (2001\u20132012) or grants (1996\u20132014).",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "listed on a patent application between 2001 and 2012 or grant between 1996 and 2014"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    },
+    {
+      "fact_id": "inventors_college:exclusion",
+      "variant_id": "compact",
+      "text": "Colleges with fewer than ten inventors are omitted.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Colleges with less than 10 inventors are omitted."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    }
+  ],
+  "full_edit_trace": [
+    {
+      "fact_id": "inventors_college:1",
+      "variant_id": "full",
+      "text": "Each row represents a college or institution cluster, identified by super_opeid.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is one row in this table for each college."
+        },
+        {
+          "page": 2,
+          "quote": "super_opeid Institution OPEID / Cluster ID when combining multiple OPEIDs"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "inventors_college:2",
+      "variant_id": "full",
+      "text": "inventor measures the share of students who are inventors; total_patents and total_cites are totals of patents granted to students and citations received.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "inventor Share of inventors among students"
+        },
+        {
+          "page": 2,
+          "quote": "total_patents Total number of patents granted to students total_cites Total number of patent citations obtained by students"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "inventors_college:3",
+      "variant_id": "full",
+      "text": "count_pq1 through count_pq5 count students by parental income quintile, while inventor_pq1 through inventor_pq5 give inventor shares within those groups.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "count_pq_[quintile] Number of students with parents in quintile [quintile] of the income distribution"
+        },
+        {
+          "page": 2,
+          "quote": "inventor_pq_[quintile] Share of inventors among students with parents in quintile [quintile] of the income distribution"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "inventors_college:4",
+      "variant_id": "full",
+      "text": "Students are assigned to the college they attended longest during ages 19\u201322; the sample covers the 1980\u20131984 birth cohorts.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "the institution the child attended for the greatest amount of time during the four calendar years in which the child turned 19-22."
+        },
+        {
+          "page": 1,
+          "quote": "The sample includes all children born in the 1980-84 birth cohorts"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "inventors_college:name",
+      "variant_id": "full",
+      "text": "instnm identifies institution/cluster names.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "instnm Name of Institution / Super-OPEID Cluster"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "the institution's name",
+          "baseline_sha256": "ac2604e0d919a55941d3b285aad2e26055fe1cbc6bb5fe802c7c7edb75683a76"
+        }
+      ],
+      "reason": "retained_original_detail"
+    },
+    {
+      "fact_id": "inventors_college:citizenship",
+      "variant_id": "full",
+      "text": "The sample includes U.S. citizens as of 2013.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "We restrict the sample to U.S. citizens as of 2013"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    },
+    {
+      "fact_id": "inventors_college:inventor_window",
+      "variant_id": "full",
+      "text": "Inventors are listed on applications (2001\u20132012) or grants (1996\u20132014).",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "listed on a patent application between 2001 and 2012 or grant between 1996 and 2014"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    },
+    {
+      "fact_id": "inventors_college:exclusion",
+      "variant_id": "full",
+      "text": "Colleges with fewer than ten inventors are omitted.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Colleges with less than 10 inventors are omitted."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    }
+  ],
+  "dimension_statements": 1,
+  "duplicate_sentences": [],
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "limitation": "Known, assistant-reviewed fact and wording bank. Coverage counts are assembly/retention checks, not independent semantic accuracy. The full view has no comparable word cap; assess the brief separately."
+}

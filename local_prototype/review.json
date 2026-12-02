@@ -1,0 +1,282 @@
+{
+  "method": "Codex source-based semantic review after generation. The same assistant developed the rules and assessed the results; no independent/blind rater. Evidence copying is assessed separately from contextual support. Baseline column-name lists do not count as semantic definitions.",
+  "reviews": [
+    {
+      "version": "v1",
+      "dataset_id": "credit_county",
+      "checks": [
+        {
+          "check_id": "credit_county:row_unit",
+          "baseline_label": "omitted",
+          "prototype_label": "partial",
+          "reason": "E1 names the joint geography/race/parent-percentile structure but does not resolve county versus CZ."
+        },
+        {
+          "check_id": "credit_county:score_definition",
+          "baseline_label": "omitted",
+          "prototype_label": "omitted",
+          "reason": "No Vantage score definition."
+        },
+        {
+          "check_id": "credit_county:cohort",
+          "baseline_label": "omitted",
+          "prototype_label": "omitted",
+          "reason": "No birth cohorts or outcome year."
+        },
+        {
+          "check_id": "credit_county:parent_percentile",
+          "baseline_label": "omitted",
+          "prototype_label": "omitted",
+          "reason": "No percentile values or -9 code explanation."
+        }
+      ],
+      "excerpt_review": [
+        {
+          "evidence_id": "E1",
+          "label": "ambiguous",
+          "reason": "Correct shared-codebook sentence leaves the county/CZ alternative unresolved for this file."
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "dataset_id": "student_loan_cz",
+      "checks": [
+        {
+          "check_id": "student_loan_cz:row_unit",
+          "baseline_label": "omitted",
+          "prototype_label": "partial",
+          "reason": "E1 names the joint grouping but leaves county versus CZ unresolved."
+        },
+        {
+          "check_id": "student_loan_cz:loan_definition",
+          "baseline_label": "omitted",
+          "prototype_label": "omitted",
+          "reason": "No student-loan measure definition."
+        },
+        {
+          "check_id": "student_loan_cz:cohort",
+          "baseline_label": "omitted",
+          "prototype_label": "omitted",
+          "reason": "No birth cohorts or measurement year."
+        },
+        {
+          "check_id": "student_loan_cz:parent_percentile",
+          "baseline_label": "omitted",
+          "prototype_label": "omitted",
+          "reason": "No percentile values or average-code definition."
+        }
+      ],
+      "excerpt_review": [
+        {
+          "evidence_id": "E1",
+          "label": "ambiguous",
+          "reason": "Shared-codebook row grouping is not specialized to this CZ file."
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "dataset_id": "selective_colleges",
+      "checks": [
+        {
+          "check_id": "selective_colleges:row_unit",
+          "baseline_label": "omitted",
+          "prototype_label": "supported",
+          "reason": "E2 states college and parental-income-bin grouping."
+        },
+        {
+          "check_id": "selective_colleges:sample",
+          "baseline_label": "omitted",
+          "prototype_label": "supported",
+          "reason": "E2 states the U.S. SAT/ACT sample, years and parent linkage."
+        },
+        {
+          "check_id": "selective_colleges:conditional_rate",
+          "baseline_label": "omitted",
+          "prototype_label": "supported",
+          "reason": "E3 gives the exact relative attendance/application ratio."
+        },
+        {
+          "check_id": "selective_colleges:uncertainty",
+          "baseline_label": "omitted",
+          "prototype_label": "supported",
+          "reason": "E1 defines the stderr family as standard error."
+        }
+      ],
+      "excerpt_review": [
+        {
+          "evidence_id": "E1",
+          "label": "supported",
+          "reason": "Definition or contextual statement applies to this released table."
+        },
+        {
+          "evidence_id": "E2",
+          "label": "supported",
+          "reason": "Definition or contextual statement applies to this released table."
+        },
+        {
+          "evidence_id": "E3",
+          "label": "supported",
+          "reason": "Definition or contextual statement applies to this released table."
+        },
+        {
+          "evidence_id": "E4",
+          "label": "unsupported",
+          "reason": "Truncated phrase ends with Only and lacks the full test-score-band definition."
+        },
+        {
+          "evidence_id": "E5",
+          "label": "supported",
+          "reason": "Definition or contextual statement applies to this released table."
+        },
+        {
+          "evidence_id": "E6",
+          "label": "supported",
+          "reason": "Definition or contextual statement applies to this released table."
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "dataset_id": "gender_childhood_cz",
+      "checks": [
+        {
+          "check_id": "gender_childhood_cz:row_population",
+          "baseline_label": "omitted",
+          "prototype_label": "supported",
+          "reason": "E1 explains childhood CZ, age 30 and permanent-resident parents."
+        },
+        {
+          "check_id": "gender_childhood_cz:grouping",
+          "baseline_label": "omitted",
+          "prototype_label": "supported",
+          "reason": "E1 specifies gender and parental-income quintile."
+        },
+        {
+          "check_id": "gender_childhood_cz:employment_definition",
+          "baseline_label": "omitted",
+          "prototype_label": "omitted",
+          "reason": "No positive-W-2 employment definition."
+        },
+        {
+          "check_id": "gender_childhood_cz:uncertainty",
+          "baseline_label": "omitted",
+          "prototype_label": "omitted",
+          "reason": "No definition of outcome estimator variance as squared standard error."
+        }
+      ],
+      "excerpt_review": [
+        {
+          "evidence_id": "E1",
+          "label": "supported",
+          "reason": "Complete introductory description applies to this table."
+        },
+        {
+          "evidence_id": "E2",
+          "label": "contradicted",
+          "reason": "The parser attaches the neighboring causal-effect definition to e_rank_b_kir26, which is an expected income-rank level."
+        },
+        {
+          "evidence_id": "E3",
+          "label": "contradicted",
+          "reason": "The parser appends the neighboring child-outcome definition to pop2000, a CZ population count."
+        },
+        {
+          "evidence_id": "E4",
+          "label": "unsupported",
+          "reason": "Bibliographic fragment supplies no definition of the causal-effect field."
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "dataset_id": "hope_vi_candidates",
+      "checks": [
+        {
+          "check_id": "hope_vi_candidates:row_unit",
+          "baseline_label": "omitted",
+          "prototype_label": "partial",
+          "reason": "E1 establishes one row per tract, but omits the target's 2010 FIPS identifier definition."
+        },
+        {
+          "check_id": "hope_vi_candidates:selection",
+          "baseline_label": "omitted",
+          "prototype_label": "supported",
+          "reason": "E2 states the low-income/low-opportunity selection and higher-opportunity neighbors."
+        },
+        {
+          "check_id": "hope_vi_candidates:poverty_period",
+          "baseline_label": "omitted",
+          "prototype_label": "omitted",
+          "reason": "No ACS 2019\u20132023 period or percentage-unit definition."
+        },
+        {
+          "check_id": "hope_vi_candidates:mobility_definition",
+          "baseline_label": "omitted",
+          "prototype_label": "omitted",
+          "reason": "No household-rank-at-parent-p25 definition."
+        }
+      ],
+      "excerpt_review": [
+        {
+          "evidence_id": "E1",
+          "label": "supported",
+          "reason": "The source states one row per Census tract."
+        },
+        {
+          "evidence_id": "E2",
+          "label": "supported",
+          "reason": "The selected sample description and 1,333-tract count match the codebook and observed CSV."
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "dataset_id": "changing_opportunity_national",
+      "checks": [
+        {
+          "check_id": "changing_opportunity_national:row_unit",
+          "baseline_label": "omitted",
+          "prototype_label": "supported",
+          "reason": "E1 and E2 establish one row per birth cohort and the 1978\u20131992 range."
+        },
+        {
+          "check_id": "changing_opportunity_national:conditioning",
+          "baseline_label": "omitted",
+          "prototype_label": "supported",
+          "reason": "E1 and E3 state national race/gender predictions at all five parent percentiles."
+        },
+        {
+          "check_id": "changing_opportunity_national:income_ranks",
+          "baseline_label": "omitted",
+          "prototype_label": "omitted",
+          "reason": "No explanation of household versus individual income ranks or age 27."
+        },
+        {
+          "check_id": "changing_opportunity_national:employment_age",
+          "baseline_label": "omitted",
+          "prototype_label": "omitted",
+          "reason": "No definition of child employment measured at age 27."
+        }
+      ],
+      "excerpt_review": [
+        {
+          "evidence_id": "E1",
+          "label": "supported",
+          "reason": "Complete first-page context is applicable to this table."
+        },
+        {
+          "evidence_id": "E2",
+          "label": "supported",
+          "reason": "Complete first-page context is applicable to this table."
+        },
+        {
+          "evidence_id": "E3",
+          "label": "supported",
+          "reason": "Complete first-page context is applicable to this table."
+        }
+      ]
+    }
+  ]
+}

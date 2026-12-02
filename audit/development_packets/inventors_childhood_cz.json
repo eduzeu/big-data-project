@@ -1,0 +1,148 @@
+{
+  "dataset_id": "inventors_childhood_cz",
+  "baseline_origin": "saved_original_AutoDDG_csv_baseline",
+  "baseline": "This dataset contains 741 rows and 140 columns, focusing on various metrics related to cities across the United States. It includes unique identifiers for cities, state names, and abbreviations, along with numerical values such as kid counts and inventor metrics. The dataset features a range of measurements, with some columns representing general numerical values and others specifically related to inventor categories. Notably, the data includes spatial information at both city and state levels, enhancing its utility for geographic analysis. Missing values are present in several columns, indicating areas for potential data improvement.",
+  "baseline_sha256": "5550417ee7d30f9176f20ced7d25510784a2767cbf1bae0e7b773e8b2a259c06",
+  "reviews_description_sha256": "5550417ee7d30f9176f20ced7d25510784a2767cbf1bae0e7b773e8b2a259c06",
+  "csv_filename": "table_1a.csv",
+  "baseline_generation_sha256": "459e259ff2588130c7a2856b7642b648de9330e32c5e471d2ec3a0c28766746b",
+  "upstream_review_sha256": "00cd18218badb5834464a31c4069730750f87d84a8d891f2f0cba5378e34e187",
+  "csv_sha256": "a61602947f9705dfdb87fd55b9fc42affaa6ef397700f31b712c1fb1a0337b8b",
+  "documentation": {
+    "filename": "Inventors-Codebook-Table-1.pdf",
+    "sha256": "69b60f257a75806bf9d0c761288c3273a3ca80150ac47df9b9e77fdd2f313e16",
+    "same_source_folder": true
+  },
+  "rows": 741,
+  "columns": 140,
+  "facts": [
+    {
+      "fact_id": "inventors_childhood_cz:1",
+      "text": "Each row represents a childhood commuting zone, identified by par_cz; par_state records its associated state.",
+      "categories": [
+        "row_unit"
+      ],
+      "essential": true,
+      "priority": 0,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "par_cz Childhood commuting zone of residence"
+        },
+        {
+          "page": 2,
+          "quote": "par_state Childhood state Federal Information Processing Standard (FIPS) code"
+        }
+      ]
+    },
+    {
+      "fact_id": "inventors_childhood_cz:2",
+      "text": "inventor is the share of children who become inventors, with separate gender and technology-category outcomes.",
+      "categories": [
+        "measures",
+        "denominator"
+      ],
+      "essential": true,
+      "priority": 1,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "inventor Share of children who go on to become inventors"
+        },
+        {
+          "page": 2,
+          "quote": "inventor_cat_[c] Share of children who patent in technology category [c]."
+        },
+        {
+          "page": 2,
+          "quote": "[outcome]_g_m Identical to variable [outcome], but restricting the sample to males."
+        }
+      ]
+    },
+    {
+      "fact_id": "inventors_childhood_cz:3",
+      "text": "Parent-income breakdowns use quintiles; parent ranks are based on mean household income during 1996\u20132000 within birth cohort.",
+      "categories": [
+        "conditioning",
+        "time"
+      ],
+      "essential": true,
+      "priority": 2,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "mean household income from 1996 to 2000 relative to other parents with children in the same birth cohor t."
+        },
+        {
+          "page": 1,
+          "quote": "by parent income quintile."
+        }
+      ]
+    },
+    {
+      "fact_id": "inventors_childhood_cz:4",
+      "text": "top5cit concerns highly cited inventors: the top 5% of inventors ranked by their total patent citations by 2014 within birth cohort.",
+      "categories": [
+        "measures",
+        "population",
+        "time"
+      ],
+      "essential": true,
+      "priority": 3,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "among the 5% of inventors with the most patent citations by 2014 within his birth cohort."
+        }
+      ]
+    }
+  ],
+  "sentence_reviews": [],
+  "coverage_review": [
+    {
+      "check_id": "inventors_childhood_cz:1",
+      "fact_id": "inventors_childhood_cz:1",
+      "target": "childhood CZ row unit rather than cities",
+      "label": "incorrect",
+      "reason": "Calls CZs cities and implies city/state row resolutions.",
+      "excerpt": "cities across the United States",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "inventors_childhood_cz:2",
+      "fact_id": "inventors_childhood_cz:2",
+      "target": "share of children becoming inventors",
+      "label": "partial",
+      "reason": "Mentions inventor metrics without defining a share.",
+      "excerpt": "kid counts and inventor metrics",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "inventors_childhood_cz:3",
+      "fact_id": "inventors_childhood_cz:3",
+      "target": "parent income quintiles",
+      "label": "omitted",
+      "reason": "No parent income quintiles.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "inventors_childhood_cz:4",
+      "fact_id": "inventors_childhood_cz:4",
+      "target": "highly cited inventor ranking rather than patent ranking",
+      "label": "omitted",
+      "reason": "No highly cited inventor definition.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    }
+  ],
+  "limitation": "Known development facts and reviews reused from manual_v1; this is a workflow test, not a new accuracy benchmark."
+}

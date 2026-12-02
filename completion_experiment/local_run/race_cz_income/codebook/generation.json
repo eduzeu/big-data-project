@@ -1,0 +1,21 @@
+{
+  "dataset_id": "race_cz_income",
+  "condition": "codebook",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 10302,
+  "output_tokens": 320,
+  "hit_token_limit": true,
+  "seconds": 26.661870290998195,
+  "words": 137,
+  "request_sha256": "7c395261b3e7e206a1bc4a28dfc377ec0ca3493c22f31da7bc6fe00573121950",
+  "description_sha256": "38d99e75f04bfa34650430d015612c4e93fdc64b145b9159017efa411fb46ba8",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 320
+}

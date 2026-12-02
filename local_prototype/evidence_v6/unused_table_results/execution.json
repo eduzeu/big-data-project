@@ -1,0 +1,112 @@
+{
+  "manifest_sha256": "9095ce632d5efe97cfbcd56159835176adcc853325ffef2a1ca3eed7b94a6d32",
+  "modules": {
+    "evidence_pipeline_v6.py": "b23a307f81290e5ec21f9f63d2f0f48de0297b0664c3497e34e617af400e71c6",
+    "evidence_pipeline_v5.py": "afb31af1f35297bda50e37dec29d2f95f852f2df537ae08ce4b9101010e5e2bf",
+    "fact_selection.py": "d50ea653993f30fa7ac99bc1edd15b93cd10b31ca2b52778ae205297d08e8138",
+    "structured_codebook_v3.py": "2b3d61da63b57da27fa266e5914de0c08cef629d2b1715988c83454f58727b72",
+    "local_codebook.py": "0a1afca5c1f9e7615fc673a7227fcf2400780ae75c24d492a256d5521a318e48",
+    "run_evidence_pipeline_v6.py": "6acf14a4514cfabd0e27d5a8506f5158c6ad1a65b265c43d3ea7039f64866de4"
+  },
+  "results": [
+    {
+      "dataset_id": "atlas_income_crosswalk",
+      "conditions": {
+        "v4": {
+          "words": 75,
+          "records": 10,
+          "verified_spans": 10,
+          "selected_evidence": [
+            "E1",
+            "E4",
+            "E5",
+            "E6",
+            "E7",
+            "E8",
+            "E10"
+          ]
+        },
+        "v5": {
+          "words": 86,
+          "records": 9,
+          "verified_spans": 9,
+          "selected_evidence": [
+            "E1",
+            "E3",
+            "E4",
+            "E5",
+            "E6",
+            "E7",
+            "E8",
+            "E9"
+          ]
+        },
+        "v6": {
+          "words": 86,
+          "records": 9,
+          "verified_spans": 9,
+          "selected_evidence": [
+            "E1",
+            "E3",
+            "E4",
+            "E5",
+            "E6",
+            "E7",
+            "E8",
+            "E9"
+          ]
+        }
+      },
+      "socket_attempts": 0,
+      "model_calls": 0,
+      "paid_api_calls": 0
+    },
+    {
+      "dataset_id": "race_education_transitions",
+      "conditions": {
+        "v4": {
+          "words": 117,
+          "records": 9,
+          "verified_spans": 9,
+          "selected_evidence": [
+            "E1",
+            "E2",
+            "E3",
+            "E7",
+            "E8",
+            "E9"
+          ]
+        },
+        "v5": {
+          "words": 117,
+          "records": 17,
+          "verified_spans": 17,
+          "selected_evidence": [
+            "E1",
+            "E2",
+            "E3",
+            "E7",
+            "E8",
+            "E9"
+          ]
+        },
+        "v6": {
+          "words": 117,
+          "records": 17,
+          "verified_spans": 17,
+          "selected_evidence": [
+            "E1",
+            "E2",
+            "E3",
+            "E7",
+            "E8",
+            "E9"
+          ]
+        }
+      },
+      "socket_attempts": 0,
+      "model_calls": 0,
+      "paid_api_calls": 0
+    }
+  ]
+}

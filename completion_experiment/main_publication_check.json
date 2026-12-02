@@ -1,0 +1,24 @@
+{
+  "base_main_commit": "b862504",
+  "source_feature_commit": "0eb2855",
+  "publication_method": "New technical-only commit based on main; no merge of manuscript-bearing feature history.",
+  "excluded_directories": [
+    "report",
+    "presentation"
+  ],
+  "excluded_authoring_files": [
+    "SUBMISSION_CHECKLIST.md",
+    "completion_experiment/WRITING_PACKET.md",
+    "completion_experiment/GUIDELINES_CHECK.md",
+    "completion_experiment/PROPOSAL_ALIGNMENT.md"
+  ],
+  "tests_run": 125,
+  "passed": 120,
+  "skipped_external_corpus_tests": 5,
+  "saved_replay_passed": true,
+  "final_local_summary_matches_source": true,
+  "frozen_inputs_and_saved_evaluation_preserved": true,
+  "relative_markdown_links_valid": true,
+  "paper_or_slide_documents_present": false,
+  "new_paid_calls": 0
+}

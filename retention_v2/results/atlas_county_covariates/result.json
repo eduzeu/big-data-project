@@ -1,0 +1,361 @@
+{
+  "packet_sha256": "08bb4c2acf08b1b5977213c9683717abed36b60c53916de4b5164c34d42d2da8",
+  "verification": {
+    "csv_sha256": "4eb4f2f89292eb8f1d299bf104f870247ec432fe572a46e42fda89ec5ac98416",
+    "documentation_sha256": "1f93915a6f478f92f392a911bff6e06b7d14b714ab83d1b0491e513ee2b1479b",
+    "verified_quotes": 14,
+    "observed_rows": 3221,
+    "observed_columns": 35,
+    "source_files_verified": true,
+    "csv_checks": [],
+    "packet_sha256": "0bf2b7287d285dd4d2f6e896a3dc91c6fc97a50156d2e9b1d688d6885491c9a7"
+  },
+  "version": "2.0",
+  "status": "draft_requires_review",
+  "description": "This dataset contains 3,221 rows and 35 columns. Rows are counties identified by state/county FIPS. Household income measures include means/medians; poverty is the share below the federal poverty line. hhinc_mean2000 uses Census 2000; med_hhinc2016 uses ACS 2012\u20132016; job_density_2013 measures jobs per square mile. County values generally population-weight tract means, except ann_avg_job_growth_2004_2013, job_density_2013 and popdensity. Commute time covers workers over 16 in Census 2000. College-attainment shares concern adults aged 25 or older. Population measures include density, race shares and household structure. Job growth is annualized over 2004\u20132013.",
+  "full_description": "This dataset contains 3,221 rows and 35 columns. Each row represents one county, identified by state and county FIPS codes. Income fields include mean and median household income; poverty fields measure the share of individuals below the federal poverty line. Dates vary by measure: hhinc_mean2000 uses the 2000 Census, med_hhinc2016 uses the 2012\u20132016 ACS, and job_density_2013 measures jobs per square mile. County covariates generally use population-weighted tract means; exceptions are ann_avg_job_growth_2004_2013, job_density_2013 and popdensity. Commute time covers workers over 16 in Census 2000. College-attainment shares concern adults aged 25 or older. Population measures include density, race shares and household structure. Job growth is annualized over 2004\u20132013.",
+  "word_budget": 120,
+  "brief_words": 86,
+  "full_words": 106,
+  "brief_characters": 667,
+  "full_characters": 778,
+  "included_fact_ids": [
+    "atlas_county_covariates:1",
+    "atlas_county_covariates:2",
+    "atlas_county_covariates:3",
+    "atlas_county_covariates:4",
+    "atlas_county_covariates:commute",
+    "atlas_county_covariates:education",
+    "atlas_county_covariates:job_growth",
+    "atlas_county_covariates:population_fields"
+  ],
+  "full_included_fact_ids": [
+    "atlas_county_covariates:1",
+    "atlas_county_covariates:2",
+    "atlas_county_covariates:3",
+    "atlas_county_covariates:4",
+    "atlas_county_covariates:commute",
+    "atlas_county_covariates:education",
+    "atlas_county_covariates:population_fields",
+    "atlas_county_covariates:job_growth"
+  ],
+  "brief_omissions": [],
+  "unreviewed_fact_ids": [],
+  "edit_trace": [
+    {
+      "fact_id": "atlas_county_covariates:1",
+      "variant_id": "compact",
+      "text": "Rows are counties identified by state/county FIPS.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Each county is uniquely identified by two identifiers \u2013 state and county (2010 FIPS)."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "atlas_county_covariates:2",
+      "variant_id": "compact",
+      "text": "Household income measures include means/medians; poverty is the share below the federal poverty line.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "hhinc_mean2000 Mean household income."
+        },
+        {
+          "page": 2,
+          "quote": "med_hhinc[year] Median household income."
+        },
+        {
+          "page": 3,
+          "quote": "Share of individuals in the county below the federal poverty line"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "atlas_county_covariates:3",
+      "variant_id": "compact",
+      "text": "hhinc_mean2000 uses Census 2000; med_hhinc2016 uses ACS 2012\u20132016; job_density_2013 measures jobs per square mile.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "hhinc_mean2000 Mean household income. Obtained from 2000 Decennial Census"
+        },
+        {
+          "page": 2,
+          "quote": "the data for 2016 comes from the 2012-2016 American Community Survey."
+        },
+        {
+          "page": 2,
+          "quote": "job_density_2013 Number of jobs per square mile in each county."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "atlas_county_covariates:4",
+      "variant_id": "compact",
+      "text": "County values generally population-weight tract means, except ann_avg_job_growth_2004_2013, job_density_2013 and popdensity.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "All county-level covariates are computed as the population weighted means of the corresponding tract-level covariate, except for: ann_avg_job_growth_2004_2013, job_density_2013, and popdensity."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "atlas_county_covariates:commute",
+      "variant_id": "compact",
+      "text": "Commute time covers workers over 16 in Census 2000.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "Mean commute time for workers over 16 years old in the county"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "commuting times",
+          "baseline_sha256": "c2d18aca2ac6cfece994d413fbeea84af59fec2addec209d16bbf11b263a23af"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "atlas_county_covariates:education",
+      "variant_id": "compact",
+      "text": "College-attainment shares concern adults aged 25 or older.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "Number of people aged 25 or older who have a bachelor's degree"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "educational attainment",
+          "baseline_sha256": "c2d18aca2ac6cfece994d413fbeea84af59fec2addec209d16bbf11b263a23af"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "atlas_county_covariates:population_fields",
+      "variant_id": "compact",
+      "text": "Population measures include density, race shares and household structure.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 3,
+          "quote": "Number of residents per square mile"
+        },
+        {
+          "kind": "pdf",
+          "page": 3,
+          "quote": "Racial Shares in the decennial Census."
+        },
+        {
+          "kind": "pdf",
+          "page": 3,
+          "quote": "households with own children present"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "population demographics",
+          "baseline_sha256": "c2d18aca2ac6cfece994d413fbeea84af59fec2addec209d16bbf11b263a23af"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "atlas_county_covariates:job_growth",
+      "variant_id": "compact",
+      "text": "Job growth is annualized over 2004\u20132013.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Average annualized job growth rate over the time period 2004 to 2013."
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "job growth statistics",
+          "baseline_sha256": "c2d18aca2ac6cfece994d413fbeea84af59fec2addec209d16bbf11b263a23af"
+        }
+      ],
+      "reason": "retained_original_information"
+    }
+  ],
+  "full_edit_trace": [
+    {
+      "fact_id": "atlas_county_covariates:1",
+      "variant_id": "full",
+      "text": "Each row represents one county, identified by state and county FIPS codes.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Each county is uniquely identified by two identifiers \u2013 state and county (2010 FIPS)."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "atlas_county_covariates:2",
+      "variant_id": "full",
+      "text": "Income fields include mean and median household income; poverty fields measure the share of individuals below the federal poverty line.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "hhinc_mean2000 Mean household income."
+        },
+        {
+          "page": 2,
+          "quote": "med_hhinc[year] Median household income."
+        },
+        {
+          "page": 3,
+          "quote": "Share of individuals in the county below the federal poverty line"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "atlas_county_covariates:3",
+      "variant_id": "full",
+      "text": "Dates vary by measure: hhinc_mean2000 uses the 2000 Census, med_hhinc2016 uses the 2012\u20132016 ACS, and job_density_2013 measures jobs per square mile.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "hhinc_mean2000 Mean household income. Obtained from 2000 Decennial Census"
+        },
+        {
+          "page": 2,
+          "quote": "the data for 2016 comes from the 2012-2016 American Community Survey."
+        },
+        {
+          "page": 2,
+          "quote": "job_density_2013 Number of jobs per square mile in each county."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "atlas_county_covariates:4",
+      "variant_id": "full",
+      "text": "County covariates generally use population-weighted tract means; exceptions are ann_avg_job_growth_2004_2013, job_density_2013 and popdensity.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "All county-level covariates are computed as the population weighted means of the corresponding tract-level covariate, except for: ann_avg_job_growth_2004_2013, job_density_2013, and popdensity."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "atlas_county_covariates:commute",
+      "variant_id": "full",
+      "text": "Commute time covers workers over 16 in Census 2000.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "Mean commute time for workers over 16 years old in the county"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "commuting times",
+          "baseline_sha256": "c2d18aca2ac6cfece994d413fbeea84af59fec2addec209d16bbf11b263a23af"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "atlas_county_covariates:education",
+      "variant_id": "full",
+      "text": "College-attainment shares concern adults aged 25 or older.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "Number of people aged 25 or older who have a bachelor's degree"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "educational attainment",
+          "baseline_sha256": "c2d18aca2ac6cfece994d413fbeea84af59fec2addec209d16bbf11b263a23af"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "atlas_county_covariates:population_fields",
+      "variant_id": "full",
+      "text": "Population measures include density, race shares and household structure.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 3,
+          "quote": "Number of residents per square mile"
+        },
+        {
+          "kind": "pdf",
+          "page": 3,
+          "quote": "Racial Shares in the decennial Census."
+        },
+        {
+          "kind": "pdf",
+          "page": 3,
+          "quote": "households with own children present"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "population demographics",
+          "baseline_sha256": "c2d18aca2ac6cfece994d413fbeea84af59fec2addec209d16bbf11b263a23af"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "atlas_county_covariates:job_growth",
+      "variant_id": "full",
+      "text": "Job growth is annualized over 2004\u20132013.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Average annualized job growth rate over the time period 2004 to 2013."
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "job growth statistics",
+          "baseline_sha256": "c2d18aca2ac6cfece994d413fbeea84af59fec2addec209d16bbf11b263a23af"
+        }
+      ],
+      "reason": "retained_original_information"
+    }
+  ],
+  "dimension_statements": 1,
+  "duplicate_sentences": [],
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "limitation": "Known, assistant-reviewed fact and wording bank. Coverage counts are assembly/retention checks, not independent semantic accuracy. The full view has no comparable word cap; assess the brief separately."
+}

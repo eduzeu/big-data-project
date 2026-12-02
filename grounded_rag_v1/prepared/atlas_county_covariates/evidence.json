@@ -1,0 +1,218 @@
+{
+  "dataset_id": "atlas_county_covariates",
+  "condition": "paper_plus_table_documentation_v1",
+  "csv_sha256": "4eb4f2f89292eb8f1d299bf104f870247ec432fe572a46e42fda89ec5ac98416",
+  "documentation_sha256": "1f93915a6f478f92f392a911bff6e06b7d14b714ab83d1b0491e513ee2b1479b",
+  "columns": [
+    "state",
+    "county",
+    "cz",
+    "czname",
+    "hhinc_mean2000",
+    "mean_commutetime2000",
+    "frac_coll_plus2000",
+    "frac_coll_plus2010",
+    "foreign_share2010",
+    "med_hhinc1990",
+    "med_hhinc2016",
+    "poor_share2010",
+    "poor_share2000",
+    "poor_share1990",
+    "share_white2010",
+    "share_black2010",
+    "share_hisp2010",
+    "share_asian2010",
+    "share_black2000",
+    "share_white2000",
+    "share_hisp2000",
+    "share_asian2000",
+    "gsmn_math_g3_2013",
+    "rent_twobed2015",
+    "singleparent_share2010",
+    "singleparent_share1990",
+    "singleparent_share2000",
+    "traveltime15_2010",
+    "emp2000",
+    "mail_return_rate2010",
+    "ln_wage_growth_hs_grad",
+    "popdensity2010",
+    "popdensity2000",
+    "ann_avg_job_growth_2004_2013",
+    "job_density_2013"
+  ],
+  "content_profile": "The key data profile information for this dataset includes:\nRows: 3221 (all rows profiled). Columns: 35.\n**state**: Data is of type integer. There are 52 unique values. Mean 31.2816, standard deviation 16.2803. Minimum 1, maximum 72. Main value ranges: 1 to 22; 26 to 42; 45 to 72. \n**county**: Data is of type integer. There are 326 unique values. Mean 102.974, standard deviation 106.701. Minimum 1, maximum 840. Main value ranges: 3 to 95; 105 to 273. \n**cz**: Data is of type integer. There are 741 unique values. Missing values: 2.5%. Mean 20397.1, standard deviation 11183.6. Minimum 100, maximum 39400. Main value ranges: 602 to 11304; 12501 to 23801; 25200 to 38401. \n**czname**: Data is of type text. There are 685 unique values. Missing values: 2.5%. \n**hhinc_mean2000**: Data is of type float. Missing values: 2.5%. Mean 65104.7, standard deviation 15316.3. Minimum 22266.9, maximum 146195. Main value ranges: 45029.6 to 62462.8; 63860.9 to 83650.1. \n**mean_commutetime2000**: Data is of type float. Missing values: 2.5%. Mean 24.3613, standard deviation 5.63934. Minimum 7.22966, maximum 46.0638. Main value ranges: 14.2096 to 21.3716; 21.9522 to 28.0344; 28.8448 to 38.3975. \n**frac_coll_plus2000**: Data is of type float. Missing values: 2.5%. Mean 0.166282, standard deviation 0.0792638. Minimum 0.0488291, maximum 0.637071. Main value ranges: 0.0762543 to 0.157763; 0.165773 to 0.272285. \n**frac_coll_plus2010**: Data is of type float. Missing values: 0.0%. Mean 0.190078, standard deviation 0.0863945. Minimum 0.0372541, maximum 0.71074. Main value ranges: 0.0856754 to 0.181351; 0.190149 to 0.302256. \n**foreign_share2010**: Data is of type float. Missing values: 2.5%. Mean 0.0437008, standard deviation 0.0564297. Minimum 0, maximum 0.722387. Main value ranges: 0.00293098 to 0.0471932; 0.0552698 to 0.142478. \n**med_hhinc1990**: Data is of type float. Missing values: 2.5%. Mean 24697.7, standard deviation 7186.48. Minimum 8701.05, maximum 61349.9. Main value ranges: 14328.9 to 23267.5; 23972.4 to 33140.1. \n**med_hhinc2016**: Data is of type float. Missing values: 0.1%. Mean 48259.9, standard deviation 14037.2. Minimum 11640.3, maximum 129150. Main value ranges: 20956 to 43125; 44642.3 to 61894.1. \n**poor_share2010**: Data is of type float. Missing values: 0.0%. Mean 0.16402, standard deviation 0.0833445. Minimum 0, maximum 0.645278. Main value ranges: 0.0616011 to 0.15985; 0.167921 to 0.300563. \n**poor_share2000**: Data is of type float. Missing values: 2.5%. Mean 0.141004, standard deviation 0.0657572. Minimum 0, maximum 0.56917. Main value ranges: 0.0491237 to 0.128932; 0.135885 to 0.220457. \n**poor_share1990**: Data is of type float. Missing values: 2.5%. Mean 0.16412, standard deviation 0.0796329. Minimum 0, maximum 0.63009. Main value ranges: 0.0517445 to 0.145037; 0.153281 to 0.248717; 0.264399 to 0.462822. \n**share_white2010**: Data is of type float. Missing values: 0.0%. Mean 0.764173, standard deviation 0.229792. Minimum 0.00202321, maximum 0.991632. Main value ranges: 0.453225 to 0.754688; 0.790861 to 0.976629. \n**share_black2010**: Data is of type float. Missing values: 0.0%. Mean 0.0904712, standard deviation 0.144383. Minimum 0, maximum 0.856718. Main value ranges: 0.00188344 to 0.0991312; 0.134202 to 0.347717. \n**share_hisp2010**: Data is of type float. Missing values: 0.0%. Mean 0.104834, standard deviation 0.190885. Minimum 0, maximum 0.996965. Main value ranges: 0.00770969 to 0.141862. \n**share_asian2010**: Data is of type float. Missing values: 0.7%. Mean 0.00945819, standard deviation 0.0225143. Minimum 0, maximum 0.427615. Main value ranges: 0.00101266 to 0.0193972. \n**share_black2000**: Data is of type float. Missing values: 2.5%. Mean 0.087292, standard deviation 0.142564. Minimum 0, maximum 0.858614. Main value ranges: 0.0010711 to 0.0932622; 0.127122 to 0.333531. \n**share_white2000**: Data is of type float. Missing values: 2.5%. Mean 0.815126, standard deviation 0.189075. Minimum 0.0198624, maximum 0.996089. Main value ranges: 0.132547 to 0.532631; 0.563793 to 0.805007; 0.834988 to 0.984775. \n**share_hisp2000**: Data is of type float. Missing values: 2.5%. Mean 0.0613027, standard deviation 0.119205. Minimum 0.000820345, maximum 0.975825. Main value ranges: 0.00500953 to 0.109183. \n**share_asian2000**: Data is of type float. Missing values: 3.6%. Mean 0.00739345, standard deviation 0.0200743. Minimum 0, maximum 0.454959. Main value ranges: 0.000739953 to 0.0163943. \n**gsmn_math_g3_2013**: Data is of type float. Missing values: 4.7%. Mean 3.2079, standard deviation 0.782677. Minimum -0.661327, maximum 6.57697. Main value ranges: 1.04982 to 2.59731; 2.69242 to 3.56093; 3.6358 to 4.79442. \n**rent_twobed2015**: Data is of type float. Missing values: 2.4%. Mean 684.896, standard deviation 208.174. Minimum 172.16, maximum 2085.23. Main value ranges: 409.692 to 656.048; 673.568 to 950.133. \n**singleparent_share2010**: Data is of type float. Missing values: 0.1%. Mean 0.309204, standard deviation 0.0932121. Minimum 0, maximum 0.805835. Main value ranges: 0.126182 to 0.270847; 0.279878 to 0.38938; 0.405661 to 0.605832. \n**singleparent_share1990**: Data is of type float. Missing values: 2.5%. Mean 0.189283, standard deviation 0.0645309. Minimum 0, maximum 0.588561. Main value ranges: 0.0812102 to 0.171429; 0.177309 to 0.259711. \n**singleparent_share2000**: Data is of type float. Missing values: 2.5%. Mean 0.260271, standard deviation 0.0714865. Minimum 0.0247934, maximum 0.617654. Main value ranges: 0.136054 to 0.234824; 0.240669 to 0.325701; 0.339864 to 0.533916. \n**traveltime15_2010**: Data is of type float. Missing values: 0.0%. Mean 0.398386, standard deviation 0.142485. Minimum 0.0867728, maximum 0.990722. Main value ranges: 0.163277 to 0.335758; 0.349053 to 0.508906; 0.529854 to 0.757437. \n**emp2000**: Data is of type float. Missing values: 2.5%. Mean 0.574547, standard deviation 0.0752565. Minimum 0.240604, maximum 0.836543. Main value ranges: 0.379907 to 0.513742; 0.52286 to 0.606525; 0.614688 to 0.717143. \n**mail_return_rate2010**: Data is of type float. Missing values: 0.9%. Mean 79.8654, standard deviation 6.55443. Minimum 0, maximum 100. Main value ranges: 56.8213 to 71.8418; 73.3396 to 80.9146; 81.513 to 88.6156. \n**ln_wage_growth_hs_grad**: Data is of type float. Missing values: 21.3%. Mean 0.0769514, standard deviation 0.143886. Minimum -1.12622, maximum 0.912501. Main value ranges: -0.316068 to -0.0041326; 0.00911329 to 0.17992; 0.214171 to 0.558887. \n**popdensity2010**: Data is of type float. Missing values: 0.1%. Mean 286.808, standard deviation 1772.2. Minimum 0.0384042, maximum 70583.6. Main value ranges: 2.09106 to 1049.87. \n**popdensity2000**: Data is of type float. Missing values: 0.1%. Mean 240.858, standard deviation 1701.79. Minimum 0, maximum 68416.7. Main value ranges: 1.27155 to 736.365. \n**ann_avg_job_growth_2004_2013**: Data is of type float. Missing values: 0.2%. Mean -0.00294887, standard deviation 0.0151286. Minimum -0.0826727, maximum 0.121672. Main value ranges: -0.0401764 to -0.0118801; -0.0104058 to 0.00676183; 0.00863405 to 0.0371919. \n**job_density_2013**: Data is of type float. Missing values: 0.1%. Mean 129.478, standard deviation 855.39. Minimum 0.0153534, maximum 36663.2. Main value ranges: 0.957204 to 416.081. ",
+  "evidence": [
+    {
+      "evidence_id": "D001",
+      "source_type": "table_documentation",
+      "filename": "Codebook-for-Table-10.pdf",
+      "sha256": "1f93915a6f478f92f392a911bff6e06b7d14b714ab83d1b0491e513ee2b1479b",
+      "pdf_page": 1,
+      "text": "Codebook for Table 10: Neighborhood Characteristics by County \n \nDescription \n \nThis table provides county-level covariates used throughout the paper or shown in the Opportunity \nAtlas as neighborhood characteristics. Each county is uniquely identified by two identifiers \u2013 state \nand county (2010 FIPS). All covariates in this table are constructed based on data from publicly \navailable sources.  \n \nAll county-level covariates are computed as the population weighted means of the corresponding \ntract-level covariate,  except for: ann_avg_job_growth_2004_2013, job_density_2013, and \npopdensity. All variables except for czname are numeric. \n \nThe statistics reported in this table have been cleared by the Census Bureau's Disclosure Review \nBoard release authorization number CBDRB-FY18-319. \n \nCodebook \n \n \nVariable Description \nstate Two-digit state 2010 FIPS code \ncounty Three-digit county 2010 FIPS code \ncz Five-digit 1990 commuter zone code \nczname Name of 1990 commuter zone \nann_avg_job_growth_2004_201\n3 \nAverage annualized job growth rate over the time \nperiod 2004 to 2013. Constructed using Local Area \nUnemployment Statistics (LAUS) released by the \nBureau of Labor Statistics \nemp2000 \nThe rate of employment computed as total employed \npopulation (the sum of employed females and \nemployed males) divided by the total population 16 \nyears and over. Obtained from 2000 Decennial Census \nforeign_share2010 \nNumber of foreign born residents in the 2010 Census \ndivided by the sum of native and foreign born residents. \nObtained from the ACS 2006-2010 ",
+      "exact_column_matches": [
+        "ann_avg_job_growth_2004_2013",
+        "county",
+        "cz",
+        "czname",
+        "emp2000",
+        "foreign_share2010",
+        "job_density_2013",
+        "state"
+      ]
+    },
+    {
+      "evidence_id": "D002",
+      "source_type": "table_documentation",
+      "filename": "Codebook-for-Table-10.pdf",
+      "sha256": "1f93915a6f478f92f392a911bff6e06b7d14b714ab83d1b0491e513ee2b1479b",
+      "pdf_page": 2,
+      "text": "frac_coll_plus[year] \nNumber of people aged 25 or older who have a \nbachelor's degree, master's degree, professional school \ndegree, or doctorate degree, divided by the total \nnumber of people aged 25 or older in a tract.  \nWe use the 2000 Census to obtain the estimate for \n2000, and the 2006-2010 ACS to obtain the estimate \nfor 2010. \ngsmn_math_g3_2013 \nMean 3rd grade math test scores in 2013. Obtained \nfrom the Stanford Education Data Archive and \nmeasured at the district level. We create a crosswalk \nfrom districts to tracts by weighting by the proportion of \nland area that a given school district covers in a tract. \nWe then take the population weighted mean of the \nvariable at the county level. \nhhinc_mean2000 Mean household income. Obtained from 2000 Decennial Census \njob_density_2013 \nNumber of jobs per square mile in each county. \nConstructed using LODES - WAC data files provided by \nthe Census Bureau. \nln_wage_growth_hs_grad \nWage growth for high school graduates. Constructed by \ndividing the average high school graduate annual \nearnings by the product of overall average weekly \nhours worked and 52. High school graduate wage \ngrowth is then computed as the difference in logarithms \nbetween high school graduate wages in 2010-2014 and \nschool graduate wages in 2005-2009. Wages are \nmeasured in the 2005-2009 and 2010-2014 American \nCommunity Surveys. \nmail_return_rate2010 \nThe 2010 Census return rate, measured as the number \nof 2010 Census mail forms completed and returned \nover the number of valid occupied housing units where \na Census form was expected to be delivered for mail \nreturn to Census. Taken from the Census planning \ndatabase. \nmean_commutetime2000 \nMean commute time for workers over 16 years old in \nthe county, as measured in the 2000 Decennial \nCensus. \nmed_hhinc[year] \nMedian household income. The data for 1990 is \nmeasured in the 1990 Census, while the data for 2016 \ncomes from the 2012-2016 American Community \nSurvey. ",
+      "exact_column_matches": [
+        "county",
+        "gsmn_math_g3_2013",
+        "hhinc_mean2000",
+        "job_density_2013",
+        "ln_wage_growth_hs_grad",
+        "mail_return_rate2010",
+        "mean_commutetime2000"
+      ]
+    },
+    {
+      "evidence_id": "D003",
+      "source_type": "table_documentation",
+      "filename": "Codebook-for-Table-10.pdf",
+      "sha256": "1f93915a6f478f92f392a911bff6e06b7d14b714ab83d1b0491e513ee2b1479b",
+      "pdf_page": 3,
+      "text": "poor_share[year] \nShare of individuals in the county below the federal \npoverty line, measured in the decennial Census of the \nrelevant year for the 1990 and 2000 estimates, and \nmeasured in the 2006-2010 ACS for the 2010 estimate. \npopdensity[year] \nNumber of residents per square mile, calculated by \ndividing the total county level population in the \ndecennial Census (of the relevant year) by county land \narea in square miles, calculated as the sum of the land \nareas of the tracts in the county taken from the 2010 \nCensus Gazetteer Files \nrent_twobed2015 \nThe median gross rent for renter-occupied housing \nunits with two bedrooms that pay cash rent (from the \n2011-2015 ACS) \nshare_[race][year] Racial Shares in the decennial Census. All races (except Hispanic) exclude Hispanics and Latinos \nsingleparent_share[year] \nThe number of households with females heads (and no \nhusband present) or male heads (and no wife present) \nwith own children under 18 years old present divided by \nthe total number of households with own children \npresent (1990 and 2000 estimates are from the \ndecennial Census, and the 2010 estimate is from the \n2006-2010 estimate). \ntraveltime15_2010 \nShare of workers 16 years and over who do not work at \nhome whose commute is shorter than 15 minutes. \nMeasured in the 2006-2010 ACS. \n ",
+      "exact_column_matches": [
+        "county",
+        "rent_twobed2015",
+        "traveltime15_2010"
+      ]
+    },
+    {
+      "evidence_id": "P001",
+      "source_type": "paper",
+      "paper_id": "opportunity_atlas",
+      "pdf_sha256": "a44076252e41afd5049a34f366b7bcebb4f2693d5c46004224cba0e4a69cd548",
+      "pdf_page": 4,
+      "chunk_id": "opportunity_atlas:p4:w360",
+      "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/10/atlas_paper.pdf",
+      "text": "on estimates of upward mobility from children born 30 years ago (whose incomes are measured at age 30 today) as it does on present-day poverty rates. In short, even though mobility is not \ufb01xed over time, outcomes are su\ufb03ciently persistent in most places that the estimates we release remain informative for policy targeting. We also provide estimates of outcomes for the 1984-89 cohorts in addition to our baseline 1978-83 cohort estimates so that analysts can gauge where changes have been more substantial. We illustrate how the data can be used by analyzing the Opportunity Zones program, whose goal 3"
+    },
+    {
+      "evidence_id": "P002",
+      "source_type": "paper",
+      "paper_id": "opportunity_atlas",
+      "pdf_sha256": "a44076252e41afd5049a34f366b7bcebb4f2693d5c46004224cba0e4a69cd548",
+      "pdf_page": 54,
+      "chunk_id": "opportunity_atlas:p54:w0",
+      "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/10/atlas_paper.pdf",
+      "text": "jobs in own and neighboring tracts whose centroids fall within a radius of 5 miles from the centroid of the tract. Job Growth (2004-2013). The measure of job growth at the tract level shown in the Opportunity Atlas is constructed using block-level information on the total number of jobs from 2004 to 2013 from the Workplace Area Characteristics (WAC) data \ufb01les in the LEHD Origin-Destination Employment Statistics (LODES) provided by the Census Bureau. We compute job growth in each tract as the average annualized growth rate from 2004 to 2013. Job Density (2013). The measure of job density at the tract level shown in the Opportunity Atlas is constructed combining block-level information on total number of jobs in 2013 from the Workplace Area Characteristics (WAC) data \ufb01les in the LEHD Origin-Destination Employment Statistics (LODES) provided by the Census Bureau and tract-level information on land area in square miles from the 2010 Census Gazetteer Files. We compute job density as the number of jobs per square mile in each tract. Employment Rate (2000). The rate of employment is constructed using tract-level data on labor market measures from tables NP043E and NP043C of the Census long form SF3a dataset obtained from the National Historical Geographic Information System (NHGIS) database. We construct the rate of employment in 2000 for each tract as the"
+    },
+    {
+      "evidence_id": "P003",
+      "source_type": "paper",
+      "paper_id": "opportunity_atlas",
+      "pdf_sha256": "a44076252e41afd5049a34f366b7bcebb4f2693d5c46004224cba0e4a69cd548",
+      "pdf_page": 54,
+      "chunk_id": "opportunity_atlas:p54:w360",
+      "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/10/atlas_paper.pdf",
+      "text": "under 18 years old present divided by the total number of households with own children present. We use table NP19 of the 1990 Census form SFT3 for the measure in 1990, tables NP018E and NP018G of the 2000 Census SF1a form for the measure in 2000, and table B11003 of the 2006-2010 American Community Survey for the measure in 2010. All obtained from the NHGIS database. Racial Shares (2000, 2010). Racial shares are calculated from the Census long form SF1a, tables NP008A and NP004E, taken from NHGIS database. All races (except Hispanic) exclude Hispanics and Latinos. Share Foreign Born (2010). The share foreign born variable that is shown in the Opportunity Atlas is constructed as the number of foreign born residents in the 2010 Census divided by the sum of native and foreign born residents (long form SF3a, table NP021A) obtained from the NHGIS database. Share with Short Commute to Work and Mean Commute Time (2000, 2006-2010). The share of workers with a short commute to work and mean commute time are constructed using tract-level data from table NP031B of the 2000 Decennial Census or tract-level data from table B08303 of the the 2006-2010 American Community Survey, both obtained from the NHGIS database. Fraction with a short to commute to work is computed by taking the share of people who"
+    },
+    {
+      "evidence_id": "P004",
+      "source_type": "paper",
+      "paper_id": "opportunity_atlas",
+      "pdf_sha256": "a44076252e41afd5049a34f366b7bcebb4f2693d5c46004224cba0e4a69cd548",
+      "pdf_page": 55,
+      "chunk_id": "opportunity_atlas:p55:w360",
+      "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/10/atlas_paper.pdf",
+      "text": "Density (2000, 2010). The population density variable used in Figure VIIIc and shown in the Opportunity Atlas is calculated as the total tract-level population in the Census obtained from NHGIS database (long form SF1a, table H7V) divided by tract land area in square kilometers from the 2010 Census Gazetteer Files. Median Two-Bedroom Rent (2011-2015). The median two-bedroom rent variable that is used in Figure X and shown in the Opportunity Atlas is constructed from tract-level ACS data (2011-2015) and is de\ufb01ned as the median gross rent for renter-occupied housing units with two bedrooms that pay cash rent (table AD79). Characteristics at Other Levels of Geography: Job Growth (1990-2010, 2004-2013). The measure of job growth at the CZ or MSA level that we use in Figure V and Online Appendix Figure V is constructed as the percentage change in employment between 1990 and 2010 in each CZ/MSA using county-level data from the Local Area Unemployment Statistics (LAUS) released by the Bureau of Labor Statistics. The measure of job growth at the county and CZ level that we use in the Opportunity Atlas is constructed as the average annualized growth rate in employment between 2004 and 2013 in each CZ using county level data from the Local Area Unemployment Statistics (LAUS) released by the Bureau of Labor Statistics. Opportunity Zones. The list"
+    },
+    {
+      "evidence_id": "P005",
+      "source_type": "paper",
+      "paper_id": "opportunity_atlas",
+      "pdf_sha256": "a44076252e41afd5049a34f366b7bcebb4f2693d5c46004224cba0e4a69cd548",
+      "pdf_page": 66,
+      "chunk_id": "opportunity_atlas:p66:w180",
+      "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/10/atlas_paper.pdf",
+      "text": "those observed in exactly one or 3+ tracts, to estimate children\u2019s predicted outcomes \u00afycp in tractc using the regression speci\ufb01cation in (2). We do not include one-time movers to ensure that a child\u2019s own outcome does not enter our de\ufb01nition of neighborhood quality. Online Appendix Table XI presents summary statistics for the one-time movers sample and the complementary sample used to estimate children\u2019s predicted outcomes. Empirical Speci\ufb01cations. In the one-time movers sample, consider the outcomes of child i with parental income rank pi who moved at age mi from origin tract, o, to destination tract, d. We estimate childhood exposure e\ufb00ects on a given outcome yi using a speci\ufb01cation analogous to that developed in Chetty and Hendren (2018a). Let \u2206 odp = \u00afydp\u2212 \u00afyop denote the di\ufb00erence in the income rank of exposure-weighted residents in the destination versus origin for children with parental income rank p. We estimate three types of regression speci\ufb01cations: a semi-parametric speci\ufb01cation (used in Figure IX), a parametric speci\ufb01cation (used in Online Appendix Table VIII, Column 1), and a parsimonious speci\ufb01cation (used in Online Appendix Table VIII, Column 2). The semi-parametric speci\ufb01cation is given in equation (9) in the main text. In the parametric speci\ufb01cation, we pa- rameterize the age-speci\ufb01c e\ufb00ects plotted in Figure IX using a two-piece linear spline, permitting di\ufb00erent slopes above and below"
+    },
+    {
+      "evidence_id": "P006",
+      "source_type": "paper",
+      "paper_id": "opportunity_atlas",
+      "pdf_sha256": "a44076252e41afd5049a34f366b7bcebb4f2693d5c46004224cba0e4a69cd548",
+      "pdf_page": 27,
+      "chunk_id": "opportunity_atlas:p27:w0",
+      "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/10/atlas_paper.pdf",
+      "text": "child\u2019s nearby neighborhood environment is most predictive of later life outcomes in other settings, consistent with local peer e\ufb00ect and role model mechanisms. Methodologically, these \ufb01ndings underscore the importance of being able to \u201czoom in\u201d and analyze outcomes at the Census tract level as we do in the present study in order to understand neighborhood e\ufb00ects. IV.D Value of Outcome-Based Targeting Relative to Observables Having characterized how children\u2019s outcomes vary across Census tracts, we now ask how much new information the outcome-based data constructed here contain relative to traditional measures used to target policies at the family and neighborhood level. Consider a policymaker who seeks to predict a given child\u2019s income in adulthood. How much value-added do tract-level mean outcomes have in forming such a prediction above and beyond observable family characteristics (race, parental income, wealth, etc.) as well as neighborhood characteristics that can be observed in cross-sectional data (poverty rates, demographics, etc.)? Family Characteristics. We compare the explanatory power of tract-level outcomes to a rich set of family characteristics obtained from the 2000 Census long form, including parental education attainment, occupation, age, immigrant status, marital status, number of siblings, and house size (number of bedrooms). We regress children\u2019s household income ranks on four sets of variables: (1) parent income, (2) parent income interacted with Census tract \ufb01xed e\ufb00ects, (3)"
+    },
+    {
+      "evidence_id": "P007",
+      "source_type": "paper",
+      "paper_id": "opportunity_atlas",
+      "pdf_sha256": "a44076252e41afd5049a34f366b7bcebb4f2693d5c46004224cba0e4a69cd548",
+      "pdf_page": 66,
+      "chunk_id": "opportunity_atlas:p66:w0",
+      "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/10/atlas_paper.pdf",
+      "text": "year for the move (1992 or 1993 in the case above). We then de\ufb01ne the child\u2019s age at the time of the move as the year of the move minus the child\u2019s cohort. Following Chetty and Hendren (2018a), we make three additional sample restrictions. First, we restrict to moves between origins and destinations that have at least 20 observations used to calculate \u00afyop and \u00afydp. As shown in Online Appendix A of Chetty and Hendren (2018a) imposing such sample restrictions limits the impact of attenuation bias from sampling error in the \u00af ycp estimates. Second, we require that we are able to observe the parents for at least two years after the move in order to enter the sample (i.e., we only consider moves through 2013, since location is observed until 2015). Third, we require families to move at least 25 miles to isolate \u201creal\u201d moves; moves less than 25 miles su\ufb00er from more severe measurement error in children\u2019s actual locations, as we discuss in detail below. We use the sample of children whose parents are not one-time movers, i.e. those observed in exactly one or 3+ tracts, to estimate children\u2019s predicted outcomes \u00afycp in tractc using the regression speci\ufb01cation in (2). We do not include one-time movers to ensure that a child\u2019s own outcome does not enter our de\ufb01nition"
+    },
+    {
+      "evidence_id": "P008",
+      "source_type": "paper",
+      "paper_id": "opportunity_atlas",
+      "pdf_sha256": "a44076252e41afd5049a34f366b7bcebb4f2693d5c46004224cba0e4a69cd548",
+      "pdf_page": 87,
+      "chunk_id": "opportunity_atlas:p87:w0",
+      "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/10/atlas_paper.pdf",
+      "text": "Income Rank at 24 Married at 30 Incarceration Teen Birth (1) (2) (3) (4) A. Male Children Mean Income Rank at 24 -0.024 -0.005 0.001 (0.002) (0.006) (0.002) Frac. Married at 30 0.000 -0.022 0.000 (0.001) (0.003) (0.001) Incarceration Rate -0.001 -0.009 -0.032 (0.007) (0.016) (0.005) Num. of Obs. 1,132,000 824,000 734,000 B. Female Children Mean Income Rank at 24 -0.032 0.002 -0.003 (0.003) (0.007) (0.003) Frac. Married at 30 -0.003 -0.029 0.004 (0.001) (0.002) (0.001) Teen Birth -0.005 -0.010 -0.026 (0.002) (0.004) (0.002) Num. of Obs. 1,068,000 776,000 1,347,000 C. Male Children, Rescaled Mean Income Rank at 24 -0.024 -0.003 0.000 (0.002) (0.003) (0.000) Frac. Married at 30 0.000 -0.022 0.000 (0.000) (0.003) (0.000) Incarceration Rate 0.000 0.003 -0.032 (0.002) (0.005) (0.005) D. Female Children, Rescaled Mean Income Rank at 24 -0.032 0.001 0.000 (0.003) (0.004) (0.000) Frac. Married at 30 0.000 -0.029 0.000 (0.000) (0.002) (0.000) Teen Birth 0.000 0.000 -0.026 (0.000) (0.000) (0.002) Online Appendix Table IX Quasi-Experimental Estimates of Tract-Level Exposure Effects: Outcome-Based Placebo Tests Notes:Thistablereportsregressionestimatesofannualchildhoodexposureeffectswhensimultaneouslyincludingtract-levelpredictionsformultipleoutcomes intheregressionspecification,separatelyformales(PanelA)andforfemales(PanelB),andfordifferentoutcomes.Theunderlyingspecificationisanalogousto theparsimoniousspecificationinColumn2ofOnlineAppendixTableVIII(seethosetablenotesandOnlineAppendixJformoredetail).Here,weincludeas explanatoryvariablesnotonlytract-levelpredictionsforincomeranksatage24,butalsoformarriageratesatage30,incarcerationratesonApril1,2010(for men),andteenagebirthrates(forwomen).Thecoefficientsreportedinthistableareforthepredictionsinteractedwiththe(age<=23)indicator.Theestimatesin eachcolumncanbeinterpretedastheimpactonagivenindividualoutcomeofmovingtoatractwhichhasa1percentileor1percentagepointhigherpredicted valueofeachoftheregressorsoneyearlaterpriortoage23.Column1useschildincomerankatage24asthedependentvariable,whilecolumns2,3,and4 usemarriageat30,incarceration,andteenagebirthastheoutcomevariables,respectively.Standarderrorsareshowninparentheses.Tofacilitateinterpretation ofmagnitudesgiventhedifferenceinunitsacrossregressors,PanelsCandDrescaleeachcoefficientreportedinPanelsAandBbythecoefficientobtainedby regressingthedependentvariableoutcomeontheplacebooutcomeattheindividuallevel.Forexample,fortheplacebotestofincomerankontract-level marriage(Column1,Row2),incomerankisregressedonamarriageindicatoralongwithalltheothercontrolsfromourparsimoniousmoversregression specificationexceptforageatmoveinteractedwithmovequality.WethenmultiplytheoriginalcoefficientinPanelAbythisregressioncoefficient.Wetreatthe scaling coefficient as known, and rescale the standard errors accordingly."
+    },
+    {
+      "evidence_id": "P009",
+      "source_type": "paper",
+      "paper_id": "opportunity_atlas",
+      "pdf_sha256": "a44076252e41afd5049a34f366b7bcebb4f2693d5c46004224cba0e4a69cd548",
+      "pdf_page": 17,
+      "chunk_id": "opportunity_atlas:p17:w180",
+      "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/10/atlas_paper.pdf",
+      "text": "The disparities across areas are particularly stark for incarceration. Since incarceration rates vary non-linearly with parental income and are much higher among children growing up in the very poorest families (Figure Ib), we focus on incarceration rates among children growing up in the lowest-income families (bottom 1%). Figure IId shows that 44.1% (s.e. 10.9%) of Black males growing up in the poorest (bottom 1%) families in the Nickerson Gardens tract in Watts were incarcerated on April 1, 2010. In contrast, 6.2% (s.e. 5.0%) of Black men who grew up in the lowest-income families in central Compton were incarcerated on April 1, 2010. The example above illustrates the types of comparisons that researchers and practitioners can make using the statistics constructed here. An important concern with such comparisons is that noise due to sampling error may make inferences about speci\ufb01c tracts unreliable. A recent econo- metrics literature has emerged analyzing what one can learn about relative rankings based on noisy estimates in small cells, using the Opportunity Atlas data as a leading example (e.g., Mogstad et al. 2020; Andrews et al. 2023; Gu and Koenker 2023; Kline 2023). Inference is challenging in this set- ting because of (a) the large number of comparisons necessary to develop complete rankings, which create multiple hypothesis testing concerns and (b) the noise inherent in tract-level"
+    },
+    {
+      "evidence_id": "P010",
+      "source_type": "paper",
+      "paper_id": "opportunity_atlas",
+      "pdf_sha256": "a44076252e41afd5049a34f366b7bcebb4f2693d5c46004224cba0e4a69cd548",
+      "pdf_page": 21,
+      "chunk_id": "opportunity_atlas:p21:w180",
+      "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/10/atlas_paper.pdf",
+      "text": "4.3 percentage points, consistent with the variation observed in Figure Ib. 17 Panel C of Table II considers mean household income for children with high-income parents (parents at the 75th percentile). We \ufb01nd substantial variation across neighborhoods in the outcomes of children from relatively high-income families as well, but the degree of variation is smaller than at low parental income levels, especially as a percentage of income. Geographical Decomposition. Next, we decompose the variation across tracts geographically, by estimating the fraction of the signal variance across tracts that is within counties, across counties within commuting zones, and between commuting zones.18 We estimate these variance components as the adjusted R-squared from regressions of the tract-level estimates on CZ and county \ufb01xed e\ufb00ects, removing the variance due to noise. Figure III shows that 32% of the variation in upward income mobility across tracts, pooling all racial groups, is at the CZ level, while 13.5% is across counties within CZs. The remaining 54.5% of the variation in tract-level upward mobility is across tracts within counties. Studies of the geography of intergenerational mobility that focus on variation across counties or CZs (e.g., Chetty et al. 2014, Chetty et al. 2024) thus miss a substantial share of the variation in outcomes across places that one can observe when one \u201czooms in\u201d to \ufb01ner levels of"
+    },
+    {
+      "evidence_id": "P011",
+      "source_type": "paper",
+      "paper_id": "opportunity_atlas",
+      "pdf_sha256": "a44076252e41afd5049a34f366b7bcebb4f2693d5c46004224cba0e4a69cd548",
+      "pdf_page": 30,
+      "chunk_id": "opportunity_atlas:p30:w180",
+      "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/10/atlas_paper.pdf",
+      "text": "autocorrelation that decays exponentially with the lag k between periods and (ii) that the correlation between upward mobility and poverty rates is stable across periods. Both of these assumptions hold within the 12 cohorts we observe in our sample (as shown in Figure VIIa and discussed further in Online Appendix G), and we assume that this remains the case over longer horizons. Standardizing \u02c6yc,t\u221230 and \u00afxc,t to have mean 0 and standard deviation 1 to facilitate comparisons of units, we estimate that the optimal weights for predicting present-day upward mobility across tracts within counties are\u03b2y = 0.29 and\u03b2x =\u22120.09 (the weight on poverty rates is negative because higher poverty is associated with lower mobility). The optimal estimator places more than three times as much weight on historical estimates of upward mobility from the Opportunity Atlas as it does on current-day poverty rates. Intuitively, the residual variation in upward mobility conditional on poverty rates is su\ufb03ciently persistent over time that historical upward mobility estimates still provide signi\ufb01cant information about the current generation\u2019s prospects for upward mobility even conditional on current information on neighborhood poverty rates. Although the historical Opportunity Atlas data are informative for present-day targeting on average, any given area could still exhibit more signi\ufb01cant changes in outcomes.27 To provide some 27A recent paper (Chetty et al. (2024)) builds on"
+    },
+    {
+      "evidence_id": "P012",
+      "source_type": "paper",
+      "paper_id": "opportunity_atlas",
+      "pdf_sha256": "a44076252e41afd5049a34f366b7bcebb4f2693d5c46004224cba0e4a69cd548",
+      "pdf_page": 55,
+      "chunk_id": "opportunity_atlas:p55:w180",
+      "source_url": "https://opportunityinsights.org/wp-content/uploads/2018/10/atlas_paper.pdf",
+      "text": "found in the NHGIS database. High School Graduate Wage Growth (2005-2014). The measure of high school graduate wage growth is constructed using data from the 2005-2009 and 2010-2014 American Community Survey provided by NHGIS database. High school graduate wages at the tract level are computed by dividing the average high school graduate annual earnings by the product of overall average weekly hours worked and 52. High school graduate wage growth is then computed as the di\ufb00erence in logarithms between high school graduate wages in 2010-2014 and school graduate wages in 2005- 2009. Share College Graduate (2000, 2006-2010). The share college graduate variable shown in the Opportunity Atlas is constructed using tract-level data from table NP037C of the 2000 Census long form SF3a or tract-level data from table B15002 of the 2006-2010 American Community Survey (both obtained from the NHGIS database), and is calculated as the number of people aged 25 or older who have a bachelor\u2019s degree, master\u2019s degree, professional school degree, or doctorate degree, divided by the total number of people aged 25 or older in a tract. Population Density (2000, 2010). The population density variable used in Figure VIIIc and shown in the Opportunity Atlas is calculated as the total tract-level population in the Census obtained from NHGIS database (long form SF1a, table H7V) divided by tract land"
+    }
+  ],
+  "excluded_documentation_pages": [],
+  "documentation_words": 725,
+  "all_documentation_pages_retained": true,
+  "unverified_semantic_profile_included": false
+}

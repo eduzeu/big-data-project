@@ -1,0 +1,16 @@
+{
+  "packet_sha256": "4906a279808d04148be9df94c1ba9a1c2e7cc165473468498390666c1ff82e8d",
+  "verification": {
+    "csv_sha256": "a913dfe11d7c4319019bebf7be774672d541e3b4a3f2bab11650ffcd5e6c4cc1",
+    "documentation_sha256": "aa6132862a2b915505da0e74fdde2b4f66cf549d545f83491c78f6a4f09b0a75",
+    "verified_quotes": 17,
+    "observed_rows": 15,
+    "observed_columns": 27,
+    "source_files_verified": true,
+    "csv_checks": [],
+    "packet_sha256": "72e42ce0898b259abb1810dfa11ca129c799f9a85f48f54054e3bc11be660039"
+  },
+  "status": "blocked_no_reviewed_facts",
+  "description": null,
+  "full_description": null
+}

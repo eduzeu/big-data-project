@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "version": "v2",
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "network_calls_during_generation": 0,
+  "outbound_sockets_disabled": true,
+  "generator_sha256": "0a1afca5c1f9e7615fc673a7227fcf2400780ae75c24d492a256d5521a318e48",
+  "evaluation_sha256": "c8bc7c6adc2f99c584c628523be5b08a9b404f87993481756f164bdcfc51459d",
+  "datasets": [
+    {
+      "dataset_id": "hope_vi_candidates",
+      "project": "hope_vi",
+      "results": {
+        "schema_only": {
+          "words": 21,
+          "excerpts": 0,
+          "rows": 1333,
+          "columns": 11,
+          "candidate_count": 0
+        },
+        "codebook": {
+          "words": 36,
+          "excerpts": 2,
+          "rows": 1333,
+          "columns": 11,
+          "candidate_count": 2
+        }
+      }
+    },
+    {
+      "dataset_id": "changing_opportunity_national",
+      "project": "changing_opportunity",
+      "results": {
+        "schema_only": {
+          "words": 22,
+          "excerpts": 0,
+          "rows": 15,
+          "columns": 553,
+          "candidate_count": 0
+        },
+        "codebook": {
+          "words": 69,
+          "excerpts": 3,
+          "rows": 15,
+          "columns": 553,
+          "candidate_count": 3
+        }
+      }
+    }
+  ],
+  "note": "Source downloads are a separate free acquisition step. Tables are disjoint from development inputs. Version 1 has four tables across three projects, with two credit tables sharing a codebook. Version 2 has two additional projects, after the version-1 tests became development data. No AutoDDG API baseline was generated."
+}

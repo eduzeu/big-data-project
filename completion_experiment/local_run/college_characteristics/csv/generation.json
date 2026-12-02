@@ -1,0 +1,21 @@
+{
+  "dataset_id": "college_characteristics",
+  "condition": "csv",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 9690,
+  "output_tokens": 320,
+  "hit_token_limit": true,
+  "seconds": 9.029544000000897,
+  "words": 197,
+  "request_sha256": "86abc80b6aaf54f0ae8e6da0a556a1b895a5a032ccde93b17dc7872426561152",
+  "description_sha256": "d54d9d02693ea5726a9325554c8dfae6922320995022b9f4397fb6efd8f692ad",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 320
+}

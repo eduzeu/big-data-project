@@ -1,0 +1,52 @@
+[
+  {
+    "dataset_id": "atlas_income_crosswalk",
+    "project": "Opportunity Atlas (previously seen study; unused table/codebook)",
+    "csv_filename": "pctile_to_dollar_cw.csv",
+    "csv_sha256": "edd10088f38945ce59b290d616c6d8969ffb265efa2efcd723a6379199959837",
+    "data": {
+      "filename": "pctile_to_dollar_cw.dta",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2018/10/pctile_to_dollar_cw.dta",
+      "sha256": "f8ca0838423def686ea3284723905930d0916124ecc1da8860ded78e93291e1a",
+      "bytes": 10287
+    },
+    "documentation": {
+      "filename": "Codebook-for-Table-8.pdf",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2019/07/Codebook-for-Table-8.pdf",
+      "sha256": "5e191a7de659059101d0e0bc1f6d8a4fd802305eaddd3585e496257a7b696b3e",
+      "bytes": 12750
+    },
+    "rows": 101,
+    "columns": 7,
+    "conversion": {
+      "format": "stata",
+      "convert_categoricals": false,
+      "pandas": "3.1.1"
+    }
+  },
+  {
+    "dataset_id": "race_education_transitions",
+    "project": "Race and Economic Opportunity (previously seen study; unused table/codebook)",
+    "csv_filename": "table_7.csv",
+    "csv_sha256": "a913dfe11d7c4319019bebf7be774672d541e3b4a3f2bab11650ffcd5e6c4cc1",
+    "data": {
+      "filename": "table_7.dta",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2019/08/table_7.dta",
+      "sha256": "4706787c80107b3aff4e60009005d98e5a2251eda9e6fe0cb40a2c7f7b4edd47",
+      "bytes": 19470
+    },
+    "documentation": {
+      "filename": "Table7.pdf",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2019/08/Table7.pdf",
+      "sha256": "aa6132862a2b915505da0e74fdde2b4f66cf549d545f83491c78f6a4f09b0a75",
+      "bytes": 68303
+    },
+    "rows": 15,
+    "columns": 27,
+    "conversion": {
+      "format": "stata",
+      "convert_categoricals": false,
+      "pandas": "3.1.1"
+    }
+  }
+]

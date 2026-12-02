@@ -1,0 +1,21 @@
+{
+  "dataset_id": "college_access_mobility",
+  "condition": "paper",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 9426,
+  "output_tokens": 320,
+  "hit_token_limit": true,
+  "seconds": 27.383526874997187,
+  "words": 159,
+  "request_sha256": "9bb1d94fe92774d6f327e660e14e609f0e508d71cffc5ba8372e7d491be916ee",
+  "description_sha256": "13dd71c4d0ded8915337dd0a965bf7df1bf0bc1c2c743bd1470ea2db4a3865fa",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 320
+}

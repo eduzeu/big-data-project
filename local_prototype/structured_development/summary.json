@@ -1,0 +1,105 @@
+[
+  {
+    "dataset_id": "credit_county",
+    "records": 8,
+    "mapped_columns": 6,
+    "columns": 6,
+    "words": 103,
+    "model_calls": 0,
+    "selected_evidence": [
+      "E2",
+      "E8",
+      "E6",
+      "E5",
+      "E1",
+      "E4",
+      "E7",
+      "E3"
+    ]
+  },
+  {
+    "dataset_id": "student_loan_cz",
+    "records": 7,
+    "mapped_columns": 5,
+    "columns": 5,
+    "words": 91,
+    "model_calls": 0,
+    "selected_evidence": [
+      "E2",
+      "E7",
+      "E5",
+      "E4",
+      "E1",
+      "E6",
+      "E3"
+    ]
+  },
+  {
+    "dataset_id": "selective_colleges",
+    "records": 28,
+    "mapped_columns": 17,
+    "columns": 81,
+    "words": 118,
+    "model_calls": 0,
+    "selected_evidence": [
+      "E17",
+      "E26",
+      "E24",
+      "E25"
+    ]
+  },
+  {
+    "dataset_id": "gender_childhood_cz",
+    "records": 15,
+    "mapped_columns": 72,
+    "columns": 130,
+    "words": 119,
+    "model_calls": 0,
+    "selected_evidence": [
+      "E14",
+      "E15",
+      "E12",
+      "E13",
+      "E11"
+    ]
+  },
+  {
+    "dataset_id": "hope_vi_candidates",
+    "records": 13,
+    "mapped_columns": 11,
+    "columns": 11,
+    "words": 103,
+    "model_calls": 0,
+    "selected_evidence": [
+      "E2",
+      "E13",
+      "E11",
+      "E10",
+      "E12",
+      "E7",
+      "E8",
+      "E1",
+      "E4",
+      "E3",
+      "E9",
+      "E5",
+      "E6"
+    ]
+  },
+  {
+    "dataset_id": "changing_opportunity_national",
+    "records": 11,
+    "mapped_columns": 553,
+    "columns": 553,
+    "words": 116,
+    "model_calls": 0,
+    "selected_evidence": [
+      "E2",
+      "E5",
+      "E10",
+      "E9",
+      "E11",
+      "E6"
+    ]
+  }
+]

@@ -1,0 +1,796 @@
+{
+  "version": "3.0-development",
+  "rows": 1946,
+  "columns": [
+    "super_opeid",
+    "name",
+    "par_income_bin",
+    "par_income_lab",
+    "attend",
+    "stderr_attend",
+    "attend_level",
+    "attend_sat",
+    "stderr_attend_sat",
+    "attend_level_sat",
+    "rel_apply",
+    "stderr_rel_apply",
+    "rel_attend",
+    "stderr_rel_attend",
+    "rel_att_cond_app",
+    "rel_apply_sat",
+    "stderr_rel_apply_sat",
+    "rel_attend_sat",
+    "stderr_rel_attend_sat",
+    "rel_att_cond_app_sat",
+    "attend_instate",
+    "stderr_attend_instate",
+    "attend_level_instate",
+    "attend_instate_sat",
+    "stderr_attend_instate_sat",
+    "attend_level_instate_sat",
+    "attend_oostate",
+    "stderr_attend_oostate",
+    "attend_level_oostate",
+    "attend_oostate_sat",
+    "stderr_attend_oostate_sat",
+    "attend_level_oostate_sat",
+    "rel_apply_instate",
+    "stderr_rel_apply_instate",
+    "rel_attend_instate",
+    "stderr_rel_attend_instate",
+    "rel_att_cond_app_instate",
+    "rel_apply_oostate",
+    "stderr_rel_apply_oostate",
+    "rel_attend_oostate",
+    "stderr_rel_attend_oostate",
+    "rel_att_cond_app_oostate",
+    "rel_apply_instate_sat",
+    "stderr_rel_apply_instate_sat",
+    "rel_attend_instate_sat",
+    "stderr_rel_attend_instate_sat",
+    "rel_att_cond_app_instate_sat",
+    "rel_apply_oostate_sat",
+    "stderr_rel_apply_oostate_sat",
+    "rel_attend_oostate_sat",
+    "stderr_rel_attend_oostate_sat",
+    "rel_att_cond_app_oostate_sat",
+    "attend_unwgt",
+    "stderr_attend_unwgt",
+    "attend_unwgt_level",
+    "attend_unwgt_instate",
+    "stderr_attend_unwgt_instate",
+    "attend_unwgt_oostate",
+    "stderr_attend_unwgt_oostate",
+    "attend_unwgt_level_instate",
+    "attend_unwgt_level_oostate",
+    "rel_attend_unwgt",
+    "rel_apply_unwgt",
+    "stderr_rel_attend_unwgt",
+    "stderr_rel_apply_unwgt",
+    "rel_att_cond_app_unwgt",
+    "rel_attend_unwgt_instate",
+    "rel_attend_unwgt_oostate",
+    "stderr_rel_attend_unwgt_instate",
+    "stderr_rel_attend_unwgt_oostate",
+    "rel_apply_unwgt_instate",
+    "rel_apply_unwgt_oostate",
+    "stderr_rel_apply_unwgt_instate",
+    "stderr_rel_apply_unwgt_oostate",
+    "rel_att_cond_app_unwgt_instate",
+    "rel_att_cond_app_unwgt_oostate",
+    "public",
+    "flagship",
+    "tier",
+    "tier_name",
+    "test_band_tier"
+  ],
+  "description": "This dataset contains 1,946 rows and 81 columns.\n\nattend: Test-score-reweighted absolute and relative attendance rate: Calculated as the fraction of students attending that college among all test-takers within a parent income bin in the Pipeline Analysis Sample. Relative attendance rates are reported as a proportion of the mean attendance rate across all parent income bins for each college.\n\nflagship: Indicator for public flagship universities (defined using the College Board Annual Survey of Colleges, 2016)\n\n[variable]_level: The school average estimates reweighting on test score. Divide the test-score-reweighted absolute variables by this average to calculate the test-score- reweighted relative variables.\n\n[variable]_unwgt_level: The unweighted school average estimates. Divide the unweighted absolute variables by this average to calculate the unweighted relative variables.",
+  "word_budget": 120,
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "csv_sha256": "b1d33fdddbd8342104709ea567a557218d9001c570e2c3834cccf60478c9c53f",
+  "documentation_sha256": "ba60dbb0f561c420da461c4b20c743ab84e5af8f9bf05f117028ed23955cba13",
+  "code_sha256": "2b3d61da63b57da27fa266e5914de0c08cef629d2b1715988c83454f58727b72",
+  "records": [
+    {
+      "kind": "context",
+      "quote": "This table reports our pipeline analysis numbers by college and parental income bin for students in the US who took the SAT or ACT in 2011, 2013, or 2015 which we can link to parent incomes.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "time",
+        "groups"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E1"
+    },
+    {
+      "kind": "context",
+      "quote": "The table is sorted alphabetically based on colleges\u2019 name.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "evidence_id": "E2"
+    },
+    {
+      "kind": "context",
+      "quote": "Our primary measure of parental income is total household-level pre-tax income (as described in detail in Section 2.5 of Chetty, Deming, Friedman 2023).",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E3"
+    },
+    {
+      "kind": "context",
+      "quote": "Following established disclosure standards, we report estimates rather than exact values of the statistics for each college in this table.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "evidence_id": "E4"
+    },
+    {
+      "kind": "context",
+      "quote": "The estimates are quite accurate: the estimation error is comparable to the fluctuation in the true statistics across years for a typical college that arises due to sampling error.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "evidence_id": "E5"
+    },
+    {
+      "kind": "context",
+      "quote": "Appendix E of the paper describes the procedure used to construct these estimates.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "evidence_id": "E6"
+    },
+    {
+      "kind": "context",
+      "quote": "In places where the resulting value after adding the noise is negative, we replace the observation with a missing value.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "evidence_id": "E7"
+    },
+    {
+      "kind": "context",
+      "quote": "Second, we construct a more comprehensive statistic that averages together the score-specific attendance and application rates using the shares of attending students at each college as the weights.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "units"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E8"
+    },
+    {
+      "kind": "context",
+      "quote": "We calculate each of these six statistics and then add noise; we then calculate the attendance conditional on application rate as the ratio of the post-privacy attendance rate to the post-privacy application rate.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "units"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E9"
+    },
+    {
+      "kind": "context",
+      "quote": "We also construct average attendance and application rates for each college, calculated as the attendance (application) rate for each college that would prevail if all students attended (applied) at the same average rate as all other students with the same test score.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "units"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E10"
+    },
+    {
+      "kind": "context",
+      "quote": "We also construct simple (unweighted) averages of these rates for each college.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "evidence_id": "E11"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Institution OPEID / Cluster ID when combining multiple OPEIDs",
+      "page": 2,
+      "bbox": [
+        251.08,
+        561.96,
+        540.52,
+        606.84
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "super_opeid",
+      "matched_columns": [
+        "super_opeid"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E12"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Name of college (or college group)",
+      "page": 2,
+      "bbox": [
+        251.08,
+        606.84,
+        540.52,
+        641.64
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "name",
+      "matched_columns": [
+        "name"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E13"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Parent household income group (and the label) based on percentile in the income distribution",
+      "page": 2,
+      "bbox": [
+        251.08,
+        641.64,
+        540.52,
+        679.8
+      ],
+      "categories": [
+        "groups",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "par_income_bin",
+      "matched_columns": [
+        "par_income_bin"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E14"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Parent household income group (and the label) based on percentile in the income distribution",
+      "page": 2,
+      "bbox": [
+        251.08,
+        641.64,
+        540.52,
+        679.8
+      ],
+      "categories": [
+        "groups",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "(par_income_lab)",
+      "matched_columns": [
+        "par_income_lab"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E15"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Test-score-reweighted relative application rate: Calculated using adjusted score-sending rates, the relative fraction of all standardized test takers who send test scores to a given college.",
+      "page": 3,
+      "bbox": [
+        251.08,
+        72.84,
+        540.52,
+        193.56
+      ],
+      "categories": [
+        "units",
+        "measures"
+      ],
+      "field_pattern": "rel_apply",
+      "matched_columns": [
+        "rel_apply"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E16"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Test-score-reweighted absolute and relative attendance rate: Calculated as the fraction of students attending that college among all test-takers within a parent income bin in the Pipeline Analysis Sample. Relative attendance rates are reported as a proportion of the mean attendance rate across all parent income bins for each college.",
+      "page": 3,
+      "bbox": [
+        251.08,
+        193.56,
+        540.52,
+        301.56
+      ],
+      "categories": [
+        "groups",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "attend",
+      "matched_columns": [
+        "attend"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E17"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Test-score-reweighted absolute and relative attendance rate: Calculated as the fraction of students attending that college among all test-takers within a parent income bin in the Pipeline Analysis Sample. Relative attendance rates are reported as a proportion of the mean attendance rate across all parent income bins for each college.",
+      "page": 3,
+      "bbox": [
+        251.08,
+        193.56,
+        540.52,
+        301.56
+      ],
+      "categories": [
+        "groups",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "rel_attend",
+      "matched_columns": [
+        "rel_attend"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E18"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Calculated as the ratio of rel_attend to rel_apply.",
+      "page": 3,
+      "bbox": [
+        251.08,
+        301.56,
+        540.52,
+        369.0
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "rel_att_cond_app",
+      "matched_columns": [
+        "rel_att_cond_app"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E19"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Unweighted relative application rate: Calculated using adjusted score-sending rates, the relative fraction of all standardized test takers who send test scores to a given college.",
+      "page": 3,
+      "bbox": [
+        251.08,
+        369.0,
+        540.52,
+        449.88
+      ],
+      "categories": [
+        "units",
+        "measures"
+      ],
+      "field_pattern": "rel_apply_unwgt",
+      "matched_columns": [
+        "rel_apply_unwgt"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E20"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Unweighted absolute and relative attendance rate: Calculated as the fraction of students attending that college among all test-takers within a parent income bin in the Pipeline Analysis Sample. Relative attendance rates are reported as a proportion of the mean attendance rate across all parent income bins for each college.",
+      "page": 3,
+      "bbox": [
+        251.08,
+        449.88,
+        540.52,
+        562.44
+      ],
+      "categories": [
+        "groups",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "attend_unwgt",
+      "matched_columns": [
+        "attend_unwgt"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E21"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Unweighted absolute and relative attendance rate: Calculated as the fraction of students attending that college among all test-takers within a parent income bin in the Pipeline Analysis Sample. Relative attendance rates are reported as a proportion of the mean attendance rate across all parent income bins for each college.",
+      "page": 3,
+      "bbox": [
+        251.08,
+        449.88,
+        540.52,
+        562.44
+      ],
+      "categories": [
+        "groups",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "rel_attend_unwgt",
+      "matched_columns": [
+        "rel_attend_unwgt"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E22"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Calculated as the ratio of rel_attend_unwgt to rel_apply_unwgt.",
+      "page": 3,
+      "bbox": [
+        251.08,
+        562.44,
+        540.52,
+        629.88
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "rel_att_cond_app_unwgt",
+      "matched_columns": [
+        "rel_att_cond_app_unwgt"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E23"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "The school average estimates reweighting on test score. Divide the test-score-reweighted absolute variables by this average to calculate the test-score- reweighted relative variables.",
+      "page": 5,
+      "bbox": [
+        251.08,
+        72.84,
+        540.52,
+        128.52
+      ],
+      "categories": [
+        "units",
+        "measures"
+      ],
+      "field_pattern": "[variable]_level",
+      "matched_columns": [
+        "attend_level",
+        "attend_unwgt_level"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E24"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "The unweighted school average estimates. Divide the unweighted absolute variables by this average to calculate the unweighted relative variables.",
+      "page": 5,
+      "bbox": [
+        251.08,
+        128.52,
+        540.52,
+        170.52
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "[variable]_unwgt_level",
+      "matched_columns": [
+        "attend_unwgt_level"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E25"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Indicator for public flagship universities (defined using the College Board Annual Survey of Colleges, 2016)",
+      "page": 5,
+      "bbox": [
+        251.08,
+        405.48,
+        540.52,
+        447.48
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "flagship",
+      "matched_columns": [
+        "flagship"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E26"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Indicator for public universities",
+      "page": 5,
+      "bbox": [
+        251.08,
+        447.48,
+        540.52,
+        465.0
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "public",
+      "matched_columns": [
+        "public"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E27"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "School group for the test-score band statistics",
+      "page": 5,
+      "bbox": [
+        251.08,
+        465.0,
+        540.52,
+        482.52
+      ],
+      "categories": [
+        "units",
+        "measures"
+      ],
+      "field_pattern": "test_band_tier",
+      "matched_columns": [
+        "test_band_tier"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E28"
+    }
+  ],
+  "selected_evidence": [
+    "E17",
+    "E26",
+    "E24",
+    "E25"
+  ],
+  "coverage": {
+    "row_unit": {
+      "available_evidence": [],
+      "selected_evidence": []
+    },
+    "time": {
+      "available_evidence": [
+        "E1",
+        "E3",
+        "E26"
+      ],
+      "selected_evidence": [
+        "E26"
+      ]
+    },
+    "groups": {
+      "available_evidence": [
+        "E1",
+        "E14",
+        "E15",
+        "E17",
+        "E18",
+        "E21",
+        "E22"
+      ],
+      "selected_evidence": [
+        "E17"
+      ]
+    },
+    "units": {
+      "available_evidence": [
+        "E8",
+        "E9",
+        "E10",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E20",
+        "E21",
+        "E22",
+        "E24",
+        "E28"
+      ],
+      "selected_evidence": [
+        "E17",
+        "E24"
+      ]
+    },
+    "uncertainty": {
+      "available_evidence": [],
+      "selected_evidence": []
+    },
+    "measures": {
+      "available_evidence": [
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "selected_evidence": [
+        "E17",
+        "E26",
+        "E24",
+        "E25"
+      ]
+    }
+  },
+  "mapped_columns": [
+    "attend",
+    "attend_level",
+    "attend_unwgt",
+    "attend_unwgt_level",
+    "flagship",
+    "name",
+    "par_income_bin",
+    "par_income_lab",
+    "public",
+    "rel_apply",
+    "rel_apply_unwgt",
+    "rel_att_cond_app",
+    "rel_att_cond_app_unwgt",
+    "rel_attend",
+    "rel_attend_unwgt",
+    "super_opeid",
+    "test_band_tier"
+  ],
+  "unresolved_columns": [
+    "stderr_attend",
+    "attend_sat",
+    "stderr_attend_sat",
+    "attend_level_sat",
+    "stderr_rel_apply",
+    "stderr_rel_attend",
+    "rel_apply_sat",
+    "stderr_rel_apply_sat",
+    "rel_attend_sat",
+    "stderr_rel_attend_sat",
+    "rel_att_cond_app_sat",
+    "attend_instate",
+    "stderr_attend_instate",
+    "attend_level_instate",
+    "attend_instate_sat",
+    "stderr_attend_instate_sat",
+    "attend_level_instate_sat",
+    "attend_oostate",
+    "stderr_attend_oostate",
+    "attend_level_oostate",
+    "attend_oostate_sat",
+    "stderr_attend_oostate_sat",
+    "attend_level_oostate_sat",
+    "rel_apply_instate",
+    "stderr_rel_apply_instate",
+    "rel_attend_instate",
+    "stderr_rel_attend_instate",
+    "rel_att_cond_app_instate",
+    "rel_apply_oostate",
+    "stderr_rel_apply_oostate",
+    "rel_attend_oostate",
+    "stderr_rel_attend_oostate",
+    "rel_att_cond_app_oostate",
+    "rel_apply_instate_sat",
+    "stderr_rel_apply_instate_sat",
+    "rel_attend_instate_sat",
+    "stderr_rel_attend_instate_sat",
+    "rel_att_cond_app_instate_sat",
+    "rel_apply_oostate_sat",
+    "stderr_rel_apply_oostate_sat",
+    "rel_attend_oostate_sat",
+    "stderr_rel_attend_oostate_sat",
+    "rel_att_cond_app_oostate_sat",
+    "stderr_attend_unwgt",
+    "attend_unwgt_instate",
+    "stderr_attend_unwgt_instate",
+    "attend_unwgt_oostate",
+    "stderr_attend_unwgt_oostate",
+    "attend_unwgt_level_instate",
+    "attend_unwgt_level_oostate",
+    "stderr_rel_attend_unwgt",
+    "stderr_rel_apply_unwgt",
+    "rel_attend_unwgt_instate",
+    "rel_attend_unwgt_oostate",
+    "stderr_rel_attend_unwgt_instate",
+    "stderr_rel_attend_unwgt_oostate",
+    "rel_apply_unwgt_instate",
+    "rel_apply_unwgt_oostate",
+    "stderr_rel_apply_unwgt_instate",
+    "stderr_rel_apply_unwgt_oostate",
+    "rel_att_cond_app_unwgt_instate",
+    "rel_att_cond_app_unwgt_oostate",
+    "tier",
+    "tier_name"
+  ],
+  "warnings": [
+    "Skipped complex merged table rows with more than three cells."
+  ],
+  "limitation": "Development prototype. Category tags are lexical availability signals, not verified completeness. Physical cells improve row binding but do not establish source applicability. Aliases retain family context in metadata; excerpts do not reproduce every qualifier. No learned generation or independent accuracy assessment."
+}

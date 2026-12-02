@@ -1,0 +1,444 @@
+{
+  "dataset_id": "college_characteristics",
+  "baseline_origin": "saved_original_AutoDDG_csv_baseline",
+  "baseline": "This dataset contains information on various educational institutions across the United States, including details such as institution name, location, enrollment figures, and financial metrics. It features 2,463 rows and 49 columns, with key identifiers like super_opeid and geographic data including state and county. The dataset also includes financial data such as average faculty salaries and sticker prices for tuition over different years. Additionally, it provides demographic breakdowns of student populations by race and field of study. Each column is carefully categorized, allowing for comprehensive analysis of educational trends and institutional performance.",
+  "baseline_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74",
+  "reviews_description_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74",
+  "csv_filename": "mrc_table10.csv",
+  "baseline_generation_sha256": "5f98704165f99ec62ba14fe5723de7a6a5037c3aff24939bc71f7d3dc3123275",
+  "upstream_review_sha256": "00cd18218badb5834464a31c4069730750f87d84a8d891f2f0cba5378e34e187",
+  "csv_sha256": "0a2536cd9a93bdee573b279d5e2aa5fabbc24f3d32386547dc1a910e9d4d594f",
+  "documentation": {
+    "filename": "Codebook-MRC-Table-10.pdf",
+    "sha256": "5abc0f4690c9342457d190bdc671ba09b366ae50b0e6bee572bd667b50737f9c",
+    "same_source_folder": true
+  },
+  "rows": 2463,
+  "columns": 49,
+  "facts": [
+    {
+      "fact_id": "college_characteristics:1",
+      "text": "Each row represents a college or college group identified by super_opeid; group characteristics generally use enrollment-weighted means, with location and tier taken from the largest college.",
+      "categories": [
+        "row_unit",
+        "denominator"
+      ],
+      "essential": true,
+      "priority": 0,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is one observation per super_opeid (college or college group)."
+        },
+        {
+          "page": 1,
+          "quote": "we report enrollment-weighted means of the underlying values for each of the colleges in that group , except for location and tier variables, where we report data for the largest college"
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Each row represents a college or college group identified by super_opeid; group characteristics generally use enrollment-weighted means, with location and tier taken from the largest college.",
+          "text_sha256": "d0a92d5e5aacf856aa96555c3d60cb32dc05ef86d968f6ea33c932af9d103786",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Rows are super_opeid colleges/groups; grouped characteristics are enrollment-weighted, except location/tier from the largest college.",
+          "text_sha256": "54fa272cf6b50ce773bf7930ecb3dda34b935664205003f6ea917913c3d69c88",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "college_characteristics:2",
+      "text": "exp_instr_pc_* records instructional expenditure per student, whereas exp_instr_* records total instructional expenditure.",
+      "categories": [
+        "measures",
+        "units"
+      ],
+      "essential": true,
+      "priority": 1,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "exp_instr_pc_[YEAR] Instructional Expenditures per Student"
+        },
+        {
+          "page": 2,
+          "quote": "exp_instr_[YEAR] Total Instructional Expenditures"
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "exp_instr_pc_* records instructional expenditure per student, whereas exp_instr_* records total instructional expenditure.",
+          "text_sha256": "de858a7491f27a0cd28ceb56a7cb0b463d6e1723ec1319165ec41540657c96ee",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "exp_instr_pc_* is instructional expenditure per student; exp_instr_* is total expenditure.",
+          "text_sha256": "db062e16e4d3b91628789582b39b308628aa77a13a70eb4b59ab7b008e3e6cea",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "college_characteristics:3",
+      "text": "asian_or_pacific_share_fall_2000 includes Asian or Pacific Islander undergraduate students.",
+      "categories": [
+        "population"
+      ],
+      "essential": true,
+      "priority": 2,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "asian_or_pacific_share_fall_2000 Share of Asian or Pacific Islander undergraduate students in Fall 2000"
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "asian_or_pacific_share_fall_2000 includes Asian or Pacific Islander undergraduate students.",
+          "text_sha256": "040e96476df28d275f0791bf97ad383108535031c71f501f6de8a94d80be2321",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "asian_or_pacific_share_fall_2000 includes Asian/Pacific Islander undergraduates.",
+          "text_sha256": "c132e9dbc6cc731eec6fbdd088fb922bf83680f7191a4c5af2508e0739cd48f6",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "college_characteristics:4",
+      "text": "grad_rate_150_p_* is the percentage graduating within 150% of normal time at four-year and two-year institutions.",
+      "categories": [
+        "measures",
+        "time"
+      ],
+      "essential": true,
+      "priority": 3,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "grad_rate_150_p_[YEAR] Percentage of students graduating within 150 percent of normal time at four-year and two-year institutions"
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "grad_rate_150_p_* is the percentage graduating within 150% of normal time at four-year and two-year institutions.",
+          "text_sha256": "cc5e5d94a2777ebd9cb7fd79ecbba5311c17b6f4a79091d9b8c2a4e5483bf11d",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "grad_rate_150_p_* gives graduation percentages within 150% of normal time at two-/four-year institutions.",
+          "text_sha256": "2aebcccf4bdd10dfb18222a6e806cb36e1802a84b03b179966d71aba734d7edb",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "college_characteristics:salary_price",
+      "text": "Fields include faculty salaries and annual sticker prices covering tuition plus fees.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Fields include faculty salaries and annual sticker prices covering tuition plus fees.",
+          "text_sha256": "7e6bad4dd38c7acca86c65c443262fbd5f1e630db9d2fe51ab22d94ce45c0c54",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Fields include faculty salaries and annual sticker prices covering tuition plus fees.",
+          "text_sha256": "7e6bad4dd38c7acca86c65c443262fbd5f1e630db9d2fe51ab22d94ce45c0c54",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "avgfacsal_[YEAR] Avg. Faculty Salary"
+        },
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "Average Annual Cost of Attendance (Tuition + Fees)"
+        }
+      ],
+      "categories": [
+        "measures"
+      ],
+      "essential": true,
+      "purpose": "retained_original_information",
+      "retains_original_spans": [
+        {
+          "text": "average faculty salaries and sticker prices for tuition",
+          "baseline_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74"
+        }
+      ],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "college_characteristics:enrollment",
+      "text": "IPEDS enrollment includes full-time and part-time undergraduates.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "IPEDS enrollment includes full-time and part-time undergraduates.",
+          "text_sha256": "64dc9ac3bd7b1e4cb2a3c35595407278f71bd816d10a7ac8058eaa6398536feb",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "IPEDS enrollment includes full-time and part-time undergraduates.",
+          "text_sha256": "64dc9ac3bd7b1e4cb2a3c35595407278f71bd816d10a7ac8058eaa6398536feb",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "Total IPEDS undergraduate enrollment (full time + part time)"
+        }
+      ],
+      "categories": [
+        "measures",
+        "population"
+      ],
+      "essential": true,
+      "purpose": "retained_original_information",
+      "retains_original_spans": [
+        {
+          "text": "enrollment figures",
+          "baseline_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74"
+        }
+      ],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "college_characteristics:study_shares",
+      "text": "Demographic and major shares cover race and fields such as STEM, business and humanities.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Demographic and major shares cover race and fields such as STEM, business and humanities.",
+          "text_sha256": "44b434a2afcf01d060b8dd9a27afaa7d028347c8e7aa9907256b4d7d5702987d",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Demographic and major shares cover race and fields such as STEM, business and humanities.",
+          "text_sha256": "44b434a2afcf01d060b8dd9a27afaa7d028347c8e7aa9907256b4d7d5702987d",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "black_share_fall_2000 Share of Black undergraduate students"
+        },
+        {
+          "kind": "pdf",
+          "page": 3,
+          "quote": "pct_stem_2000 STEM Major Share in 2000"
+        },
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "pct_business_2000 Business Major Share in 2000"
+        }
+      ],
+      "categories": [
+        "measures",
+        "population"
+      ],
+      "essential": true,
+      "purpose": "retained_original_information",
+      "retains_original_spans": [
+        {
+          "text": "race and field of study",
+          "baseline_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74"
+        }
+      ],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "college_characteristics:names_geography",
+      "text": "name, state, county and cz describe institutional names and geography.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "name, state, county and cz describe institutional names and geography.",
+          "text_sha256": "a215f920e10205fc0830e4c474f0b6220e2762dbd4351b5810e93b9a38ad4efd",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "name, state, county and cz describe institutional names and geography.",
+          "text_sha256": "a215f920e10205fc0830e4c474f0b6220e2762dbd4351b5810e93b9a38ad4efd",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "name Name of Institution / Super-OPEID Cluster"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "state State"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "county County name"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "cz Commuting Zone ID"
+        }
+      ],
+      "categories": [
+        "row_unit"
+      ],
+      "essential": true,
+      "purpose": "retained_original_information",
+      "retains_original_spans": [
+        {
+          "text": "institution name",
+          "baseline_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74"
+        },
+        {
+          "text": "geographic data including state and county",
+          "baseline_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74"
+        }
+      ],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "college_characteristics:sources",
+      "text": "Sources are mainly IPEDS 2000/2013 and the College Scorecard.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Sources are mainly IPEDS 2000/2013 and the College Scorecard.",
+          "text_sha256": "c93ce987a26db908deb160d81090839a4c3ae1e2bc8c757001b7ea604a90fe56",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Sources are mainly IPEDS 2000/2013 and the College Scorecard.",
+          "text_sha256": "c93ce987a26db908deb160d81090839a4c3ae1e2bc8c757001b7ea604a90fe56",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "IPEDS database in 2000 and 2013 and the College Scorecard."
+        }
+      ],
+      "categories": [
+        "time"
+      ],
+      "essential": true,
+      "purpose": "missing_source_detail",
+      "retains_original_spans": [],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    }
+  ],
+  "sentence_reviews": [],
+  "coverage_review": [
+    {
+      "check_id": "college_characteristics:1",
+      "fact_id": "college_characteristics:1",
+      "target": "college or college-group row unit",
+      "label": "partial",
+      "reason": "College rows described without the college-group unit.",
+      "excerpt": "various educational institutions",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "college_characteristics:2",
+      "fact_id": "college_characteristics:2",
+      "target": "correct field-specific expenditure units: exp_instr_pc is per student; exp_instr is total",
+      "label": "omitted",
+      "reason": "No instructional expenditure definition.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "college_characteristics:3",
+      "fact_id": "college_characteristics:3",
+      "target": "Asian OR Pacific Islander coverage when describing that share",
+      "label": "omitted",
+      "reason": "Generic race breakdown does not identify Asian/Pacific coverage.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "college_characteristics:4",
+      "fact_id": "college_characteristics:4",
+      "target": "graduation within 150% of normal time",
+      "label": "omitted",
+      "reason": "No 150%-of-normal-time graduation definition.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    }
+  ],
+  "limitation": "Known development facts and reviews reused from manual_v1; this is a workflow test, not a new accuracy benchmark.",
+  "policy_version": "2.0",
+  "packet_note": "Existing semantic assertions plus explicit source-reviewed retention and missing-detail units. This is known-data engineering validation, not independent generalization."
+}

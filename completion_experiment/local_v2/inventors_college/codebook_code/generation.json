@@ -1,0 +1,21 @@
+{
+  "dataset_id": "inventors_college",
+  "condition": "codebook_code",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "4.57.6",
+  "input_tokens": 10289,
+  "output_tokens": 168,
+  "hit_token_limit": false,
+  "seconds": 16.105780416000925,
+  "words": 115,
+  "request_sha256": "558137659603cc5547cb366056a429b8d490b9e94ba36f70d784496525f076b4",
+  "description_sha256": "c74c8e469f243216c870353576f43c3aa317022711e8a86f9cff3b4da4fa9367",
+  "new_paid_calls": 0,
+  "network_allowed": false,
+  "seed": null,
+  "do_sample": false,
+  "max_new_tokens": 512
+}

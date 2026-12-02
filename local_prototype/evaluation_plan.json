@@ -1,0 +1,123 @@
+{
+  "stage": "Evaluation targets fixed after source acquisition and before first test generation; generator already frozen at ad238d4.",
+  "method": "Four prespecified semantic targets per table. Literal uninterpreted CSV column names do not count as definitions. Supported requires the entire target; partial is relevant valid detail missing a qualification; omitted has no explanation; incorrect contradicts documentation; ambiguous leaves materially different interpretations.",
+  "accuracy": "Assess every selected excerpt for contextual support, not just exact copying. A field fragment or a multi-table excerpt whose applicability is unresolved is ambiguous/unsupported. Provenance checks are distinct from semantic review.",
+  "datasets": [
+    {
+      "dataset_id": "credit_county",
+      "checks": [
+        {
+          "check_id": "credit_county:row_unit",
+          "target": "County \u00d7 child race \u00d7 parental income percentile cells, not one row per county alone.",
+          "page": 1,
+          "quote": "Each row in these datasets represents a unique combination of county (or commuting zone), child race, and parental income percentile."
+        },
+        {
+          "check_id": "credit_county:score_definition",
+          "target": "shrunk_xkid_vscore2020 is average Vantage 4.0 Score in 2020.",
+          "page": 1,
+          "quote": "Average Vantage 4.0 Score in 2020"
+        },
+        {
+          "check_id": "credit_county:cohort",
+          "target": "Children born in 1978\u20131985; outcomes measured in 2020.",
+          "page": 1,
+          "quote": "reports outcomes for children born between 1978 and 1985, measured in 2020."
+        },
+        {
+          "check_id": "credit_county:parent_percentile",
+          "target": "Parental national income percentiles 25, 50, 75; -9 denotes average.",
+          "page": 1,
+          "quote": "Parental national income percentile (25, 50, 75, or -9 for average)"
+        }
+      ]
+    },
+    {
+      "dataset_id": "student_loan_cz",
+      "checks": [
+        {
+          "check_id": "student_loan_cz:row_unit",
+          "target": "Commuting zone \u00d7 child race \u00d7 parental income percentile cells.",
+          "page": 1,
+          "quote": "Each row in these datasets represents a unique combination of county (or commuting zone), child race, and parental income percentile."
+        },
+        {
+          "check_id": "student_loan_cz:loan_definition",
+          "target": "shrunk_xkid_stubalance2020 is average student loan balance in 2020.",
+          "page": 1,
+          "quote": "Average student loan balance in 2020"
+        },
+        {
+          "check_id": "student_loan_cz:cohort",
+          "target": "Children born in 1978\u20131985; outcomes measured in 2020.",
+          "page": 1,
+          "quote": "reports outcomes for children born between 1978 and 1985, measured in 2020."
+        },
+        {
+          "check_id": "student_loan_cz:parent_percentile",
+          "target": "Parental national income percentiles 25, 50, 75; -9 denotes average.",
+          "page": 1,
+          "quote": "Parental national income percentile (25, 50, 75, or -9 for average)"
+        }
+      ]
+    },
+    {
+      "dataset_id": "selective_colleges",
+      "checks": [
+        {
+          "check_id": "selective_colleges:row_unit",
+          "target": "College \u00d7 parental-income-bin observations.",
+          "page": 1,
+          "quote": "This table reports our pipeline analysis numbers by college and parental income bin"
+        },
+        {
+          "check_id": "selective_colleges:sample",
+          "target": "U.S. SAT/ACT takers in 2011, 2013 or 2015 who can be linked to parental income.",
+          "page": 1,
+          "quote": "students in the US who took the SAT or ACT in 2011, 2013, or 2015 which we can link to parent incomes."
+        },
+        {
+          "check_id": "selective_colleges:conditional_rate",
+          "target": "rel_att_cond_app is rel_attend divided by rel_apply.",
+          "page": 3,
+          "quote": "Calculated as the ratio of rel_attend to rel_apply."
+        },
+        {
+          "check_id": "selective_colleges:uncertainty",
+          "target": "stderr_[variable] denotes standard error, not standard deviation.",
+          "page": 4,
+          "quote": "Standard error for a given variable described above."
+        }
+      ]
+    },
+    {
+      "dataset_id": "gender_childhood_cz",
+      "checks": [
+        {
+          "check_id": "gender_childhood_cz:row_population",
+          "target": "Employment by childhood CZ at age 30, for children of parents who remain in the CZ throughout the sample window.",
+          "page": 1,
+          "quote": "at age 30 for children whose parents are \"permanent residents\" (the parents did not leave the CZ for the duration of the sample window)"
+        },
+        {
+          "check_id": "gender_childhood_cz:grouping",
+          "target": "Employment outcomes separated by child gender and parental income quintile.",
+          "page": 1,
+          "quote": "sorted by child's gender and parent's income quintile."
+        },
+        {
+          "check_id": "gender_childhood_cz:employment_definition",
+          "target": "w2_pos_30 indicates positive W-2 earnings and is the preferred baseline employment measure.",
+          "page": 1,
+          "quote": "w2_pos_30: An indicator for whether the child reports positive W-2 earnings."
+        },
+        {
+          "check_id": "gender_childhood_cz:uncertainty",
+          "target": "[outcome]_var_* is the variance of the estimator, equal to squared standard error.",
+          "page": 2,
+          "quote": "Same as above, but measures the variance (square of the standard error) of the estimator of the outcome"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,710 @@
+{
+  "inventors_college": {
+    "documentation": {
+      "filename": "Inventors-Codebook-Table-3.pdf",
+      "sha256": "8923d34722f3dadf5eac03f5484185713f227aa614e749b43dfaa947de2e67c8",
+      "same_source_folder": true
+    },
+    "csv_sha256": "174862d1ebedc009cde7945ac455d476fd7b6e3c39b3e82852ada5b6b94ba4a3",
+    "targets": [
+      {
+        "target_id": "inventors_college:1",
+        "target": "college row unit",
+        "source_assertion": "Each row represents a college or institution cluster, identified by super_opeid.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "There is one row in this table for each college."
+          },
+          {
+            "page": 2,
+            "quote": "super_opeid Institution OPEID / Cluster ID when combining multiple OPEIDs"
+          }
+        ]
+      },
+      {
+        "target_id": "inventors_college:2",
+        "target": "inventor shares and patent/citation totals rather than counts of filings in five periods",
+        "source_assertion": "inventor measures the share of students who are inventors; total_patents and total_cites are totals of patents granted to students and citations received.",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "inventor Share of inventors among students"
+          },
+          {
+            "page": 2,
+            "quote": "total_patents Total number of patents granted to students total_cites Total number of patent citations obtained by students"
+          }
+        ]
+      },
+      {
+        "target_id": "inventors_college:3",
+        "target": "parent income quintiles",
+        "source_assertion": "count_pq1 through count_pq5 count students by parental income quintile, while inventor_pq1 through inventor_pq5 give inventor shares within those groups.",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "count_pq_[quintile] Number of students with parents in quintile [quintile] of the income distribution"
+          },
+          {
+            "page": 2,
+            "quote": "inventor_pq_[quintile] Share of inventors among students with parents in quintile [quintile] of the income distribution"
+          }
+        ]
+      },
+      {
+        "target_id": "inventors_college:4",
+        "target": "college assigned by most attendance in ages 19-22",
+        "source_assertion": "Students are assigned to the college they attended longest during ages 19\u201322; the sample covers the 1980\u20131984 birth cohorts.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "the institution the child attended for the greatest amount of time during the four calendar years in which the child turned 19-22."
+          },
+          {
+            "page": 1,
+            "quote": "The sample includes all children born in the 1980-84 birth cohorts"
+          }
+        ]
+      }
+    ]
+  },
+  "inventors_childhood_cz": {
+    "documentation": {
+      "filename": "Inventors-Codebook-Table-1.pdf",
+      "sha256": "69b60f257a75806bf9d0c761288c3273a3ca80150ac47df9b9e77fdd2f313e16",
+      "same_source_folder": true
+    },
+    "csv_sha256": "a61602947f9705dfdb87fd55b9fc42affaa6ef397700f31b712c1fb1a0337b8b",
+    "targets": [
+      {
+        "target_id": "inventors_childhood_cz:1",
+        "target": "childhood CZ row unit rather than cities",
+        "source_assertion": "Each row represents a childhood commuting zone, identified by par_cz; par_state records its associated state.",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "par_cz Childhood commuting zone of residence"
+          },
+          {
+            "page": 2,
+            "quote": "par_state Childhood state Federal Information Processing Standard (FIPS) code"
+          }
+        ]
+      },
+      {
+        "target_id": "inventors_childhood_cz:2",
+        "target": "share of children becoming inventors",
+        "source_assertion": "inventor is the share of children who become inventors, with separate gender and technology-category outcomes.",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "inventor Share of children who go on to become inventors"
+          },
+          {
+            "page": 2,
+            "quote": "inventor_cat_[c] Share of children who patent in technology category [c]."
+          },
+          {
+            "page": 2,
+            "quote": "[outcome]_g_m Identical to variable [outcome], but restricting the sample to males."
+          }
+        ]
+      },
+      {
+        "target_id": "inventors_childhood_cz:3",
+        "target": "parent income quintiles",
+        "source_assertion": "Parent-income breakdowns use quintiles; parent ranks are based on mean household income during 1996\u20132000 within birth cohort.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "mean household income from 1996 to 2000 relative to other parents with children in the same birth cohor t."
+          },
+          {
+            "page": 1,
+            "quote": "by parent income quintile."
+          }
+        ]
+      },
+      {
+        "target_id": "inventors_childhood_cz:4",
+        "target": "highly cited inventor ranking rather than patent ranking",
+        "source_assertion": "top5cit concerns highly cited inventors: the top 5% of inventors ranked by their total patent citations by 2014 within birth cohort.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "among the 5% of inventors with the most patent citations by 2014 within his birth cohort."
+          }
+        ]
+      }
+    ]
+  },
+  "atlas_county_covariates": {
+    "documentation": {
+      "filename": "Codebook-for-Table-10.pdf",
+      "sha256": "1f93915a6f478f92f392a911bff6e06b7d14b714ab83d1b0491e513ee2b1479b",
+      "same_source_folder": true
+    },
+    "csv_sha256": "4eb4f2f89292eb8f1d299bf104f870247ec432fe572a46e42fda89ec5ac98416",
+    "targets": [
+      {
+        "target_id": "atlas_county_covariates:1",
+        "target": "county row unit rather than mixed counties/cities",
+        "source_assertion": "Each row represents one county, identified by state and county FIPS codes.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Each county is uniquely identified by two identifiers \u2013 state and county (2010 FIPS)."
+          }
+        ]
+      },
+      {
+        "target_id": "atlas_county_covariates:2",
+        "target": "income and poverty measures",
+        "source_assertion": "Income fields include mean and median household income; poverty fields measure the share of individuals below the federal poverty line.",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "hhinc_mean2000 Mean household income."
+          },
+          {
+            "page": 2,
+            "quote": "med_hhinc[year] Median household income."
+          },
+          {
+            "page": 3,
+            "quote": "Share of individuals in the county below the federal poverty line"
+          }
+        ]
+      },
+      {
+        "target_id": "atlas_county_covariates:3",
+        "target": "variable-specific measurement periods",
+        "source_assertion": "Dates vary by measure: hhinc_mean2000 uses the 2000 Census, med_hhinc2016 uses the 2012\u20132016 ACS, and job_density_2013 measures jobs per square mile.",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "hhinc_mean2000 Mean household income. Obtained from 2000 Decennial Census"
+          },
+          {
+            "page": 2,
+            "quote": "the data for 2016 comes from the 2012-2016 American Community Survey."
+          },
+          {
+            "page": 2,
+            "quote": "job_density_2013 Number of jobs per square mile in each county."
+          }
+        ]
+      },
+      {
+        "target_id": "atlas_county_covariates:4",
+        "target": "generally population-weighted tract aggregation with exceptions",
+        "source_assertion": "County covariates generally use population-weighted tract means; exceptions are ann_avg_job_growth_2004_2013, job_density_2013 and popdensity.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "All county-level covariates are computed as the population weighted means of the corresponding tract-level covariate, except for: ann_avg_job_growth_2004_2013, job_density_2013, and popdensity."
+          }
+        ]
+      }
+    ]
+  },
+  "atlas_county_outcomes": {
+    "documentation": {
+      "filename": "Codebook-for-Table-2.pdf",
+      "sha256": "b869c82975aed5cb69cd3c85e5a1775671e29f7bce254050cf3c2b5c25ba2511",
+      "same_source_folder": true
+    },
+    "csv_sha256": "c355f7cade477637edb57a09b81e11bc102cb61d76a4758bea640590f51a5895",
+    "targets": [
+      {
+        "target_id": "atlas_county_outcomes:1",
+        "target": "county row unit rather than mixed city/state rows",
+        "source_assertion": "Each row represents one county; state and county are 2010 FIPS identifiers.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "there is exactly one row per county."
+          },
+          {
+            "page": 1,
+            "quote": "state and county (2010 FIPS codes)."
+          }
+        ]
+      },
+      {
+        "target_id": "atlas_county_outcomes:2",
+        "target": "household income rank conditional on parent percentile 25",
+        "source_assertion": "kfr_*_p25 reports mean child household-income rank predicted for parents at the national 25th income percentile.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "kfr_[race]_[gender]_p25 Num Mean household income rank for children whose parents were at the 25th percentile of the national income distribution."
+          }
+        ]
+      },
+      {
+        "target_id": "atlas_county_outcomes:3",
+        "target": "race and gender groupings",
+        "source_assertion": "Columns distinguish pooled, White, Black and Hispanic groups and pooled, male and female estimates for the 1978\u20131983 birth cohorts.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "We provide data for children born between 1978 and 1983."
+          },
+          {
+            "page": 1,
+            "quote": "Race is either Pooled, White, Black or Hispanic."
+          },
+          {
+            "page": 1,
+            "quote": "Gender is one of pooled, male or female."
+          }
+        ]
+      },
+      {
+        "target_id": "atlas_county_outcomes:4",
+        "target": "incarceration measured April 1, 2010",
+        "source_assertion": "jail_*_p25 is the fraction incarcerated on April 1, 2010 for that same parental-income condition; _se fields report standard errors.",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "Fraction of children born in 1978-1983 birth cohorts with parents at the 25th percentile of the national income distribution who were incarcerated on April 1st, 2010."
+          },
+          {
+            "page": 2,
+            "quote": "Estimated standard error for jail_[race]_[gender]_p25"
+          },
+          {
+            "page": 2,
+            "quote": "Estimated standard error for kfr_[race]_[gender]_p25"
+          }
+        ]
+      }
+    ]
+  },
+  "life_national_mortality": {
+    "documentation": {
+      "filename": "health_ineq_online_table_15_readme.pdf",
+      "sha256": "7e1722d6fd43d843ee8ec442a2da4c810fc96b21d01cc52ca0c85ec88a71d57b",
+      "same_source_folder": true
+    },
+    "csv_sha256": "191d50519fda18a2db40027725dded39d1a9305908d45b3945e3fc75285cd3e4",
+    "targets": [
+      {
+        "target_id": "life_national_mortality:1",
+        "target": "aggregated mortality cell rather than individual record",
+        "source_assertion": "Rows contain aggregated mortality-rate cells.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "This table reports US mortality rates by gender, age, year and household income percentile."
+          }
+        ]
+      },
+      {
+        "target_id": "life_national_mortality:2",
+        "target": "gender-age-year-income-percentile cell grouping",
+        "source_assertion": "Cells are grouped by gender, age at death, year of death and household-income percentile.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "gnd Gender pctile Household Income Percentile age_at_d Age at Death yod Year of Death"
+          },
+          {
+            "page": 1,
+            "quote": "This table reports US mortality rates by gender, age, year and household income percentile."
+          }
+        ]
+      },
+      {
+        "target_id": "life_national_mortality:3",
+        "target": "mortality rate denominator is beginning-of-year count",
+        "source_assertion": "mortrate uses count, the count at the beginning of the year, as its denominator; hh_inc records mean household income.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "count Count at Beginning of Year (mortrate denominator)"
+          },
+          {
+            "page": 1,
+            "quote": "hh_inc Mean Household Income"
+          }
+        ]
+      },
+      {
+        "target_id": "life_national_mortality:4",
+        "target": "income lag two years at ages 40-63 and income at age 61 for ages 64-76",
+        "source_assertion": "Income is measured two years earlier at ages 40\u201363 and at age 61 for deaths at ages 64\u201376; lag gives the interval.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Household incomes are measured two years prior to the mortality rate for mortality rates at ages 40-63, and at age 61 for mortality rates at ages 64-76."
+          },
+          {
+            "page": 1,
+            "quote": "The \u201clag\u201d variable indicates the number of years between measurement of income and mortality."
+          }
+        ]
+      }
+    ]
+  },
+  "life_county_expectancy": {
+    "documentation": {
+      "filename": "health_ineq_online_table_11_readme.pdf",
+      "sha256": "524c45a0a273e73224abd9e08a19e238b25b6d9850c7395fba95fcd882341099",
+      "same_source_folder": true
+    },
+    "csv_sha256": "af9a8ad1f208c10e62079db19b4d01a79c2c15ba668cdd9a98c4ef705f671565",
+    "targets": [
+      {
+        "target_id": "life_county_expectancy:1",
+        "target": "county row unit rather than city/CZ/state observations",
+        "source_assertion": "Each row represents a county of residence; CZ and state fields supply geographic identifiers for that county.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "by county of residence."
+          },
+          {
+            "page": 1,
+            "quote": "cz Commuting Zone ID"
+          },
+          {
+            "page": 1,
+            "quote": "state_id State FIPS"
+          }
+        ]
+      },
+      {
+        "target_id": "life_county_expectancy:2",
+        "target": "income quartiles rather than calendar quarters",
+        "source_assertion": "Life expectancy is measured at age 40 for women and men in each quartile of the national income distribution.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "life expectancy point estimates and standard errors for men and women at age 40 for each quartile of the national income distribution"
+          }
+        ]
+      },
+      {
+        "target_id": "life_county_expectancy:3",
+        "target": "both adjusted and unadjusted estimates",
+        "source_assertion": "le_raceadj_* contains race-adjusted estimates; le_agg_* contains unadjusted estimates.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Both race- adjusted and unadjusted estimates are reported."
+          },
+          {
+            "page": 1,
+            "quote": "le_raceadj_q1_F Female Life Expectancy by Income Quartile Race-Adjusted, Q1 le_agg_q1_F Unadjusted, Q1"
+          }
+        ]
+      },
+      {
+        "target_id": "life_county_expectancy:4",
+        "target": "uncertainty fields are standard errors",
+        "source_assertion": "sd_le_* fields are standard errors of those life-expectancy estimates, with separate fields for income quartile, gender and adjustment status.",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "sd_le_raceadj_q1_F Standard Error of Female Life Expectancy by Income Quartile Race-Adjusted, Q1 sd_le_agg_q1_F Unadjusted, Q1"
+          },
+          {
+            "page": 2,
+            "quote": "sd_le_raceadj_q1_M Standard Error of Male Life Expectancy by Income Quartile Race-Adjusted, Q1"
+          }
+        ]
+      }
+    ]
+  },
+  "race_national_statistics": {
+    "documentation": {
+      "filename": "table_1.pdf",
+      "sha256": "1f41d3d46080a9d660ccf8c375450d55904636f99cb8200efe0f13881e011299",
+      "same_source_folder": true
+    },
+    "csv_sha256": "a223bdae32eb9c1649786ee97d3d6fcdf498e552b3ac131299c780873bc74760",
+    "targets": [
+      {
+        "target_id": "race_national_statistics:1",
+        "target": "one row per parent income percentile",
+        "source_assertion": "Each row corresponds to one parent household-income percentile.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "There is one row for each parent income percentile."
+          },
+          {
+            "page": 1,
+            "quote": "par_pctile Parent household income rank."
+          }
+        ]
+      },
+      {
+        "target_id": "race_national_statistics:2",
+        "target": "1978-1983 birth cohorts",
+        "source_assertion": "The population comprises children born in 1978\u20131983, with smaller cells suppressed under the documented disclosure rules.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "for children born in years 1978-83."
+          },
+          {
+            "page": 1,
+            "quote": "bins in which there are fewer than 10 children are suppressed."
+          }
+        ]
+      },
+      {
+        "target_id": "race_national_statistics:3",
+        "target": "race and gender groupings",
+        "source_assertion": "Columns separate racial groups and male, female or pooled estimates; some series are available only for Black and White children.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "some series in this table are only shown for black and white children"
+          },
+          {
+            "page": 1,
+            "quote": "Race-specific statistics are reported by gender (male or female) or for all children (pooled)."
+          }
+        ]
+      },
+      {
+        "target_id": "race_national_statistics:4",
+        "target": "adult household income ranks rather than demographic densities",
+        "source_assertion": "kfr_* gives mean child household-income rank and kir_* mean child individual-income rank; other fields include college attendance, hours worked and incarceration.",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "kfr_[race]_[gender] Mean child family (household) income rank by race and by gender."
+          },
+          {
+            "page": 3,
+            "quote": "kir_[race]_[gender] Mean child individual income rank by race and gender."
+          },
+          {
+            "page": 2,
+            "quote": "Percentage of children with college attendance by race and gender"
+          },
+          {
+            "page": 2,
+            "quote": "Mean number of weekly working hours over the past year by race and gender."
+          },
+          {
+            "page": 2,
+            "quote": "Percentage of children incarcerated by race and gender."
+          }
+        ]
+      }
+    ]
+  },
+  "race_cz_income": {
+    "documentation": {
+      "filename": "table_4.pdf",
+      "sha256": "edaf72a75770edea01d87529d9f8de2167f79a4a7cb603adff4acc6d4938d88b",
+      "same_source_folder": true
+    },
+    "csv_sha256": "4e8f7f9c6664f560a3fc4a51716f796c72db99eb1badeda901db04c144178ebf",
+    "targets": [
+      {
+        "target_id": "race_cz_income:1",
+        "target": "CZ row unit rather than cities",
+        "source_assertion": "Each row represents the commuting zone where children grew up, identified by cz and cz_name.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "There is one row in each of these tables per CZ."
+          },
+          {
+            "page": 2,
+            "quote": "cz Unique identifier for commuting zone (analogous to metro area) where child grew up cz_name Name of commuting zone where child grew up"
+          }
+        ]
+      },
+      {
+        "target_id": "race_cz_income:2",
+        "target": "adult individual and household income ranks",
+        "source_assertion": "kfr_* reports mean adult household-income rank and kir_* mean individual-income rank, with race and gender distinctions specified by field.",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "kfr_pooled_p25 Mean kid household income rank"
+          },
+          {
+            "page": 2,
+            "quote": "kir_[race]_[gender]_p[pctile] Mean kid individual income rank"
+          }
+        ]
+      },
+      {
+        "target_id": "race_cz_income:3",
+        "target": "predictions at parent income percentiles 25 and 75",
+        "source_assertion": "Predictions use parents at the national 25th or 75th income percentile for children born in 1978\u20131983.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "for children born in years 1978-1983."
+          },
+          {
+            "page": 1,
+            "quote": "at the 25th (corresponding to the outcomes of children of below-median-income parents) and 75th percentile (above-median-income parents) in the national income distribution using a linear specification."
+          }
+        ]
+      },
+      {
+        "target_id": "race_cz_income:4",
+        "target": "2000 Census population counts",
+        "source_assertion": "cz_pop2000 and race-specific population fields contain counts from the 2000 Census, aggregated from counties to commuting zones.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "We obtain population counts by race and ethnicity for each county from the 2000 decennial Census"
+          },
+          {
+            "page": 1,
+            "quote": "We then aggregate the counts to the CZ-level using a county to CZ crosswalk."
+          },
+          {
+            "page": 2,
+            "quote": "cz_pop2000 CZ population in 2000 Census"
+          }
+        ]
+      }
+    ]
+  },
+  "college_access_mobility": {
+    "documentation": {
+      "filename": "Codebook-MRC-Table-1.pdf",
+      "sha256": "763ea87999be324f4de707e849e4f092afc04e89ccc9e090908e10a35a5123e3",
+      "same_source_folder": true
+    },
+    "csv_sha256": "0ccc030b1e91f9372fa4d7b05db971dfc2c842643dce0ec3ad7ad1f5fa9a604d",
+    "targets": [
+      {
+        "target_id": "college_access_mobility:1",
+        "target": "college reporting unit",
+        "source_assertion": "Rows represent colleges, college groups or the special attendance categories identified by super_opeid.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "name Name of college (or college group)"
+          },
+          {
+            "page": 1,
+            "quote": "super_opeid Institution OPEID / Cluster ID when combining multiple OPEIDs: -99 = late goers"
+          },
+          {
+            "page": 1,
+            "quote": "-9 = Never attended college up to and including 2013"
+          }
+        ]
+      },
+      {
+        "target_id": "college_access_mobility:2",
+        "target": "bottom parent income quintile rather than quartile",
+        "source_assertion": "par_q1 is the share of students whose parents fall in the bottom income quintile.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "par_q1 Fraction of parents in the Bottom 20% of the income distribution"
+          }
+        ]
+      },
+      {
+        "target_id": "college_access_mobility:3",
+        "target": "joint mobility share of all students versus conditional success rate",
+        "source_assertion": "mr_kq5_pq1 measures the joint share: bottom-quintile parents and top-quintile child income, divided by all students. kq5_cond_parq1 instead divides by students with bottom-quintile parents.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "mr_kq5_pq1 Mobility Rate: Percent of students who have parents in the Bottom 20% of the income distribution and reach the Top 20% of the income distribution"
+          },
+          {
+            "page": 1,
+            "quote": "kq5_cond_parq1 Percent of children who reach the Top 20% of the income distribution among children with parents in the Bottom 20% of the income distribution"
+          }
+        ]
+      },
+      {
+        "target_id": "college_access_mobility:4",
+        "target": "per-household five-year income average versus across-student median",
+        "source_assertion": "par_median is the median across students\u2019 parent-household incomes, where each household\u2019s income is its average annual income over the child\u2019s ages 15\u201319, adjusted to 2015 dollars.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "par_median Median parent household income"
+          },
+          {
+            "page": 1,
+            "quote": "We measure parental income as the average annual household total income before taxes and transfers (defined as Adjusted Gross Income) and adjusted for inflation to 2015 dollars over the five years when the child turned 15 -19."
+          }
+        ]
+      }
+    ]
+  },
+  "college_characteristics": {
+    "documentation": {
+      "filename": "Codebook-MRC-Table-10.pdf",
+      "sha256": "5abc0f4690c9342457d190bdc671ba09b366ae50b0e6bee572bd667b50737f9c",
+      "same_source_folder": true
+    },
+    "csv_sha256": "0a2536cd9a93bdee573b279d5e2aa5fabbc24f3d32386547dc1a910e9d4d594f",
+    "targets": [
+      {
+        "target_id": "college_characteristics:1",
+        "target": "college or college-group row unit",
+        "source_assertion": "Each row represents a college or college group identified by super_opeid; group characteristics generally use enrollment-weighted means, with location and tier taken from the largest college.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "There is one observation per super_opeid (college or college group)."
+          },
+          {
+            "page": 1,
+            "quote": "we report enrollment-weighted means of the underlying values for each of the colleges in that group , except for location and tier variables, where we report data for the largest college"
+          }
+        ]
+      },
+      {
+        "target_id": "college_characteristics:2",
+        "target": "correct field-specific expenditure units: exp_instr_pc is per student; exp_instr is total",
+        "source_assertion": "exp_instr_pc_* records instructional expenditure per student, whereas exp_instr_* records total instructional expenditure.",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "exp_instr_pc_[YEAR] Instructional Expenditures per Student"
+          },
+          {
+            "page": 2,
+            "quote": "exp_instr_[YEAR] Total Instructional Expenditures"
+          }
+        ]
+      },
+      {
+        "target_id": "college_characteristics:3",
+        "target": "Asian OR Pacific Islander coverage when describing that share",
+        "source_assertion": "asian_or_pacific_share_fall_2000 includes Asian or Pacific Islander undergraduate students.",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "asian_or_pacific_share_fall_2000 Share of Asian or Pacific Islander undergraduate students in Fall 2000"
+          }
+        ]
+      },
+      {
+        "target_id": "college_characteristics:4",
+        "target": "graduation within 150% of normal time",
+        "source_assertion": "grad_rate_150_p_* is the percentage graduating within 150% of normal time at four-year and two-year institutions.",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "grad_rate_150_p_[YEAR] Percentage of students graduating within 150 percent of normal time at four-year and two-year institutions"
+          }
+        ]
+      }
+    ]
+  }
+}

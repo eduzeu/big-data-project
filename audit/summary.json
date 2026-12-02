@@ -1,0 +1,32 @@
+{
+  "saved_AutoDDG_baselines": 10,
+  "reviewed_assertions_reused": 40,
+  "verified_source_quotes": 82,
+  "whole_sentences_preserved": 4,
+  "sentences_removed_from_draft": 44,
+  "automatic_candidate_warnings": {
+    "possible_parent_income_group_mismatch": 1,
+    "possible_geographic_unit_mismatch": 4,
+    "possible_income_group_vs_calendar_period_mismatch": 1
+  },
+  "imported_prior_review_labels": {
+    "incorrect": 7,
+    "supported": 6,
+    "partial": 6,
+    "omitted": 20,
+    "ambiguous": 1
+  },
+  "controls": {
+    "conflict_control_results": "blocked_source_conflict",
+    "unreviewed_control_results": "blocked_no_reviewed_facts"
+  },
+  "software_tests": 95,
+  "average_words": {
+    "original": 94.7,
+    "draft": 82.1
+  },
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "generation_socket_attempts": 0,
+  "conclusion": "A working annotation-assisted audit/revision stage. No new semantic accuracy score or improvement of the AutoDDG model is established."
+}

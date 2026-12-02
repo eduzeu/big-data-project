@@ -1,0 +1,82 @@
+{
+  "method": "Codex direct inspection of original table documentation, separate from generation prompts and model judgments. These seven regression checks are not a full independent human review.",
+  "checks": [
+    {
+      "dataset_id": "life_county_expectancy",
+      "source_id": "DOC:p1",
+      "quote": "Both race- adjusted and unadjusted estimates are reported.",
+      "interpretation": "Both adjustment families must be distinguished; do not call all estimates adjusted.",
+      "documentation": {
+        "filename": "health_ineq_online_table_11_readme.pdf",
+        "sha256": "524c45a0a273e73224abd9e08a19e238b25b6d9850c7395fba95fcd882341099",
+        "same_source_folder": true
+      }
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "source_id": "DOC:p1",
+      "quote": "life expectancy point estimates and standard errors",
+      "interpretation": "Uncertainty is standard error, not cross-county standard deviation.",
+      "documentation": {
+        "filename": "health_ineq_online_table_11_readme.pdf",
+        "sha256": "524c45a0a273e73224abd9e08a19e238b25b6d9850c7395fba95fcd882341099",
+        "same_source_folder": true
+      }
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "source_id": "DOC:p1",
+      "quote": "at age 40 for each quartile of the national income distribution by county of residence",
+      "interpretation": "Quartiles are income groups; the observation unit is county.",
+      "documentation": {
+        "filename": "health_ineq_online_table_11_readme.pdf",
+        "sha256": "524c45a0a273e73224abd9e08a19e238b25b6d9850c7395fba95fcd882341099",
+        "same_source_folder": true
+      }
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "source_id": "DOC:p1",
+      "quote": "par_median Median parent household income",
+      "interpretation": "The college statistic is a median; the household-level income definition is a five-year average.",
+      "documentation": {
+        "filename": "Codebook-MRC-Table-1.pdf",
+        "sha256": "763ea87999be324f4de707e849e4f092afc04e89ccc9e090908e10a35a5123e3",
+        "same_source_folder": true
+      }
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "source_id": "DOC:p1",
+      "quote": "kq5_cond_parq1 Percent of children who reach the Top 20% of the income distribution among children with parents in the Bottom 20%",
+      "interpretation": "Conditional success uses low-income children as denominator.",
+      "documentation": {
+        "filename": "Codebook-MRC-Table-1.pdf",
+        "sha256": "763ea87999be324f4de707e849e4f092afc04e89ccc9e090908e10a35a5123e3",
+        "same_source_folder": true
+      }
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "source_id": "DOC:p1",
+      "quote": "mr_kq5_pq1 Mobility Rate: Percent of students who have parents in the Bottom 20% of the income distribution and reach the Top 20%",
+      "interpretation": "Joint mobility uses all students, not only children with low-income parents.",
+      "documentation": {
+        "filename": "Codebook-MRC-Table-1.pdf",
+        "sha256": "763ea87999be324f4de707e849e4f092afc04e89ccc9e090908e10a35a5123e3",
+        "same_source_folder": true
+      }
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "source_id": "DOC:p1",
+      "quote": "among the 5% of inventors with the most patent citations by 2014 within his birth cohort",
+      "interpretation": "The ranked entities are inventors, not individual patents.",
+      "documentation": {
+        "filename": "Inventors-Codebook-Table-1.pdf",
+        "sha256": "69b60f257a75806bf9d0c761288c3273a3ca80150ac47df9b9e77fdd2f313e16",
+        "same_source_folder": true
+      }
+    }
+  ]
+}

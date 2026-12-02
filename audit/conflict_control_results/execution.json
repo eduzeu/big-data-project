@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "results": [
+    {
+      "dataset_id": "atlas_income_crosswalk_conflict_demo",
+      "baseline_origin": "local_excerpt_fixture_not_AutoDDG",
+      "status": "blocked_source_conflict",
+      "baseline_words": 86,
+      "revision_words": 0,
+      "verified_quotes": 2,
+      "kept_sentences": 0,
+      "removed_sentences": 0,
+      "included_fact_ids": [],
+      "unresolved_essential_fact_ids": []
+    }
+  ],
+  "socket_attempts": 0,
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "modules": {
+    "autoddg_review.py": "00a5eeed3485e14fe7415040d4150796b5609b1758cd8a39a93798ad2e237e5c",
+    "prepare_autoddg_review.py": "cb5e7448f07245b0c7ead342eee34fabc05cc231ce86c582cc83edad469d93be",
+    "run_autoddg_review.py": "ad3bd729dd2c0808912a688732f63da23653d92b7b000122269e8070aa5e43e9"
+  },
+  "limitation": "Deterministic review-gated workflow over reused facts/annotations. No automatic semantic evaluation or new model-quality experiment."
+}

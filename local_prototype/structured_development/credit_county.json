@@ -1,0 +1,273 @@
+{
+  "version": "3.0-development",
+  "rows": 58940,
+  "columns": [
+    "par_state",
+    "par_county",
+    "kid_race",
+    "par_pctile",
+    "shrunk_xkid_vscore2020",
+    "county_name"
+  ],
+  "description": "This dataset contains 58,940 rows and 6 columns.\n\nEach row in these datasets represents a unique combination of county (or commuting zone), child race, and parental income percentile.\n\nshrunk xkid vscore2020: Average Vantage 4.0 Score in 2020\n\npar pctile: Parental national income percentile (25, 50, 75, or -9 for average)\n\nkid race: Child\u2019s race (AIAN, Asian, Black, Hispanic, White)\n\nEach file reports outcomes for children born between 1978 and 1985, measured in 2020.\n\npar county: County FIPS code (2010 definition) (county files only)\n\n[geo] name: Name of geography can be county or cz\n\npar state: State FIPS code (2010 definition) (county files only)",
+  "word_budget": 120,
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "csv_sha256": "7c7441f9fdffe988a94c72b078998de933a27cbe2b2fac74d30457b126d008bb",
+  "documentation_sha256": "1ead1d40d0899f1f63fc5c321d3a979caf1295a9175c5262be3d370fc1a4b024",
+  "code_sha256": "2b3d61da63b57da27fa266e5914de0c08cef629d2b1715988c83454f58727b72",
+  "records": [
+    {
+      "kind": "context",
+      "quote": "Each file reports outcomes for children born between 1978 and 1985, measured in 2020.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        202.918
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E1"
+    },
+    {
+      "kind": "context",
+      "quote": "Each row in these datasets represents a unique combination of county (or commuting zone), child race, and parental income percentile.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        202.918
+      ],
+      "categories": [
+        "row_unit",
+        "groups",
+        "units"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E2"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "State FIPS code (2010 definition) (county files only)",
+      "page": 1,
+      "bbox": [
+        300.189,
+        222.689,
+        612,
+        237.135
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "par state",
+      "matched_columns": [
+        "par_state"
+      ],
+      "extraction": "typed_top_aligned_block",
+      "evidence_id": "E3"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "County FIPS code (2010 definition) (county files only)",
+      "page": 1,
+      "bbox": [
+        300.189,
+        237.135,
+        612,
+        251.581
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "par county",
+      "matched_columns": [
+        "par_county"
+      ],
+      "extraction": "typed_top_aligned_block",
+      "evidence_id": "E4"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Child\u2019s race (AIAN, Asian, Black, Hispanic, White)",
+      "page": 1,
+      "bbox": [
+        300.189,
+        266.027,
+        612,
+        280.472
+      ],
+      "categories": [
+        "groups",
+        "measures"
+      ],
+      "field_pattern": "kid race",
+      "matched_columns": [
+        "kid_race"
+      ],
+      "extraction": "typed_top_aligned_block",
+      "evidence_id": "E5"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Parental national income percentile (25, 50, 75, or -9 for average)",
+      "page": 1,
+      "bbox": [
+        300.189,
+        280.472,
+        612,
+        309.364
+      ],
+      "categories": [
+        "groups",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "par pctile",
+      "matched_columns": [
+        "par_pctile"
+      ],
+      "extraction": "typed_top_aligned_block",
+      "evidence_id": "E6"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Name of geography can be county or cz",
+      "page": 1,
+      "bbox": [
+        300.189,
+        309.364,
+        612,
+        329.8
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "[geo] name",
+      "matched_columns": [
+        "county_name"
+      ],
+      "extraction": "typed_top_aligned_block",
+      "evidence_id": "E7"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Average Vantage 4.0 Score in 2020",
+      "page": 1,
+      "bbox": [
+        300.189,
+        329.8,
+        612,
+        344.246
+      ],
+      "categories": [
+        "time",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "shrunk xkid vscore2020",
+      "matched_columns": [
+        "shrunk_xkid_vscore2020"
+      ],
+      "extraction": "typed_top_aligned_block",
+      "evidence_id": "E8"
+    }
+  ],
+  "selected_evidence": [
+    "E2",
+    "E8",
+    "E6",
+    "E5",
+    "E1",
+    "E4",
+    "E7",
+    "E3"
+  ],
+  "coverage": {
+    "row_unit": {
+      "available_evidence": [
+        "E2"
+      ],
+      "selected_evidence": [
+        "E2"
+      ]
+    },
+    "time": {
+      "available_evidence": [
+        "E1",
+        "E3",
+        "E4",
+        "E8"
+      ],
+      "selected_evidence": [
+        "E8",
+        "E1",
+        "E4",
+        "E3"
+      ]
+    },
+    "groups": {
+      "available_evidence": [
+        "E2",
+        "E5",
+        "E6"
+      ],
+      "selected_evidence": [
+        "E2",
+        "E6",
+        "E5"
+      ]
+    },
+    "units": {
+      "available_evidence": [
+        "E2",
+        "E6",
+        "E8"
+      ],
+      "selected_evidence": [
+        "E2",
+        "E8",
+        "E6"
+      ]
+    },
+    "uncertainty": {
+      "available_evidence": [],
+      "selected_evidence": []
+    },
+    "measures": {
+      "available_evidence": [
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "selected_evidence": [
+        "E8",
+        "E6",
+        "E5",
+        "E4",
+        "E7",
+        "E3"
+      ]
+    }
+  },
+  "mapped_columns": [
+    "county_name",
+    "kid_race",
+    "par_county",
+    "par_pctile",
+    "par_state",
+    "shrunk_xkid_vscore2020"
+  ],
+  "unresolved_columns": [],
+  "warnings": [],
+  "limitation": "Development prototype. Category tags are lexical availability signals, not verified completeness. Physical cells improve row binding but do not establish source applicability. Aliases retain family context in metadata; excerpts do not reproduce every qualifier. No learned generation or independent accuracy assessment."
+}

@@ -1,0 +1,726 @@
+{
+  "version": "3.0-development",
+  "rows": 742,
+  "columns": [
+    "cz",
+    "czname",
+    "stateabbrv",
+    "state_id",
+    "w2_or_sc_nz_30_q1_f",
+    "w2_or_sc_nz_30_q1_m",
+    "w2_or_sc_nz_30_q2_f",
+    "w2_or_sc_nz_30_q2_m",
+    "w2_or_sc_nz_30_q3_f",
+    "w2_or_sc_nz_30_q3_m",
+    "w2_or_sc_nz_30_q4_f",
+    "w2_or_sc_nz_30_q4_m",
+    "w2_or_sc_nz_30_q5_f",
+    "w2_or_sc_nz_30_q5_m",
+    "w2_pos_30_q1_f",
+    "w2_pos_30_q1_m",
+    "w2_pos_30_q2_f",
+    "w2_pos_30_q2_m",
+    "w2_pos_30_q3_f",
+    "w2_pos_30_q3_m",
+    "w2_pos_30_q4_f",
+    "w2_pos_30_q4_m",
+    "w2_pos_30_q5_f",
+    "w2_pos_30_q5_m",
+    "w2_pos_30_var_q1_f",
+    "w2_pos_30_var_q1_m",
+    "w2_pos_30_var_q2_f",
+    "w2_pos_30_var_q2_m",
+    "w2_pos_30_var_q3_f",
+    "w2_pos_30_var_q3_m",
+    "w2_pos_30_var_q4_f",
+    "w2_pos_30_var_q4_m",
+    "w2_pos_30_var_q5_f",
+    "w2_pos_30_var_q5_m",
+    "w2_or_sc_nz_30_q1_f_sp",
+    "w2_or_sc_nz_30_q1_m_sp",
+    "w2_or_sc_nz_30_q2_f_sp",
+    "w2_or_sc_nz_30_q2_m_sp",
+    "w2_or_sc_nz_30_q3_f_sp",
+    "w2_or_sc_nz_30_q3_m_sp",
+    "w2_or_sc_nz_30_q4_f_sp",
+    "w2_or_sc_nz_30_q4_m_sp",
+    "w2_or_sc_nz_30_q5_f_sp",
+    "w2_or_sc_nz_30_q5_m_sp",
+    "w2_pos_30_q1_f_sp",
+    "w2_pos_30_q1_m_sp",
+    "w2_pos_30_q2_f_sp",
+    "w2_pos_30_q2_m_sp",
+    "w2_pos_30_q3_f_sp",
+    "w2_pos_30_q3_m_sp",
+    "w2_pos_30_q4_f_sp",
+    "w2_pos_30_q4_m_sp",
+    "w2_pos_30_q5_f_sp",
+    "w2_pos_30_q5_m_sp",
+    "w2_pos_30_var_q1_f_sp",
+    "w2_pos_30_var_q1_m_sp",
+    "w2_pos_30_var_q2_f_sp",
+    "w2_pos_30_var_q2_m_sp",
+    "w2_pos_30_var_q3_f_sp",
+    "w2_pos_30_var_q3_m_sp",
+    "w2_pos_30_var_q4_f_sp",
+    "w2_pos_30_var_q4_m_sp",
+    "w2_pos_30_var_q5_f_sp",
+    "w2_pos_30_var_q5_m_sp",
+    "w2_or_sc_nz_30_q1_f_tp",
+    "w2_or_sc_nz_30_q1_m_tp",
+    "w2_or_sc_nz_30_q2_f_tp",
+    "w2_or_sc_nz_30_q2_m_tp",
+    "w2_or_sc_nz_30_q3_f_tp",
+    "w2_or_sc_nz_30_q3_m_tp",
+    "w2_or_sc_nz_30_q4_f_tp",
+    "w2_or_sc_nz_30_q4_m_tp",
+    "w2_or_sc_nz_30_q5_f_tp",
+    "w2_or_sc_nz_30_q5_m_tp",
+    "w2_pos_30_q1_f_tp",
+    "w2_pos_30_q1_m_tp",
+    "w2_pos_30_q2_f_tp",
+    "w2_pos_30_q2_m_tp",
+    "w2_pos_30_q3_f_tp",
+    "w2_pos_30_q3_m_tp",
+    "w2_pos_30_q4_f_tp",
+    "w2_pos_30_q4_m_tp",
+    "w2_pos_30_q5_f_tp",
+    "w2_pos_30_q5_m_tp",
+    "w2_pos_30_var_q1_f_tp",
+    "w2_pos_30_var_q1_m_tp",
+    "w2_pos_30_var_q2_f_tp",
+    "w2_pos_30_var_q2_m_tp",
+    "w2_pos_30_var_q3_f_tp",
+    "w2_pos_30_var_q3_m_tp",
+    "w2_pos_30_var_q4_f_tp",
+    "w2_pos_30_var_q4_m_tp",
+    "w2_pos_30_var_q5_f_tp",
+    "w2_pos_30_var_q5_m_tp",
+    "pop2000",
+    "Bj_p25_czkir26_f_cc2",
+    "Bj_p25_czkir26_m_cc2",
+    "cs_race_bla",
+    "cs_race_theil_2000",
+    "cs00_seg_inc_pov25",
+    "frac_traveltime_lt15",
+    "hhinc00",
+    "gini",
+    "inc_share_1perc",
+    "taxrate",
+    "eitc_exposure",
+    "tax_st_diff_top20",
+    "ccd_pup_tch_ratio",
+    "score_r",
+    "dropout_r",
+    "num_inst_pc",
+    "tuition",
+    "gradrate_r",
+    "cs_elf_ind_man",
+    "d_tradeusch_pw_1990",
+    "frac_worked1416",
+    "mig_inflow",
+    "mig_outflow",
+    "cs_born_foreign",
+    "scap_ski90pcm",
+    "rel_tot",
+    "crime_violent",
+    "cs_fam_wkidsinglemom",
+    "cs_divorced",
+    "cs_married",
+    "cs_race_bla_st",
+    "cs00_seg_inc_pov25_st",
+    "cs_fam_wkidsinglemom_st",
+    "e_rank_b_kir26_f_p25",
+    "e_rank_b_kir26_m_p25"
+  ],
+  "description": "This dataset contains 742 rows and 130 columns.\n\nThis table reports measures of employment rates, by commuting zone (CZ) of childhood, at age 30 for children whose parents are \"permanent residents\" (the parents did not leave the CZ for the duration of the sample window) sorted by child's gender and parent's income quintile.\n\nWe provide data on two child outcomes by parent income quintile (referred to as \u201c[outcome]\u201d in the codebook): 1) w2_pos_30: An indicator for whether the child reports positive W-2 earnings.\n\n[outcome]_q[quintile]_[gender][fam]: Outcome for kids of gender [gender] with parents in income quintile [quintile] and with family structure [fam]\n\n[covariate]_st: Covariate Standardized to have standard deviation of one and mean of zero",
+  "word_budget": 120,
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "csv_sha256": "2cdc6027614d2035d4162faeb187c9010b3e183c1c2f686b1e25f28493e9fc91",
+  "documentation_sha256": "87c45915d05465baa473743da0537cedaccf3a37952109baa56008f8071fb338",
+  "code_sha256": "2b3d61da63b57da27fa266e5914de0c08cef629d2b1715988c83454f58727b72",
+  "records": [
+    {
+      "kind": "context",
+      "quote": "This table reports measures of employment rates, by commuting zone (CZ) of childhood, at age 30 for children whose parents are \"permanent residents\" (the parents did not leave the CZ for the duration of the sample window) sorted by child's gender and parent's income quintile.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "time",
+        "groups"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E1"
+    },
+    {
+      "kind": "context",
+      "quote": "Note that children are assigned to the CZ in which they grew up, regardless of where the children live at age 30 when employment outcomes are measured.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E2"
+    },
+    {
+      "kind": "context",
+      "quote": "Commuting zones are agglomerations of counties that approximate local labor markets.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "evidence_id": "E3"
+    },
+    {
+      "kind": "context",
+      "quote": "We provide data on two child outcomes by parent income quintile (referred to as \u201c[outcome]\u201d in the codebook): 1) w2_pos_30: An indicator for whether the child reports positive W-2 earnings.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "groups"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E4"
+    },
+    {
+      "kind": "context",
+      "quote": "This is our preferred baseline measure. 2) w2_or_sc_nz_30: An indicator for whether the child reports positive W-2 earnings and/or they or their spouse report positive Schedule C self-employment income (the tax forms do not indicate which spouse earns Schedule C income).",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "evidence_id": "E5"
+    },
+    {
+      "kind": "context",
+      "quote": "We also provide estimates of children's individual income ranks at age 26 conditional on having parents at the 25th percentile of the national income distribution.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "time",
+        "groups",
+        "units"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E6"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Commuting Zone Code",
+      "page": 2,
+      "bbox": [
+        302.21,
+        265.49,
+        534.22,
+        288.41
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "cz",
+      "matched_columns": [
+        "cz"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E7"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Commuting Zone Name",
+      "page": 2,
+      "bbox": [
+        302.21,
+        288.41,
+        534.22,
+        311.45
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "czname",
+      "matched_columns": [
+        "czname"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E8"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "State Abbreviation",
+      "page": 2,
+      "bbox": [
+        302.21,
+        311.45,
+        534.22,
+        334.49
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "stateabbrv",
+      "matched_columns": [
+        "stateabbrv"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E9"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "State FIPS Code",
+      "page": 2,
+      "bbox": [
+        302.21,
+        334.49,
+        534.22,
+        357.41
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "state_id",
+      "matched_columns": [
+        "state_id"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E10"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "CZ population in 2000 census",
+      "page": 2,
+      "bbox": [
+        302.21,
+        357.41,
+        534.22,
+        380.45
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "pop2000",
+      "matched_columns": [
+        "pop2000"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E11"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Outcome for kids of gender [gender] with parents in income quintile [quintile] and with family structure [fam]",
+      "page": 2,
+      "bbox": [
+        302.21,
+        380.45,
+        534.22,
+        432.418
+      ],
+      "categories": [
+        "groups",
+        "measures"
+      ],
+      "field_pattern": "[outcome]_q[quintile]_[gender][fam]",
+      "matched_columns": [
+        "w2_or_sc_nz_30_q1_f_sp",
+        "w2_or_sc_nz_30_q1_m_sp",
+        "w2_or_sc_nz_30_q2_f_sp",
+        "w2_or_sc_nz_30_q2_m_sp",
+        "w2_or_sc_nz_30_q3_f_sp",
+        "w2_or_sc_nz_30_q3_m_sp",
+        "w2_or_sc_nz_30_q4_f_sp",
+        "w2_or_sc_nz_30_q4_m_sp",
+        "w2_or_sc_nz_30_q5_f_sp",
+        "w2_or_sc_nz_30_q5_m_sp",
+        "w2_pos_30_q1_f_sp",
+        "w2_pos_30_q1_m_sp",
+        "w2_pos_30_q2_f_sp",
+        "w2_pos_30_q2_m_sp",
+        "w2_pos_30_q3_f_sp",
+        "w2_pos_30_q3_m_sp",
+        "w2_pos_30_q4_f_sp",
+        "w2_pos_30_q4_m_sp",
+        "w2_pos_30_q5_f_sp",
+        "w2_pos_30_q5_m_sp",
+        "w2_pos_30_var_q1_f_sp",
+        "w2_pos_30_var_q1_m_sp",
+        "w2_pos_30_var_q2_f_sp",
+        "w2_pos_30_var_q2_m_sp",
+        "w2_pos_30_var_q3_f_sp",
+        "w2_pos_30_var_q3_m_sp",
+        "w2_pos_30_var_q4_f_sp",
+        "w2_pos_30_var_q4_m_sp",
+        "w2_pos_30_var_q5_f_sp",
+        "w2_pos_30_var_q5_m_sp",
+        "w2_or_sc_nz_30_q1_f_tp",
+        "w2_or_sc_nz_30_q1_m_tp",
+        "w2_or_sc_nz_30_q2_f_tp",
+        "w2_or_sc_nz_30_q2_m_tp",
+        "w2_or_sc_nz_30_q3_f_tp",
+        "w2_or_sc_nz_30_q3_m_tp",
+        "w2_or_sc_nz_30_q4_f_tp",
+        "w2_or_sc_nz_30_q4_m_tp",
+        "w2_or_sc_nz_30_q5_f_tp",
+        "w2_or_sc_nz_30_q5_m_tp",
+        "w2_pos_30_q1_f_tp",
+        "w2_pos_30_q1_m_tp",
+        "w2_pos_30_q2_f_tp",
+        "w2_pos_30_q2_m_tp",
+        "w2_pos_30_q3_f_tp",
+        "w2_pos_30_q3_m_tp",
+        "w2_pos_30_q4_f_tp",
+        "w2_pos_30_q4_m_tp",
+        "w2_pos_30_q5_f_tp",
+        "w2_pos_30_q5_m_tp",
+        "w2_pos_30_var_q1_f_tp",
+        "w2_pos_30_var_q1_m_tp",
+        "w2_pos_30_var_q2_f_tp",
+        "w2_pos_30_var_q2_m_tp",
+        "w2_pos_30_var_q3_f_tp",
+        "w2_pos_30_var_q3_m_tp",
+        "w2_pos_30_var_q4_f_tp",
+        "w2_pos_30_var_q4_m_tp",
+        "w2_pos_30_var_q5_f_tp",
+        "w2_pos_30_var_q5_m_tp"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E12",
+      "full_quote": "Outcome for kids of gender [gender] with parents in income quintile [quintile] and with family structure [fam]"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Covariate Standardized to have standard deviation of one and mean of zero",
+      "page": 2,
+      "bbox": [
+        302.21,
+        507.43,
+        534.22,
+        544.87
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "[covariate]_st",
+      "matched_columns": [
+        "cs_race_bla_st",
+        "cs00_seg_inc_pov25_st",
+        "cs_fam_wkidsinglemom_st"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E13"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Expected percentile of permanent residents in the national individual income income distribution at age 26, given child is of gender [gender] with parents at p25. See Chetty and Hendren (2015) for precise definition.",
+      "page": 2,
+      "bbox": [
+        302.21,
+        544.87,
+        534.22,
+        625.9
+      ],
+      "categories": [
+        "time",
+        "groups",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "e_rank_b_kir26_[gender]_p25",
+      "matched_columns": [
+        "e_rank_b_kir26_f_p25",
+        "e_rank_b_kir26_m_p25"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E14"
+    },
+    {
+      "kind": "field_definition",
+      "quote": "Causal effect of each year spent in the CZ on percentile in the national individual income income distribution at age 26, given child is of gender [gender] with parents at p25. See Chetty and Hendren (2015) for precise definition.",
+      "page": 2,
+      "bbox": [
+        302.21,
+        625.9,
+        534.22,
+        706.776
+      ],
+      "categories": [
+        "time",
+        "groups",
+        "units",
+        "measures"
+      ],
+      "field_pattern": "Bj_p25_czkir26_[gender]_cc2",
+      "matched_columns": [
+        "Bj_p25_czkir26_f_cc2",
+        "Bj_p25_czkir26_m_cc2"
+      ],
+      "extraction": "ruled_cell",
+      "evidence_id": "E15"
+    }
+  ],
+  "selected_evidence": [
+    "E1",
+    "E4",
+    "E12",
+    "E13"
+  ],
+  "coverage": {
+    "row_unit": {
+      "available_evidence": [],
+      "selected_evidence": []
+    },
+    "time": {
+      "available_evidence": [
+        "E1",
+        "E2",
+        "E6",
+        "E11",
+        "E14",
+        "E15"
+      ],
+      "selected_evidence": [
+        "E14",
+        "E15",
+        "E11"
+      ]
+    },
+    "groups": {
+      "available_evidence": [
+        "E1",
+        "E4",
+        "E6",
+        "E12",
+        "E14",
+        "E15"
+      ],
+      "selected_evidence": [
+        "E14",
+        "E15",
+        "E12"
+      ]
+    },
+    "units": {
+      "available_evidence": [
+        "E6",
+        "E14",
+        "E15"
+      ],
+      "selected_evidence": [
+        "E14",
+        "E15"
+      ]
+    },
+    "uncertainty": {
+      "available_evidence": [],
+      "selected_evidence": []
+    },
+    "measures": {
+      "available_evidence": [
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15"
+      ],
+      "selected_evidence": [
+        "E14",
+        "E15",
+        "E12",
+        "E13",
+        "E11"
+      ]
+    }
+  },
+  "mapped_columns": [
+    "Bj_p25_czkir26_f_cc2",
+    "Bj_p25_czkir26_m_cc2",
+    "cs00_seg_inc_pov25_st",
+    "cs_fam_wkidsinglemom_st",
+    "cs_race_bla_st",
+    "cz",
+    "czname",
+    "e_rank_b_kir26_f_p25",
+    "e_rank_b_kir26_m_p25",
+    "pop2000",
+    "state_id",
+    "stateabbrv",
+    "w2_or_sc_nz_30_q1_f_sp",
+    "w2_or_sc_nz_30_q1_f_tp",
+    "w2_or_sc_nz_30_q1_m_sp",
+    "w2_or_sc_nz_30_q1_m_tp",
+    "w2_or_sc_nz_30_q2_f_sp",
+    "w2_or_sc_nz_30_q2_f_tp",
+    "w2_or_sc_nz_30_q2_m_sp",
+    "w2_or_sc_nz_30_q2_m_tp",
+    "w2_or_sc_nz_30_q3_f_sp",
+    "w2_or_sc_nz_30_q3_f_tp",
+    "w2_or_sc_nz_30_q3_m_sp",
+    "w2_or_sc_nz_30_q3_m_tp",
+    "w2_or_sc_nz_30_q4_f_sp",
+    "w2_or_sc_nz_30_q4_f_tp",
+    "w2_or_sc_nz_30_q4_m_sp",
+    "w2_or_sc_nz_30_q4_m_tp",
+    "w2_or_sc_nz_30_q5_f_sp",
+    "w2_or_sc_nz_30_q5_f_tp",
+    "w2_or_sc_nz_30_q5_m_sp",
+    "w2_or_sc_nz_30_q5_m_tp",
+    "w2_pos_30_q1_f_sp",
+    "w2_pos_30_q1_f_tp",
+    "w2_pos_30_q1_m_sp",
+    "w2_pos_30_q1_m_tp",
+    "w2_pos_30_q2_f_sp",
+    "w2_pos_30_q2_f_tp",
+    "w2_pos_30_q2_m_sp",
+    "w2_pos_30_q2_m_tp",
+    "w2_pos_30_q3_f_sp",
+    "w2_pos_30_q3_f_tp",
+    "w2_pos_30_q3_m_sp",
+    "w2_pos_30_q3_m_tp",
+    "w2_pos_30_q4_f_sp",
+    "w2_pos_30_q4_f_tp",
+    "w2_pos_30_q4_m_sp",
+    "w2_pos_30_q4_m_tp",
+    "w2_pos_30_q5_f_sp",
+    "w2_pos_30_q5_f_tp",
+    "w2_pos_30_q5_m_sp",
+    "w2_pos_30_q5_m_tp",
+    "w2_pos_30_var_q1_f_sp",
+    "w2_pos_30_var_q1_f_tp",
+    "w2_pos_30_var_q1_m_sp",
+    "w2_pos_30_var_q1_m_tp",
+    "w2_pos_30_var_q2_f_sp",
+    "w2_pos_30_var_q2_f_tp",
+    "w2_pos_30_var_q2_m_sp",
+    "w2_pos_30_var_q2_m_tp",
+    "w2_pos_30_var_q3_f_sp",
+    "w2_pos_30_var_q3_f_tp",
+    "w2_pos_30_var_q3_m_sp",
+    "w2_pos_30_var_q3_m_tp",
+    "w2_pos_30_var_q4_f_sp",
+    "w2_pos_30_var_q4_f_tp",
+    "w2_pos_30_var_q4_m_sp",
+    "w2_pos_30_var_q4_m_tp",
+    "w2_pos_30_var_q5_f_sp",
+    "w2_pos_30_var_q5_f_tp",
+    "w2_pos_30_var_q5_m_sp",
+    "w2_pos_30_var_q5_m_tp"
+  ],
+  "unresolved_columns": [
+    "w2_or_sc_nz_30_q1_f",
+    "w2_or_sc_nz_30_q1_m",
+    "w2_or_sc_nz_30_q2_f",
+    "w2_or_sc_nz_30_q2_m",
+    "w2_or_sc_nz_30_q3_f",
+    "w2_or_sc_nz_30_q3_m",
+    "w2_or_sc_nz_30_q4_f",
+    "w2_or_sc_nz_30_q4_m",
+    "w2_or_sc_nz_30_q5_f",
+    "w2_or_sc_nz_30_q5_m",
+    "w2_pos_30_q1_f",
+    "w2_pos_30_q1_m",
+    "w2_pos_30_q2_f",
+    "w2_pos_30_q2_m",
+    "w2_pos_30_q3_f",
+    "w2_pos_30_q3_m",
+    "w2_pos_30_q4_f",
+    "w2_pos_30_q4_m",
+    "w2_pos_30_q5_f",
+    "w2_pos_30_q5_m",
+    "w2_pos_30_var_q1_f",
+    "w2_pos_30_var_q1_m",
+    "w2_pos_30_var_q2_f",
+    "w2_pos_30_var_q2_m",
+    "w2_pos_30_var_q3_f",
+    "w2_pos_30_var_q3_m",
+    "w2_pos_30_var_q4_f",
+    "w2_pos_30_var_q4_m",
+    "w2_pos_30_var_q5_f",
+    "w2_pos_30_var_q5_m",
+    "cs_race_bla",
+    "cs_race_theil_2000",
+    "cs00_seg_inc_pov25",
+    "frac_traveltime_lt15",
+    "hhinc00",
+    "gini",
+    "inc_share_1perc",
+    "taxrate",
+    "eitc_exposure",
+    "tax_st_diff_top20",
+    "ccd_pup_tch_ratio",
+    "score_r",
+    "dropout_r",
+    "num_inst_pc",
+    "tuition",
+    "gradrate_r",
+    "cs_elf_ind_man",
+    "d_tradeusch_pw_1990",
+    "frac_worked1416",
+    "mig_inflow",
+    "mig_outflow",
+    "cs_born_foreign",
+    "scap_ski90pcm",
+    "rel_tot",
+    "crime_violent",
+    "cs_fam_wkidsinglemom",
+    "cs_divorced",
+    "cs_married"
+  ],
+  "warnings": [
+    "Skipped a bare placeholder that could match arbitrary CSV fields.",
+    "Skipped a definition requiring unresolved above-row context."
+  ],
+  "limitation": "Development prototype. Category tags are lexical availability signals, not verified completeness. Physical cells improve row binding but do not establish source applicability. Aliases retain family context in metadata; excerpts do not reproduce every qualifier. No learned generation or independent accuracy assessment.",
+  "condition": "selection_only",
+  "available_but_unselected_roles": [
+    "income_individual",
+    "mobility"
+  ],
+  "unselected_evidence": [
+    "E2",
+    "E3",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "E10",
+    "E11",
+    "E14",
+    "E15"
+  ]
+}

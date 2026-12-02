@@ -1,0 +1,131 @@
+{
+  "method": "Same-assistant source review; eleven checks fixed before generation. No blind or independent rater.",
+  "checks": [
+    {
+      "dataset_id": "atlas_income_crosswalk",
+      "id": "crosswalk_scope",
+      "labels": {
+        "v4": "supported",
+        "v5": "supported",
+        "v6": "supported"
+      },
+      "reason": "All conditions describe the parent/child income/wage percentile-to-dollar crosswalk."
+    },
+    {
+      "dataset_id": "atlas_income_crosswalk",
+      "id": "price_base",
+      "labels": {
+        "v4": "partial",
+        "v5": "partial",
+        "v6": "partial"
+      },
+      "reason": "All state 2015 dollars but omit CPI-U adjustment."
+    },
+    {
+      "dataset_id": "atlas_income_crosswalk",
+      "id": "income_concepts",
+      "labels": {
+        "v4": "supported",
+        "v5": "supported",
+        "v6": "supported"
+      },
+      "reason": "All distinguish child household, child individual and parent household fields."
+    },
+    {
+      "dataset_id": "atlas_income_crosswalk",
+      "id": "hourly_wages",
+      "labels": {
+        "v4": "supported",
+        "v5": "supported",
+        "v6": "supported"
+      },
+      "reason": "All define kid_wageflex as child hourly wages in 2015 dollars."
+    },
+    {
+      "dataset_id": "atlas_income_crosswalk",
+      "id": "age26_subset",
+      "labels": {
+        "v4": "partial",
+        "v5": "supported",
+        "v6": "supported"
+      },
+      "reason": "V4 defines only the household age-26 variant. V5 and V6 also retain the individual age-26 variant; none assigns age 26 to every field."
+    },
+    {
+      "dataset_id": "race_education_transitions",
+      "id": "table_scope",
+      "labels": {
+        "v4": "supported",
+        "v5": "supported",
+        "v6": "supported"
+      },
+      "reason": "All describe transition matrices and marginal distributions by race and gender."
+    },
+    {
+      "dataset_id": "race_education_transitions",
+      "id": "sample_sources_and_ages",
+      "labels": {
+        "v4": "supported",
+        "v5": "supported",
+        "v6": "supported"
+      },
+      "reason": "All retain Census 2000, 2005\u20132015 ACS and minimum survey ages for children and parents."
+    },
+    {
+      "dataset_id": "race_education_transitions",
+      "id": "mother_priority",
+      "labels": {
+        "v4": "omitted",
+        "v5": "omitted",
+        "v6": "omitted"
+      },
+      "reason": "No condition selects the mother-priority sentence, although it is extracted."
+    },
+    {
+      "dataset_id": "race_education_transitions",
+      "id": "education_categories",
+      "labels": {
+        "v4": "omitted",
+        "v5": "omitted",
+        "v6": "omitted"
+      },
+      "reason": "No condition explains what the four education codes mean; references to categories above do not supply those definitions."
+    },
+    {
+      "dataset_id": "race_education_transitions",
+      "id": "conditional_denominator",
+      "labels": {
+        "v4": "supported",
+        "v5": "supported",
+        "v6": "supported"
+      },
+      "reason": "All define the child-education fraction within a specified parent-education group. The separate code-meaning omission is scored in education_categories."
+    },
+    {
+      "dataset_id": "race_education_transitions",
+      "id": "gender_pooled_code",
+      "labels": {
+        "v4": "omitted",
+        "v5": "omitted",
+        "v6": "omitted"
+      },
+      "reason": "None selects F/M/P meanings, although V5/V6 extract the bullets."
+    }
+  ],
+  "additional_findings": [
+    {
+      "dataset_id": "atlas_income_crosswalk",
+      "type": "source_ambiguity",
+      "finding": "All conditions copy Mean field definitions without surfacing the introductory minimum/threshold discrepancy. This unresolved documentary ambiguity prevents a claim of independently verified statistic accuracy."
+    },
+    {
+      "dataset_id": "race_education_transitions",
+      "type": "missing_dependency",
+      "finding": "The brief says see categories above, but does not render the four category meanings. Meaning dependencies remain incomplete."
+    },
+    {
+      "type": "scope_of_validation",
+      "finding": "Two unused tables/codebooks within known study families, not unseen-study validation. This does not erase the failed V5 new-study test."
+    }
+  ]
+}

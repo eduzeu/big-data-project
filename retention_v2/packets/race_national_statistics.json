@@ -1,0 +1,411 @@
+{
+  "dataset_id": "race_national_statistics",
+  "baseline_origin": "saved_original_AutoDDG_csv_baseline",
+  "baseline": "This dataset contains 100 rows and 69 columns, focusing on various demographic and educational metrics across different racial and ethnic groups. Key variables include counts of individuals from different backgrounds, such as American Indian, Asian, Black, Hispanic, and White populations, along with their respective densities and educational attainment levels. The dataset also measures factors like the percentage of children attending college, hours worked, and incarceration rates, providing a comprehensive view of socio-economic conditions. Each column serves a specific function, such as measurement or aggregation, making this dataset valuable for analyzing demographic trends and disparities.",
+  "baseline_sha256": "14a8a02c2255e90a538e70c0a5b9f6dec92e86a893984f3ec2a4e9c86b455f59",
+  "reviews_description_sha256": "14a8a02c2255e90a538e70c0a5b9f6dec92e86a893984f3ec2a4e9c86b455f59",
+  "csv_filename": "table_1.csv",
+  "baseline_generation_sha256": "4979389bd337499de55647cd87a93aab2480a910e12fafe123492204277f326f",
+  "upstream_review_sha256": "00cd18218badb5834464a31c4069730750f87d84a8d891f2f0cba5378e34e187",
+  "csv_sha256": "a223bdae32eb9c1649786ee97d3d6fcdf498e552b3ac131299c780873bc74760",
+  "documentation": {
+    "filename": "table_1.pdf",
+    "sha256": "1f41d3d46080a9d660ccf8c375450d55904636f99cb8200efe0f13881e011299",
+    "same_source_folder": true
+  },
+  "rows": 100,
+  "columns": 69,
+  "facts": [
+    {
+      "fact_id": "race_national_statistics:1",
+      "text": "Each row corresponds to one parent household-income percentile.",
+      "categories": [
+        "row_unit",
+        "conditioning"
+      ],
+      "essential": true,
+      "priority": 0,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is one row for each parent income percentile."
+        },
+        {
+          "page": 1,
+          "quote": "par_pctile Parent household income rank."
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Each row corresponds to one parent household-income percentile.",
+          "text_sha256": "bef35c99b41d179281bccd9dfed9aa5de9299d1c5fa945f4f305362a4fa7dcd6",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Rows are parent household-income percentiles.",
+          "text_sha256": "dfcefd4e5d0d9e80f40f38e264825affcd6d8e421089e43fcd54b9fa54095883",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "race_national_statistics:2",
+      "text": "Children were born in 1978\u20131983; bins with fewer than ten children, or fewer than ten in either binary outcome, are omitted; values are rounded to four significant digits.",
+      "categories": [
+        "population",
+        "time"
+      ],
+      "essential": true,
+      "priority": 1,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "for children born in years 1978-83."
+        },
+        {
+          "page": 1,
+          "quote": "bins in which there are fewer than 10 children are suppressed."
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "bins in which there are fewer than 10 children are suppressed"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "fewer than 10 children with one of the two outcomes"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "rounded to four significant digits"
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Children were born in 1978\u20131983; bins with fewer than ten children, or fewer than ten in either binary outcome, are omitted; values are rounded to four significant digits.",
+          "text_sha256": "9560415411a8a361edfdf492ac92da864ef425b52b1e22207c38e1f7785ee1ff",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Children were born in 1978\u20131983; bins with fewer than ten children, or fewer than ten in either binary outcome, are omitted; values are rounded to four significant digits.",
+          "text_sha256": "9560415411a8a361edfdf492ac92da864ef425b52b1e22207c38e1f7785ee1ff",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_population_definition_with_disclosure_details",
+      "retains_original_spans": [],
+      "legacy_fact_text": "The population comprises children born in 1978\u20131983, with smaller cells suppressed under the documented disclosure rules."
+    },
+    {
+      "fact_id": "race_national_statistics:3",
+      "text": "Columns separate racial groups and male, female or pooled estimates; some series are available only for Black and White children.",
+      "categories": [
+        "population"
+      ],
+      "essential": true,
+      "priority": 2,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "some series in this table are only shown for black and white children"
+        },
+        {
+          "page": 1,
+          "quote": "Race-specific statistics are reported by gender (male or female) or for all children (pooled)."
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Columns separate racial groups and male, female or pooled estimates; some series are available only for Black and White children.",
+          "text_sha256": "d29c30f922e7ecd2ae47e45b4e8541630f10689198ad5934beee8d05b8086beb",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Race series distinguish male, female and pooled estimates; some cover only Black/White children.",
+          "text_sha256": "1fd212c656b0d7962c5e80fffb5b13ceff8be36dcb84230ce3f2489bdd220227",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "race_national_statistics:4",
+      "text": "kfr_* gives mean child household-income rank and kir_* mean child individual-income rank; other fields include college attendance, hours worked and incarceration.",
+      "categories": [
+        "measures",
+        "units"
+      ],
+      "essential": true,
+      "priority": 3,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "kfr_[race]_[gender] Mean child family (household) income rank by race and by gender."
+        },
+        {
+          "page": 3,
+          "quote": "kir_[race]_[gender] Mean child individual income rank by race and gender."
+        },
+        {
+          "page": 2,
+          "quote": "Percentage of children with college attendance by race and gender"
+        },
+        {
+          "page": 2,
+          "quote": "Mean number of weekly working hours over the past year by race and gender."
+        },
+        {
+          "page": 2,
+          "quote": "Percentage of children incarcerated by race and gender."
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "kfr_* gives mean child household-income rank and kir_* mean child individual-income rank; other fields include college attendance, hours worked and incarceration.",
+          "text_sha256": "480ec16bd2fe1964813cd53a1317d7fe51e260108a67962c01a2d9aa8b177401",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "kfr_* and kir_* give mean child household/individual income ranks; outcomes also include college attendance, hours and incarceration.",
+          "text_sha256": "1e4df0e5f93b9ccbd37805f36a144822dc674fd7c1d26050716dbea4a21dff4d",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "race_national_statistics:counts_density",
+      "text": "Race counts and income-rank densities distinguish American Indian/Alaska Native, Asian, Black, Hispanic and White children.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Race counts and income-rank densities distinguish American Indian/Alaska Native, Asian, Black, Hispanic and White children.",
+          "text_sha256": "4f920224e8df738bff192fc30b4dc4554827446d663142533c64ede58fc46416",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Race counts and income-rank densities distinguish American Indian/Alaska Native, Asian, Black, Hispanic and White children.",
+          "text_sha256": "4f920224e8df738bff192fc30b4dc4554827446d663142533c64ede58fc46416",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Number of children born to parents at a given income percentile by race"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Percentage of children born to parents at a given income"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "aian (American Indian and Alaska Native children)"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "asian (Asian non-Hispanic children)"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "black (black non-Hispanic children)"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "hisp (Hispanic children)"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "white (white non-Hispanic children)"
+        }
+      ],
+      "categories": [
+        "measures",
+        "conditioning"
+      ],
+      "essential": true,
+      "purpose": "retained_original_information",
+      "retains_original_spans": [
+        {
+          "text": "counts of individuals from different backgrounds",
+          "baseline_sha256": "14a8a02c2255e90a538e70c0a5b9f6dec92e86a893984f3ec2a4e9c86b455f59"
+        },
+        {
+          "text": "respective densities",
+          "baseline_sha256": "14a8a02c2255e90a538e70c0a5b9f6dec92e86a893984f3ec2a4e9c86b455f59"
+        }
+      ],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "race_national_statistics:college_age",
+      "text": "College attendance uses some college credit at age 20+ in ACS 2005\u20132015.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "College attendance uses some college credit at age 20+ in ACS 2005\u20132015.",
+          "text_sha256": "39ebf547f34a3968ba6d379fe582439f25f1d671d6923f65a506cc407e51a344",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "College attendance uses some college credit at age 20+ in ACS 2005\u20132015.",
+          "text_sha256": "39ebf547f34a3968ba6d379fe582439f25f1d671d6923f65a506cc407e51a344",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "at least some college credit"
+        },
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "age 20 or older"
+        },
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "2005-2015 ACS"
+        }
+      ],
+      "categories": [
+        "measures",
+        "time"
+      ],
+      "essential": true,
+      "purpose": "missing_source_detail",
+      "retains_original_spans": [],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "race_national_statistics:hours_age",
+      "text": "Weekly hours use ACS respondents aged 30+, including zeros for nonworkers.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Weekly hours use ACS respondents aged 30+, including zeros for nonworkers.",
+          "text_sha256": "d7bb3038ae6a0d54880e22674caf7a17075afaeb202e95f38492dcea725d5bbd",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Weekly hours use ACS respondents aged 30+, including zeros for nonworkers.",
+          "text_sha256": "d7bb3038ae6a0d54880e22674caf7a17075afaeb202e95f38492dcea725d5bbd",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "children sampled at age 30 or older"
+        },
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "coded as zero for those who do not work"
+        }
+      ],
+      "categories": [
+        "measures",
+        "population"
+      ],
+      "essential": true,
+      "purpose": "missing_source_detail",
+      "retains_original_spans": [],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    }
+  ],
+  "sentence_reviews": [],
+  "coverage_review": [
+    {
+      "check_id": "race_national_statistics:1",
+      "fact_id": "race_national_statistics:1",
+      "target": "one row per parent income percentile",
+      "label": "omitted",
+      "reason": "No row-unit percentile definition.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "race_national_statistics:2",
+      "fact_id": "race_national_statistics:2",
+      "target": "1978-1983 birth cohorts",
+      "label": "omitted",
+      "reason": "No cohort years.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "race_national_statistics:3",
+      "fact_id": "race_national_statistics:3",
+      "target": "race and gender groupings",
+      "label": "partial",
+      "reason": "Race groups named; gender grouping not explained.",
+      "excerpt": "different racial and ethnic groups",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "race_national_statistics:4",
+      "fact_id": "race_national_statistics:4",
+      "target": "adult household income ranks rather than demographic densities",
+      "label": "omitted",
+      "reason": "Demographic densities/educational metrics do not explain adult household income ranks.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    }
+  ],
+  "limitation": "Known development facts and reviews reused from manual_v1; this is a workflow test, not a new accuracy benchmark.",
+  "policy_version": "2.0",
+  "packet_note": "Existing semantic assertions plus explicit source-reviewed retention and missing-detail units. This is known-data engineering validation, not independent generalization."
+}

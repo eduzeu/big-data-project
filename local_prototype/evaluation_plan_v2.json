@@ -1,0 +1,64 @@
+{
+  "stage": "Frozen before first v2 test generation, after generator freeze 3c18474. Two additional research projects, not the first four v1 tests.",
+  "method": "Same four-target semantic review rubric as v1. Full support requires the entire stated target; literal field names alone are not definitions.",
+  "datasets": [
+    {
+      "dataset_id": "hope_vi_candidates",
+      "checks": [
+        {
+          "check_id": "hope_vi_candidates:row_unit",
+          "target": "One row per Census tract, identified by 2010 tract FIPS.",
+          "page": 1,
+          "quote": "There is one row per Census tract."
+        },
+        {
+          "check_id": "hope_vi_candidates:selection",
+          "target": "Low-income, low-opportunity tracts surrounded by higher-opportunity neighborhoods are candidate connection-based revitalization sites.",
+          "page": 1,
+          "quote": "This dataset contains 1,333 low-income, low-opportunity Census tracts that are surrounded by higher-opportunity neighborhoods and therefore candidates for connection-based revitalization."
+        },
+        {
+          "check_id": "hope_vi_candidates:poverty_period",
+          "target": "poverty_rate_2020 is ACS poverty rate for 2019\u20132023, in percent, despite the 2020 suffix.",
+          "page": 1,
+          "quote": "Poverty Rate (2019- 2023 in %, ACS)"
+        },
+        {
+          "check_id": "hope_vi_candidates:mobility_definition",
+          "target": "upward_mobility is household income rank at parent percentile 25 from Opportunity Atlas.",
+          "page": 1,
+          "quote": "Upward Mobility (HH Income Rank at P25, Opportunity Atlas)"
+        }
+      ]
+    },
+    {
+      "dataset_id": "changing_opportunity_national",
+      "checks": [
+        {
+          "check_id": "changing_opportunity_national:row_unit",
+          "target": "One row per birth cohort, covering 1978\u20131992.",
+          "page": 1,
+          "quote": "There is exactly one row per birth cohort."
+        },
+        {
+          "check_id": "changing_opportunity_national:conditioning",
+          "target": "National outcomes by race and gender at parent income percentiles 1, 25, 50, 75 and 100.",
+          "page": 1,
+          "quote": "We provide predictions of outcomes at the 1st, 25th, 50th, 75th, and 100th percentile of the parent national income distribution by race and gender for all birth cohorts between 1978 and 1992."
+        },
+        {
+          "check_id": "changing_opportunity_national:income_ranks",
+          "target": "kfr and kir are household and individual income percentile ranks measured at child age 27.",
+          "page": 1,
+          "quote": "kfr Mean percentile rank (relative to other children born in the same year) in the national distribution of household income (i.e., own plus spousal income) measured at child age 27"
+        },
+        {
+          "check_id": "changing_opportunity_national:employment_age",
+          "target": "emp is the fraction of children employed at age 27.",
+          "page": 1,
+          "quote": "emp Fraction of children who are employed at age 27"
+        }
+      ]
+    }
+  ]
+}

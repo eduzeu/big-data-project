@@ -1,0 +1,157 @@
+{
+  "protocol_sha256": "3b72a33e54671e71e4df4378b1a968c6ca9c146c5d03dfbee2aaa54eb91304e0",
+  "generator_sha256": "c3cef51db43367247380c3e94da41f63c8a065080c47ee902f40a239c6cbc380",
+  "jobs": [
+    {
+      "dataset_id": "inventors_college",
+      "condition": "csv",
+      "request_sha256": "300b14bea945b46af6abf85914f5be9050a419e3728dc2087aaf5208803dd0ea"
+    },
+    {
+      "dataset_id": "inventors_college",
+      "condition": "paper",
+      "request_sha256": "e3883d4746cbea28bd1b603e87bc26e700a7bb9054c7860f28f71b8c5a5ae24d"
+    },
+    {
+      "dataset_id": "inventors_college",
+      "condition": "codebook",
+      "request_sha256": "2b90ca80e55b4660ae65f873f06647ee25377685a7f1631cea72703c93194d1e"
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "condition": "csv",
+      "request_sha256": "f7eb41aa90b63d31e2332155621f2dfb9be8b476def1ead3392169faeb0c91ff"
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "condition": "paper",
+      "request_sha256": "7d91fad40922764f305bf976e0ac77d9085b97445670ba0887f918e0cf5a5915"
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "condition": "codebook",
+      "request_sha256": "43a646f3211daee76408fd4bf6f5ea57fe0213cf8b1eac06bea00de5e8b97932"
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "condition": "csv",
+      "request_sha256": "cde10c02dc66233409fa8900c7898ba2e55323b184f8018c091769199302033d"
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "condition": "paper",
+      "request_sha256": "9939c1b528915d73ef51ff37a2c118187304226a60df491630555b9f9b40b5cc"
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "condition": "codebook",
+      "request_sha256": "79f945d81f1c0cf989f437270f045e705c78515edcad3024d7fb387f7e67f3a1"
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "condition": "csv",
+      "request_sha256": "2279634a1480b45ffb55c73f7ad4799ea71a6d116580072ba9492cd89fa4f47c"
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "condition": "paper",
+      "request_sha256": "5231b9b5108c1b14ee82cac0bd09c276184a45d31b20b05e7188acb4dad85670"
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "condition": "codebook",
+      "request_sha256": "b37db1bfc97303f171d84ebc2f7469845de45c07c3cc4e429294279fba4d9611"
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "condition": "csv",
+      "request_sha256": "2fee281df9cef966ce29312ec1917c92ef484bf6bf85b100e2faec04dc7e6c5d"
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "condition": "paper",
+      "request_sha256": "1605dbd002b075d674703241bfd1cb0ddbed658eb621fac637691665bd33c981"
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "condition": "codebook",
+      "request_sha256": "c705f38cf31adf3eefd141092c1ec41ed965bf496ed2be673f7c67126437bdf6"
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "condition": "csv",
+      "request_sha256": "0324858e856bf487f15ce72ac37802ff8855061c2e14bd319256bdecb5ea0950"
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "condition": "paper",
+      "request_sha256": "124763dcdcb621ff23ac7c2d8fb7305c630868a7ea89bae54520c61b033fbc1f"
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "condition": "codebook",
+      "request_sha256": "270720a8ffe4829aac9c592057f38af980c80748ce1ffbe0f0499d19cf66bc49"
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "condition": "csv",
+      "request_sha256": "eb395524df3c9eb7d42d93c0034f1962453efe23ceee9e41c18cdedf3727a30e"
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "condition": "paper",
+      "request_sha256": "08aa01306608158ac01cbba6c553dc7479375b6b5e8cf1fa7143c763a4235026"
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "condition": "codebook",
+      "request_sha256": "6ee83a4538d5d78cfc004f2d13aebf45c101c678f52a23239c66e31f718058c5"
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "condition": "csv",
+      "request_sha256": "f1ece0113843024cc1da7a88c60f78338d3a44d7db455cea31a44431c6408a94"
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "condition": "paper",
+      "request_sha256": "62cd51f097d04aab531f553f3d9080f4a21c652ab19e2ee3ef671dc0ece8b16f"
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "condition": "codebook",
+      "request_sha256": "7c395261b3e7e206a1bc4a28dfc377ec0ca3493c22f31da7bc6fe00573121950"
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "condition": "csv",
+      "request_sha256": "a64c5606ffa480fbf06579a02c39f9c64cb5deb93e70dc776ab95b8679a7153e"
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "condition": "paper",
+      "request_sha256": "9bb1d94fe92774d6f327e660e14e609f0e508d71cffc5ba8372e7d491be916ee"
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "condition": "codebook",
+      "request_sha256": "dd51b48d9ad732d120d4927f9feec68cb0217c9f002a6affecf733a1628db36b"
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "condition": "csv",
+      "request_sha256": "86abc80b6aaf54f0ae8e6da0a556a1b895a5a032ccde93b17dc7872426561152"
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "condition": "paper",
+      "request_sha256": "1d4ba810f357fc5aacd821e5068bef594a88a24a143d60ffe37be4627c0149b1"
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "condition": "codebook",
+      "request_sha256": "ea4380c8c9040f992f1225dab452da44005c1c78148973e345f93148e4b663a2"
+    }
+  ],
+  "new_paid_calls": 0
+}

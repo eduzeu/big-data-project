@@ -1,0 +1,172 @@
+{
+  "method": "Same-assistant semantic source review after generation; checks fixed before generation. A correct core definition plus an attached incompatible neighboring definition is contradicted, not fully supported.",
+  "checks": [
+    {
+      "dataset_id": "social_capital_county",
+      "id": "county_scope",
+      "labels": {
+        "v4": "partial",
+        "extraction_only": "partial",
+        "selection_only": "partial",
+        "v5": "contradicted"
+      },
+      "reason": "Earlier conditions mention county context but omit the five-digit FIPS definition. V5 incorrectly attaches college OPEID/student-count definitions to county, alongside the correct FIPS text."
+    },
+    {
+      "dataset_id": "social_capital_county",
+      "id": "facebook_sample",
+      "labels": {
+        "v4": "omitted",
+        "extraction_only": "omitted",
+        "selection_only": "omitted",
+        "v5": "omitted"
+      },
+      "reason": "No selected excerpt states the primary Facebook sample."
+    },
+    {
+      "dataset_id": "social_capital_county",
+      "id": "economic_connectedness",
+      "labels": {
+        "v4": "omitted",
+        "extraction_only": "omitted",
+        "selection_only": "omitted",
+        "v5": "omitted"
+      },
+      "reason": "No selected excerpt defines baseline economic connectedness."
+    },
+    {
+      "dataset_id": "social_capital_county",
+      "id": "uncertainty",
+      "labels": {
+        "v4": "omitted",
+        "extraction_only": "omitted",
+        "selection_only": "omitted",
+        "v5": "omitted"
+      },
+      "reason": "No selected excerpt defines economic-connectedness standard errors."
+    },
+    {
+      "dataset_id": "social_capital_county",
+      "id": "clustering",
+      "labels": {
+        "v4": "contradicted",
+        "extraction_only": "contradicted",
+        "selection_only": "contradicted",
+        "v5": "omitted"
+      },
+      "reason": "Earlier conditions include the correct clustering definition but also attach the separate support-ratio definition under the clustering field label. V5 omits clustering."
+    },
+    {
+      "dataset_id": "social_capital_county",
+      "id": "childhood_geography",
+      "labels": {
+        "v4": "omitted",
+        "extraction_only": "omitted",
+        "selection_only": "omitted",
+        "v5": "omitted"
+      },
+      "reason": "No selected excerpt explains high-school friendships and high-school county assignment."
+    },
+    {
+      "dataset_id": "migration_pooled",
+      "id": "pooled_od_scope",
+      "labels": {
+        "v4": "contradicted",
+        "extraction_only": "contradicted",
+        "selection_only": "contradicted",
+        "v5": "contradicted"
+      },
+      "reason": "All conditions incorrectly describe pool as race-by-parent-income categories; the selected CSV is aggregate od_pooled.csv with pool=pooled."
+    },
+    {
+      "dataset_id": "migration_pooled",
+      "id": "origin_destination_ages",
+      "labels": {
+        "v4": "omitted",
+        "extraction_only": "omitted",
+        "selection_only": "omitted",
+        "v5": "omitted"
+      },
+      "reason": "No selected excerpt distinguishes origin at 16 from destination at 26."
+    },
+    {
+      "dataset_id": "migration_pooled",
+      "id": "birth_sample",
+      "labels": {
+        "v4": "supported",
+        "extraction_only": "supported",
+        "selection_only": "supported",
+        "v5": "supported"
+      },
+      "reason": "All conditions retain the U.S.-born 1984\u201392 Numident sample."
+    },
+    {
+      "dataset_id": "migration_pooled",
+      "id": "forward_probability",
+      "labels": {
+        "v4": "omitted",
+        "extraction_only": "omitted",
+        "selection_only": "omitted",
+        "v5": "omitted"
+      },
+      "reason": "No selected excerpt defines pr_d_o or its origin-total denominator."
+    },
+    {
+      "dataset_id": "migration_pooled",
+      "id": "reverse_probability",
+      "labels": {
+        "v4": "omitted",
+        "extraction_only": "omitted",
+        "selection_only": "omitted",
+        "v5": "omitted"
+      },
+      "reason": "No selected excerpt defines pr_o_d or its destination-total denominator."
+    },
+    {
+      "dataset_id": "migration_pooled",
+      "id": "privacy_noise",
+      "labels": {
+        "v4": "omitted",
+        "extraction_only": "omitted",
+        "selection_only": "omitted",
+        "v5": "omitted"
+      },
+      "reason": "No selected excerpt explains privacy noise and negative cells."
+    }
+  ],
+  "selected_claim_failures": [
+    {
+      "dataset_id": "social_capital_county",
+      "conditions": [
+        "v4",
+        "extraction_only",
+        "selection_only"
+      ],
+      "failure": "Clustering field incorporates support-ratio definition from a merged cell."
+    },
+    {
+      "dataset_id": "social_capital_county",
+      "conditions": [
+        "v5"
+      ],
+      "failure": "County field incorporates college OPEID and enrollment metadata from a shared/merged table."
+    },
+    {
+      "dataset_id": "social_capital_county",
+      "conditions": [
+        "v5"
+      ],
+      "failure": "A pronoun-only 1.25% statement about excluded ZIP-code cells is selected for the county table without its scope."
+    },
+    {
+      "dataset_id": "migration_pooled",
+      "conditions": [
+        "v4",
+        "extraction_only",
+        "selection_only",
+        "v5"
+      ],
+      "failure": "Shared documentation paragraph for od.csv is applied to od_pooled.csv."
+    }
+  ]
+}

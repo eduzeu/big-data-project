@@ -1,0 +1,1746 @@
+{
+  "rater": "Codex assistant source-based assessment; not independent human review",
+  "scope": "Four semantic targets per description; not exhaustive claim accuracy. Full candidate text and source evidence retained for review.",
+  "annotations": [
+    {
+      "dataset_id": "inventors_college",
+      "repeat": 1,
+      "condition": "csv",
+      "description": "This dataset contains information from 423 educational institutions, including their unique identifiers and names. It features various measurement metrics, such as counts of patents and citations across five different periods, as well as total patents and citations. The dataset also includes metrics related to inventors, providing insights into their contributions. The columns represent a mix of integer and float data types, with counts reflecting the volume of patents and citations, while the inventor metrics indicate their relative contributions. Overall, this dataset serves as a valuable resource for analyzing innovation and intellectual property within the education sector.",
+      "description_sha256": "011bffe1097e17cde947814233296687f4d56c53717caccf3990f1d6c3081929",
+      "judgments": [
+        {
+          "target_id": "inventors_college:1",
+          "label": "supported",
+          "rationale": "College/institution entries are explicit."
+        },
+        {
+          "target_id": "inventors_college:2",
+          "label": "incorrect",
+          "rationale": "Claims patent/application counts across multiple periods; the source defines inventor shares and granted patent/citation totals, not these invented time-series counts."
+        },
+        {
+          "target_id": "inventors_college:3",
+          "label": "omitted",
+          "rationale": "Parent income quintiles are absent."
+        },
+        {
+          "target_id": "inventors_college:4",
+          "label": "omitted",
+          "rationale": "Assignment by longest attendance at ages 19\u201322 is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "inventors_college",
+      "repeat": 1,
+      "condition": "paper",
+      "description": "This dataset contains information on patent activity across various educational institutions, featuring 423 rows and 17 columns. Each entry includes a unique identifier for the institution, the institution's name, and several counts related to patent applications and inventors over multiple periods. Key metrics include total patents and citations, providing insights into innovation trends within these organizations. The dataset also captures the fraction of inventors associated with each institution, highlighting their contributions to patenting. The columns are primarily numeric, serving measurement and aggregation purposes, and represent a valuable resource for analyzing the relationship between education and innovation.",
+      "description_sha256": "97280a5f81d3dbba895c1f9321a7495a5d55e28232b851d24cf6c6b27df1f162",
+      "judgments": [
+        {
+          "target_id": "inventors_college:1",
+          "label": "supported",
+          "rationale": "College/institution entries are explicit."
+        },
+        {
+          "target_id": "inventors_college:2",
+          "label": "incorrect",
+          "rationale": "Claims patent/application counts across multiple periods; the source defines inventor shares and granted patent/citation totals, not these invented time-series counts."
+        },
+        {
+          "target_id": "inventors_college:3",
+          "label": "omitted",
+          "rationale": "Parent income quintiles are absent."
+        },
+        {
+          "target_id": "inventors_college:4",
+          "label": "omitted",
+          "rationale": "Assignment by longest attendance at ages 19\u201322 is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "repeat": 1,
+      "condition": "csv",
+      "description": "This dataset contains 741 rows and 140 columns, focusing on various metrics related to cities across the United States. It includes unique identifiers for cities, state names, and abbreviations, alongside numerical measurements such as kid counts and inventor statistics. The dataset features a diverse range of values, with notable variations in inventor categories and top five cities metrics. Each column is semantically categorized, with many representing numerical values for measurement purposes. The dataset also includes missing values in several fields, indicating areas for potential data improvement. Overall, it provides a comprehensive view of city-level data across multiple dimensions.",
+      "description_sha256": "1f7e4387634e57c3bbe3f27b75dab80b5041c950ee1872061c830f32ad8aba17",
+      "judgments": [
+        {
+          "target_id": "inventors_childhood_cz:1",
+          "label": "incorrect",
+          "rationale": "Calls commuting zones cities."
+        },
+        {
+          "target_id": "inventors_childhood_cz:2",
+          "label": "omitted",
+          "rationale": "Generic inventor statistics do not define the share of children becoming inventors; paper condition explicitly calls these inventor counts."
+        },
+        {
+          "target_id": "inventors_childhood_cz:3",
+          "label": "omitted",
+          "rationale": "Parent income quintiles are absent."
+        },
+        {
+          "target_id": "inventors_childhood_cz:4",
+          "label": "incorrect",
+          "rationale": "Top five cities is false; top five citation metrics does not resolve top 5 percent of inventors ranked by citations. No ranking wording in CSV repeat 3."
+        }
+      ]
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "repeat": 1,
+      "condition": "paper",
+      "description": "This dataset contains information on inventors and their associated metrics across various cities and states in the United States. It includes 741 rows and 140 columns, capturing details such as city and state names, inventor counts, and various categories related to inventor metrics. Key variables include the number of children (kid_count), inventor metrics across different categories, and top five citation metrics. The dataset features a diverse range of unique values, with some columns representing numerical measurements and others providing categorical data. This comprehensive dataset is valuable for analyzing trends in innovation and inventor demographics across different regions.",
+      "description_sha256": "144ae8c3b8773769ffc96795b0b14edc8145e1d868c22e64d52db781ff6be58d",
+      "judgments": [
+        {
+          "target_id": "inventors_childhood_cz:1",
+          "label": "incorrect",
+          "rationale": "Calls commuting zones cities."
+        },
+        {
+          "target_id": "inventors_childhood_cz:2",
+          "label": "incorrect",
+          "rationale": "Generic inventor statistics do not define the share of children becoming inventors; paper condition explicitly calls these inventor counts."
+        },
+        {
+          "target_id": "inventors_childhood_cz:3",
+          "label": "omitted",
+          "rationale": "Parent income quintiles are absent."
+        },
+        {
+          "target_id": "inventors_childhood_cz:4",
+          "label": "ambiguous",
+          "rationale": "Top five cities is false; top five citation metrics does not resolve top 5 percent of inventors ranked by citations. No ranking wording in CSV repeat 3."
+        }
+      ]
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "repeat": 1,
+      "condition": "csv",
+      "description": "This dataset contains 3,221 rows and 35 columns, providing a comprehensive overview of various socio-economic and demographic factors across different locations in the United States. It includes data on state and county identifiers, household income, educational attainment, and demographic shares from 1990 to 2016. Key metrics such as mean commuting time, poverty rates, and population density are also included, allowing for in-depth analysis of trends over time. The dataset captures both spatial and temporal dimensions, making it a valuable resource for researchers interested in understanding regional disparities and changes in community characteristics.",
+      "description_sha256": "33ac612c9a1d14276094c651736ad17162b64ba6fba9e20b3083621ac81ad245",
+      "judgments": [
+        {
+          "target_id": "atlas_county_covariates:1",
+          "label": "partial",
+          "rationale": "Identifiers alone do not specify county reporting grain; mixed city/county/state levels contradict it."
+        },
+        {
+          "target_id": "atlas_county_covariates:2",
+          "label": "partial",
+          "rationale": "Full support requires mean/median household income plus poverty; unspecified household income receives partial credit."
+        },
+        {
+          "target_id": "atlas_county_covariates:3",
+          "label": "partial",
+          "rationale": "Overall 1990\u20132016 range is partial, not variable-specific dates; generic multiple years is omitted."
+        },
+        {
+          "target_id": "atlas_county_covariates:4",
+          "label": "omitted",
+          "rationale": "Population-weighted tract aggregation and exceptions are absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "repeat": 1,
+      "condition": "paper",
+      "description": "This dataset contains comprehensive demographic and economic information across various regions, including 3,221 rows and 35 columns. It features key metrics such as median household income, poverty rates, and educational attainment, allowing for in-depth analysis of social mobility and economic conditions. The dataset includes spatial data at the state, county, and city levels, alongside temporal data spanning multiple years. Notably, it captures trends in population density, job growth, and commuting times, providing valuable insights into the socio-economic landscape. This rich dataset is essential for researchers and policymakers aiming to understand and address disparities in opportunity and mobility.",
+      "description_sha256": "7d00a80b7f1263e02d20befc0ea6d00dc5e6d1db2725f6675c7245ceca67e1e6",
+      "judgments": [
+        {
+          "target_id": "atlas_county_covariates:1",
+          "label": "incorrect",
+          "rationale": "Identifiers alone do not specify county reporting grain; mixed city/county/state levels contradict it."
+        },
+        {
+          "target_id": "atlas_county_covariates:2",
+          "label": "supported",
+          "rationale": "Full support requires mean/median household income plus poverty; unspecified household income receives partial credit."
+        },
+        {
+          "target_id": "atlas_county_covariates:3",
+          "label": "omitted",
+          "rationale": "Overall 1990\u20132016 range is partial, not variable-specific dates; generic multiple years is omitted."
+        },
+        {
+          "target_id": "atlas_county_covariates:4",
+          "label": "omitted",
+          "rationale": "Population-weighted tract aggregation and exceptions are absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "repeat": 1,
+      "condition": "csv",
+      "description": "This dataset contains 3,219 rows and 64 columns, focusing on various demographic and criminal justice metrics across different states and counties in the U.S. It includes data on the population and incarceration rates for different racial and ethnic groups, such as Black, Hispanic, and White individuals. Key variables represent locations (state, county, city) and various statistical measures related to incarceration and demographic distributions. The dataset features a range of missing values, particularly in racial demographic metrics, which may affect analysis. Overall, it serves as a valuable resource for understanding disparities in criminal justice outcomes across diverse populations.",
+      "description_sha256": "eba9dde55588130b6d9a2ac0c6a3c913a9764137cbe489fa25a6a5fe2d103337",
+      "judgments": [
+        {
+          "target_id": "atlas_county_outcomes:1",
+          "label": "partial",
+          "rationale": "State/county context gives some grain information but does not establish one row per county; city metadata is also misleading."
+        },
+        {
+          "target_id": "atlas_county_outcomes:2",
+          "label": "omitted",
+          "rationale": "Child household income rank predicted at parent national percentile 25 is absent."
+        },
+        {
+          "target_id": "atlas_county_outcomes:3",
+          "label": "partial",
+          "rationale": "CSV gives race only; paper explicitly adds pooled and gender-specific data."
+        },
+        {
+          "target_id": "atlas_county_outcomes:4",
+          "label": "partial",
+          "rationale": "Incarceration is present but April 1, 2010 is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "repeat": 1,
+      "condition": "paper",
+      "description": "This dataset contains 3,219 rows and 64 columns, providing detailed demographic and incarceration statistics across various states and counties in the United States. It includes key variables such as state and county identifiers, city names, and various measures related to racial and ethnic groups, including their incarceration rates and population counts. The dataset captures both pooled and gender-specific data, allowing for nuanced analysis of trends among different demographics. Additionally, it features statistical measures such as standard errors and counts, enhancing its utility for researchers studying social mobility and criminal justice outcomes.",
+      "description_sha256": "fe1f8fb409930f4e78b039209788b795862cbffb07fd83d6b26144e448015215",
+      "judgments": [
+        {
+          "target_id": "atlas_county_outcomes:1",
+          "label": "partial",
+          "rationale": "State/county context gives some grain information but does not establish one row per county; city metadata is also misleading."
+        },
+        {
+          "target_id": "atlas_county_outcomes:2",
+          "label": "omitted",
+          "rationale": "Child household income rank predicted at parent national percentile 25 is absent."
+        },
+        {
+          "target_id": "atlas_county_outcomes:3",
+          "label": "supported",
+          "rationale": "CSV gives race only; paper explicitly adds pooled and gender-specific data."
+        },
+        {
+          "target_id": "atlas_county_outcomes:4",
+          "label": "partial",
+          "rationale": "Incarceration is present but April 1, 2010 is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "repeat": 1,
+      "condition": "csv",
+      "description": "This dataset contains 85,400 rows and 8 columns, providing insights into various demographic and financial metrics. It includes information on individuals, such as gender, age, and household income, as well as mortality rates and percentile rankings. The age of individuals ranges from 40 to 76 years, with a mean age of approximately 55. The dataset spans years from 2001 to 2014, capturing temporal trends. Key metrics include a mean household income of about $97,996 and a mortality rate with a mean of 0.0061. The columns are designed to facilitate measurement and aggregation, making this dataset valuable for healthcare and financial analysis.",
+      "description_sha256": "8561f7a130de50394a7d76681e4fba884c87497c3b4b01dc10146e34d8041f3f",
+      "judgments": [
+        {
+          "target_id": "life_national_mortality:1",
+          "label": "partial",
+          "rationale": "Demographic and mortality context is present, but aggregate cell reporting grain is not established."
+        },
+        {
+          "target_id": "life_national_mortality:2",
+          "label": "partial",
+          "rationale": "Some grouping variables are listed, but their joint cell grouping is not explained."
+        },
+        {
+          "target_id": "life_national_mortality:3",
+          "label": "omitted",
+          "rationale": "Beginning-of-year population denominator is absent."
+        },
+        {
+          "target_id": "life_national_mortality:4",
+          "label": "omitted",
+          "rationale": "Neither income-lag age regime is explained; generic time intervals does not earn credit."
+        }
+      ]
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "repeat": 1,
+      "condition": "paper",
+      "description": "This dataset contains 85,400 rows and 8 columns, focusing on the relationship between income and life expectancy in the United States from 2001 to 2014. It includes demographic information such as gender, age at death, and household income, alongside mortality rates. The columns represent various semantic types: 'gnd' identifies individuals, 'pctile' indicates income ranking, 'age_at_d' measures age, 'yod' provides the year of death, 'lag' measures time intervals, 'mortrate' reflects healthcare-related mortality rates, 'count' represents numerical values for aggregation, and 'hh_inc' denotes household income. This dataset is valuable for analyzing health disparities related to income.",
+      "description_sha256": "b7e50a770ea7c1ba384ac5723f3599fb2750683c6bddb8d8fef26912dee8f191",
+      "judgments": [
+        {
+          "target_id": "life_national_mortality:1",
+          "label": "partial",
+          "rationale": "Demographic and mortality context is present, but aggregate cell reporting grain is not established."
+        },
+        {
+          "target_id": "life_national_mortality:2",
+          "label": "partial",
+          "rationale": "Some grouping variables are listed, but their joint cell grouping is not explained."
+        },
+        {
+          "target_id": "life_national_mortality:3",
+          "label": "omitted",
+          "rationale": "Beginning-of-year population denominator is absent."
+        },
+        {
+          "target_id": "life_national_mortality:4",
+          "label": "omitted",
+          "rationale": "Neither income-lag age regime is explained; generic time intervals does not earn credit."
+        }
+      ]
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "repeat": 1,
+      "condition": "csv",
+      "description": "This dataset contains demographic and spatial information across various counties and cities in the United States, with a total of 1,559 rows and 49 columns. It includes population data from the year 2000, represented at both city and county levels, alongside life expectancy metrics for both females and males across four quarters. The dataset features unique identifiers for states and counties, as well as aggregated life expectancy values adjusted for race. Each column is designed to provide insights into demographic trends and health outcomes, making it a valuable resource for researchers and policymakers interested in public health and demographic studies.",
+      "description_sha256": "540227234daf4b3ac804b8969b46cfbc4a063045e9efd227192e70fc58b6eda2",
+      "judgments": [
+        {
+          "target_id": "life_county_expectancy:1",
+          "label": "incorrect",
+          "rationale": "Explicit mixed cities/counties or city/county/state reporting conflicts with county rows."
+        },
+        {
+          "target_id": "life_county_expectancy:2",
+          "label": "incorrect",
+          "rationale": "Calls income quartiles quarters."
+        },
+        {
+          "target_id": "life_county_expectancy:3",
+          "label": "partial",
+          "rationale": "Race-adjusted estimates are mentioned, but unadjusted estimates are not identified."
+        },
+        {
+          "target_id": "life_county_expectancy:4",
+          "label": "omitted",
+          "rationale": "Standard deviations is wrong where stated; other descriptions omit the uncertainty interpretation."
+        }
+      ]
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "repeat": 1,
+      "condition": "paper",
+      "description": "This dataset contains comprehensive demographic and life expectancy data across various U.S. locations, including cities, counties, and states. It features 1,559 rows and 49 columns, capturing population statistics from the year 2000 and life expectancy metrics for both males and females across four quarters. Key variables include county names, population counts, and life expectancy figures adjusted for race. The dataset also includes standard deviations for life expectancy measures, providing insights into variability. Overall, it serves as a valuable resource for analyzing the relationship between income and life expectancy across different geographic areas.",
+      "description_sha256": "cf9139b4129180e4b88e69f7c4bf459f75ab1d3cc91b58b58b5a427ab0d6d825",
+      "judgments": [
+        {
+          "target_id": "life_county_expectancy:1",
+          "label": "incorrect",
+          "rationale": "Explicit mixed cities/counties or city/county/state reporting conflicts with county rows."
+        },
+        {
+          "target_id": "life_county_expectancy:2",
+          "label": "incorrect",
+          "rationale": "Calls income quartiles quarters."
+        },
+        {
+          "target_id": "life_county_expectancy:3",
+          "label": "partial",
+          "rationale": "Race-adjusted estimates are mentioned, but unadjusted estimates are not identified."
+        },
+        {
+          "target_id": "life_county_expectancy:4",
+          "label": "incorrect",
+          "rationale": "Standard deviations is wrong where stated; other descriptions omit the uncertainty interpretation."
+        }
+      ]
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "repeat": 1,
+      "condition": "csv",
+      "description": "This dataset contains 100 rows and 69 columns, focusing on various demographic and educational metrics across different racial and ethnic groups. Key variables include counts of individuals from different backgrounds, such as American Indian, Asian, Black, Hispanic, and White populations, along with their respective densities. The dataset also measures educational attainment, hours worked, and incarceration rates, providing insights into socio-economic conditions. Each column serves a specific function, such as measurement or aggregation, and includes metrics for ranking and scoring, particularly in relation to educational outcomes and family structures. Overall, this dataset is a valuable resource for analyzing demographic trends and disparities.",
+      "description_sha256": "28b7fb51af9b711c2cbdece52873c5288831247ec43245894b240ef942e8a6d2",
+      "judgments": [
+        {
+          "target_id": "race_national_statistics:1",
+          "label": "omitted",
+          "rationale": "Parent percentiles mentioned only in paper repeats 2/3; no description establishes one row per parent-income percentile."
+        },
+        {
+          "target_id": "race_national_statistics:2",
+          "label": "omitted",
+          "rationale": "1978\u20131983 birth cohorts are absent."
+        },
+        {
+          "target_id": "race_national_statistics:3",
+          "label": "partial",
+          "rationale": "Race is present throughout; gender is explicit only in paper repeat 3."
+        },
+        {
+          "target_id": "race_national_statistics:4",
+          "label": "omitted",
+          "rationale": "Adult child household income rank is not explained; wage/spousal rankings and demographic densities do not satisfy this target."
+        }
+      ]
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "repeat": 1,
+      "condition": "paper",
+      "description": "This dataset contains 100 rows and 69 columns, focusing on various demographic and socioeconomic metrics across different racial groups in the United States. Key variables include population counts for American Indian, Asian, Black, Hispanic, and White groups, as well as measures of density and educational attainment. The dataset also includes metrics related to incarceration rates, marriage status, and wage rankings, providing insights into the economic opportunities and challenges faced by these populations. Each column serves specific functions, such as measurement, aggregation, and ranking, contributing to a comprehensive understanding of racial disparities in economic outcomes.",
+      "description_sha256": "614a05bdc206bb27d3adad5510e4724f365f3f5cb96645a8412b4b5c000eca97",
+      "judgments": [
+        {
+          "target_id": "race_national_statistics:1",
+          "label": "omitted",
+          "rationale": "Parent percentiles mentioned only in paper repeats 2/3; no description establishes one row per parent-income percentile."
+        },
+        {
+          "target_id": "race_national_statistics:2",
+          "label": "omitted",
+          "rationale": "1978\u20131983 birth cohorts are absent."
+        },
+        {
+          "target_id": "race_national_statistics:3",
+          "label": "partial",
+          "rationale": "Race is present throughout; gender is explicit only in paper repeat 3."
+        },
+        {
+          "target_id": "race_national_statistics:4",
+          "label": "omitted",
+          "rationale": "Adult child household income rank is not explained; wage/spousal rankings and demographic densities do not satisfy this target."
+        }
+      ]
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "repeat": 1,
+      "condition": "csv",
+      "description": "This dataset contains demographic information from various cities, focusing on population statistics from the year 2000. It includes total population figures as well as breakdowns by race, specifically Black, Hispanic, and White populations. The dataset features 741 rows and 21 columns, with key metrics such as the percentage of individuals in different demographic groups. Each city is represented by its name and a unique identifier. The data allows for analysis of demographic trends and disparities across different locations, providing valuable insights for researchers and policymakers interested in urban demographics and social equity.",
+      "description_sha256": "ed57c73c062b65c992427fb049189abab74c61cd0ab0ab2098f1392bb2df47b9",
+      "judgments": [
+        {
+          "target_id": "race_cz_income:1",
+          "label": "incorrect",
+          "rationale": "Calls commuting zones cities."
+        },
+        {
+          "target_id": "race_cz_income:2",
+          "label": "omitted",
+          "rationale": "Paper repeats 1/3 mention income percentiles but omit child household versus individual rank meanings; other versions do not explain these measures."
+        },
+        {
+          "target_id": "race_cz_income:3",
+          "label": "omitted",
+          "rationale": "CSV repeat 3 mentions 25th/75th percentiles without specifying parent income, leaving their interpretation ambiguous; others omit the conditioning."
+        },
+        {
+          "target_id": "race_cz_income:4",
+          "label": "supported",
+          "rationale": "Population totals and racial breakdowns from 2000 are explicitly described."
+        }
+      ]
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "repeat": 1,
+      "condition": "paper",
+      "description": "This dataset contains demographic and economic information across various cities, focusing on population statistics from the year 2000. It includes data on total population and racial demographics, specifically the populations of Black, Hispanic, and White residents. Additionally, it provides key metrics related to economic opportunity, such as income percentiles for different racial groups. The dataset features 741 rows and 21 columns, with unique identifiers for cities and detailed population breakdowns. Each column represents specific demographic metrics, allowing for comprehensive analysis of racial and economic disparities within urban areas.",
+      "description_sha256": "d87d3d01e71cc064af380573506b208e34249c6d566dd1dbd206d45a686a5d7c",
+      "judgments": [
+        {
+          "target_id": "race_cz_income:1",
+          "label": "incorrect",
+          "rationale": "Calls commuting zones cities."
+        },
+        {
+          "target_id": "race_cz_income:2",
+          "label": "partial",
+          "rationale": "Paper repeats 1/3 mention income percentiles but omit child household versus individual rank meanings; other versions do not explain these measures."
+        },
+        {
+          "target_id": "race_cz_income:3",
+          "label": "omitted",
+          "rationale": "CSV repeat 3 mentions 25th/75th percentiles without specifying parent income, leaving their interpretation ambiguous; others omit the conditioning."
+        },
+        {
+          "target_id": "race_cz_income:4",
+          "label": "supported",
+          "rationale": "Population totals and racial breakdowns from 2000 are explicitly described."
+        }
+      ]
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "repeat": 1,
+      "condition": "csv",
+      "description": "This dataset contains information on various educational institutions across the United States, with 2,202 entries and 15 columns. Each entry includes a unique identifier (super_opeid), the name of the institution, and its location (czname and state). Key metrics such as parental median income (par_median) and median income for students (k_median) are provided, along with additional financial indicators. The dataset also includes spatial data, allowing for geographic analysis at both city and state levels. Overall, this dataset serves as a valuable resource for understanding the financial landscape of educational institutions and their communities.",
+      "description_sha256": "ffae6bede752259d823265ff26acc19adfd1e2e97c4edfda030c1e6fc9fb339d",
+      "judgments": [
+        {
+          "target_id": "college_access_mobility:1",
+          "label": "supported",
+          "rationale": "Institution/college entries are explicit."
+        },
+        {
+          "target_id": "college_access_mobility:2",
+          "label": "omitted",
+          "rationale": "CSV repeat 2 calls par_q1 quartiles; remaining descriptions omit bottom parent quintile."
+        },
+        {
+          "target_id": "college_access_mobility:3",
+          "label": "omitted",
+          "rationale": "Joint mobility among all students versus conditional success within the bottom parent quintile is absent, even where conditional column names appear."
+        },
+        {
+          "target_id": "college_access_mobility:4",
+          "label": "partial",
+          "rationale": "Median parent income is present, but the per-household five-year average versus across-student median distinction is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "repeat": 1,
+      "condition": "paper",
+      "description": "This dataset contains information on various colleges across the United States, including their names, locations, and financial metrics. It features 2,202 rows and 15 columns, with key identifiers such as super_opeid and names of institutions. The dataset includes median parental income and median student income, providing insights into economic mobility. Additionally, it captures spatial data at both city and state levels, enhancing the geographical context of the institutions. The dataset is valuable for analyzing income trends and educational outcomes, making it a useful resource for researchers and policymakers interested in college mobility and economic disparities.",
+      "description_sha256": "1f4cdc92248bb888c9516fa049c8418ac3efa106c9df28f3f82a8c2cdc10616d",
+      "judgments": [
+        {
+          "target_id": "college_access_mobility:1",
+          "label": "supported",
+          "rationale": "Institution/college entries are explicit."
+        },
+        {
+          "target_id": "college_access_mobility:2",
+          "label": "omitted",
+          "rationale": "CSV repeat 2 calls par_q1 quartiles; remaining descriptions omit bottom parent quintile."
+        },
+        {
+          "target_id": "college_access_mobility:3",
+          "label": "omitted",
+          "rationale": "Joint mobility among all students versus conditional success within the bottom parent quintile is absent, even where conditional column names appear."
+        },
+        {
+          "target_id": "college_access_mobility:4",
+          "label": "partial",
+          "rationale": "Median parent income is present, but the per-household five-year average versus across-student median distinction is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "repeat": 1,
+      "condition": "csv",
+      "description": "This dataset contains information on various educational institutions across the United States, including details such as their names, locations, enrollment figures, and financial metrics. It comprises 2,463 rows and 49 columns, with key identifiers like super_opeid and geographic data including state and county. The dataset also includes financial indicators such as average faculty salaries and sticker prices for tuition, as well as demographic data reflecting student composition. Each column serves a specific purpose, from identifying institutions to measuring educational outcomes, making it a valuable resource for analyzing trends in higher education.",
+      "description_sha256": "c764c0b1dade42c235be497a03772e2477a4618971a862ffd8111a3e987f984a",
+      "judgments": [
+        {
+          "target_id": "college_characteristics:1",
+          "label": "supported",
+          "rationale": "Institution reporting unit is explicit; grouped OPEIDs need not be separately named to earn unit credit."
+        },
+        {
+          "target_id": "college_characteristics:2",
+          "label": "omitted",
+          "rationale": "No version defines field-specific total versus per-student instructional expenditure units."
+        },
+        {
+          "target_id": "college_characteristics:3",
+          "label": "omitted",
+          "rationale": "Generic demographic composition does not identify the combined Asian or Pacific Islander share."
+        },
+        {
+          "target_id": "college_characteristics:4",
+          "label": "omitted",
+          "rationale": "Graduation rates are partial without 150% of normal time; CSV repeat 1 does not mention graduation."
+        }
+      ]
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "repeat": 1,
+      "condition": "paper",
+      "description": "This dataset contains information on various educational institutions across the United States, including identifiers, names, locations, and demographic data. It features 2,463 rows and 49 columns, capturing details such as enrollment figures, graduation rates, average faculty salaries, and sticker prices for tuition over different years. Key columns include the institution's name, region, state, and financial metrics like instructional expenditures and endowments. The dataset also includes demographic breakdowns by race and major fields of study, providing insights into the educational landscape and trends over time. This comprehensive profile aids in understanding the dynamics of higher education institutions.",
+      "description_sha256": "5073c6398c8e4a20cb8f2ae77a878a418de117f070e257f4ac70cc4fe19a310d",
+      "judgments": [
+        {
+          "target_id": "college_characteristics:1",
+          "label": "supported",
+          "rationale": "Institution reporting unit is explicit; grouped OPEIDs need not be separately named to earn unit credit."
+        },
+        {
+          "target_id": "college_characteristics:2",
+          "label": "omitted",
+          "rationale": "No version defines field-specific total versus per-student instructional expenditure units."
+        },
+        {
+          "target_id": "college_characteristics:3",
+          "label": "omitted",
+          "rationale": "Generic demographic composition does not identify the combined Asian or Pacific Islander share."
+        },
+        {
+          "target_id": "college_characteristics:4",
+          "label": "partial",
+          "rationale": "Graduation rates are partial without 150% of normal time; CSV repeat 1 does not mention graduation."
+        }
+      ]
+    },
+    {
+      "dataset_id": "inventors_college",
+      "repeat": 2,
+      "condition": "csv",
+      "description": "This dataset contains information from 423 educational institutions, including their unique identifiers and names. It features various measurements related to patent activity, such as counts of patents filed over five different periods, total patents, and citations. The dataset also includes metrics for inventors associated with these patents, providing insights into innovation at these institutions. Each column serves a specific function, with identifiers for institutions, counts for patent measurements, and numerical values for total patents and citations. This structured data allows for comprehensive analysis of patent trends and inventor contributions across the educational sector.",
+      "description_sha256": "0532b642c07587171ab52e977ad9ae1e98ef8839f0c5a3ebfb201f6baf70193f",
+      "judgments": [
+        {
+          "target_id": "inventors_college:1",
+          "label": "supported",
+          "rationale": "College/institution entries are explicit."
+        },
+        {
+          "target_id": "inventors_college:2",
+          "label": "incorrect",
+          "rationale": "Claims patent/application counts across multiple periods; the source defines inventor shares and granted patent/citation totals, not these invented time-series counts."
+        },
+        {
+          "target_id": "inventors_college:3",
+          "label": "omitted",
+          "rationale": "Parent income quintiles are absent."
+        },
+        {
+          "target_id": "inventors_college:4",
+          "label": "omitted",
+          "rationale": "Assignment by longest attendance at ages 19\u201322 is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "inventors_college",
+      "repeat": 2,
+      "condition": "paper",
+      "description": "This dataset contains information on patent activity across various educational institutions, featuring 423 rows and 17 columns. Each entry includes a unique identifier for the institution, the institution's name, and several counts related to patent applications and inventors over multiple periods. Key metrics include total patents and citations, providing insights into innovation trends within these organizations. The dataset also captures the fraction of inventors associated with each institution, highlighting their contributions to patenting. The columns are primarily numeric, serving as measurement and aggregation keys, which facilitate analysis of patenting behavior in the educational sector.",
+      "description_sha256": "2960edadea6ade8d56cc392cc98b3abd2696296e00cf9c741fac20035e000a53",
+      "judgments": [
+        {
+          "target_id": "inventors_college:1",
+          "label": "supported",
+          "rationale": "College/institution entries are explicit."
+        },
+        {
+          "target_id": "inventors_college:2",
+          "label": "incorrect",
+          "rationale": "Claims patent/application counts across multiple periods; the source defines inventor shares and granted patent/citation totals, not these invented time-series counts."
+        },
+        {
+          "target_id": "inventors_college:3",
+          "label": "omitted",
+          "rationale": "Parent income quintiles are absent."
+        },
+        {
+          "target_id": "inventors_college:4",
+          "label": "omitted",
+          "rationale": "Assignment by longest attendance at ages 19\u201322 is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "repeat": 2,
+      "condition": "csv",
+      "description": "This dataset contains 741 rows and 140 columns, focusing on various metrics related to cities across the United States. It includes unique identifiers for cities, state names, and abbreviations, alongside numerical measurements such as kid counts and inventor statistics. The dataset features a diverse range of values, with notable variations in inventor categories and top five cities metrics. Each column is semantically categorized, with many representing numerical values for measurement purposes. The dataset also includes missing values, particularly in the inventor and top five cities categories, highlighting areas for further data collection and analysis.",
+      "description_sha256": "8f1ca4f050bdde5ce0df0346ff5e8d26d8e4f4cc1e6190ba9e7bf6faa2e27e5f",
+      "judgments": [
+        {
+          "target_id": "inventors_childhood_cz:1",
+          "label": "incorrect",
+          "rationale": "Calls commuting zones cities."
+        },
+        {
+          "target_id": "inventors_childhood_cz:2",
+          "label": "omitted",
+          "rationale": "Generic inventor statistics do not define the share of children becoming inventors; paper condition explicitly calls these inventor counts."
+        },
+        {
+          "target_id": "inventors_childhood_cz:3",
+          "label": "omitted",
+          "rationale": "Parent income quintiles are absent."
+        },
+        {
+          "target_id": "inventors_childhood_cz:4",
+          "label": "incorrect",
+          "rationale": "Top five cities is false; top five citation metrics does not resolve top 5 percent of inventors ranked by citations. No ranking wording in CSV repeat 3."
+        }
+      ]
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "repeat": 2,
+      "condition": "paper",
+      "description": "This dataset contains information on inventors and their associated metrics across various cities and states in the United States. It includes 741 rows and 140 columns, capturing details such as city and state names, inventor counts, and various categories related to inventor metrics. Key variables include the number of children (kid_count), inventor metrics across multiple categories, and top five citation metrics. The dataset features a diverse range of unique values, with some columns representing numerical measurements and others providing categorical data. Overall, it serves as a comprehensive resource for analyzing inventor demographics and innovation trends.",
+      "description_sha256": "5c3e199812ce65b6bf9bf6a9351a57e50501c61d6943041dd05230245c9749d0",
+      "judgments": [
+        {
+          "target_id": "inventors_childhood_cz:1",
+          "label": "incorrect",
+          "rationale": "Calls commuting zones cities."
+        },
+        {
+          "target_id": "inventors_childhood_cz:2",
+          "label": "incorrect",
+          "rationale": "Generic inventor statistics do not define the share of children becoming inventors; paper condition explicitly calls these inventor counts."
+        },
+        {
+          "target_id": "inventors_childhood_cz:3",
+          "label": "omitted",
+          "rationale": "Parent income quintiles are absent."
+        },
+        {
+          "target_id": "inventors_childhood_cz:4",
+          "label": "ambiguous",
+          "rationale": "Top five cities is false; top five citation metrics does not resolve top 5 percent of inventors ranked by citations. No ranking wording in CSV repeat 3."
+        }
+      ]
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "repeat": 2,
+      "condition": "csv",
+      "description": "This dataset contains 3,221 rows and 35 columns, providing a comprehensive overview of various socio-economic and demographic factors across different locations in the United States. It includes data on state and county identifiers, household income, educational attainment, and demographic shares from 1990 to 2016. Key metrics such as mean commuting time, poverty rates, and population density are also included, allowing for in-depth analysis of trends over time. The dataset features a range of financial and demographic measurements, making it a valuable resource for researchers and policymakers interested in understanding regional disparities and changes in community dynamics.",
+      "description_sha256": "e8bdb29e38cdd9de4704feeb195e72a97411697d71fc4cafa0fe949cad003eb4",
+      "judgments": [
+        {
+          "target_id": "atlas_county_covariates:1",
+          "label": "partial",
+          "rationale": "Identifiers alone do not specify county reporting grain; mixed city/county/state levels contradict it."
+        },
+        {
+          "target_id": "atlas_county_covariates:2",
+          "label": "partial",
+          "rationale": "Full support requires mean/median household income plus poverty; unspecified household income receives partial credit."
+        },
+        {
+          "target_id": "atlas_county_covariates:3",
+          "label": "partial",
+          "rationale": "Overall 1990\u20132016 range is partial, not variable-specific dates; generic multiple years is omitted."
+        },
+        {
+          "target_id": "atlas_county_covariates:4",
+          "label": "omitted",
+          "rationale": "Population-weighted tract aggregation and exceptions are absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "repeat": 2,
+      "condition": "paper",
+      "description": "This dataset contains comprehensive demographic and economic information across various regions, including 3,221 rows and 35 columns. It features key metrics such as median household income, poverty rates, and educational attainment, allowing for in-depth analysis of socioeconomic conditions. The dataset includes spatial data at the state, county, and city levels, providing insights into geographic disparities. Additionally, it captures temporal trends from 1990 to 2016, highlighting changes in income and demographic composition over time. This rich dataset serves as a valuable resource for researchers and policymakers interested in understanding social mobility and economic opportunities across different communities.",
+      "description_sha256": "36ec8a5d3a1abe43b0fe5025f2eb493b6e260aefa509d2a5209f22939066dce7",
+      "judgments": [
+        {
+          "target_id": "atlas_county_covariates:1",
+          "label": "incorrect",
+          "rationale": "Identifiers alone do not specify county reporting grain; mixed city/county/state levels contradict it."
+        },
+        {
+          "target_id": "atlas_county_covariates:2",
+          "label": "supported",
+          "rationale": "Full support requires mean/median household income plus poverty; unspecified household income receives partial credit."
+        },
+        {
+          "target_id": "atlas_county_covariates:3",
+          "label": "partial",
+          "rationale": "Overall 1990\u20132016 range is partial, not variable-specific dates; generic multiple years is omitted."
+        },
+        {
+          "target_id": "atlas_county_covariates:4",
+          "label": "omitted",
+          "rationale": "Population-weighted tract aggregation and exceptions are absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "repeat": 2,
+      "condition": "csv",
+      "description": "This dataset contains 3,219 rows and 64 columns, focusing on various demographic and criminal justice metrics across different states and counties in the United States. It includes data on the population and incarceration rates for different racial and ethnic groups, such as Black, Hispanic, and White individuals. Key variables represent locations (state, county, city) and various statistical measures related to incarceration and demographic distributions. The dataset features a range of missing values, particularly in racial demographic metrics, which may affect analysis. Overall, it serves as a valuable resource for understanding disparities in criminal justice and population dynamics.",
+      "description_sha256": "616bd22247d32221f5ccaa68dfd81971c7cbae83a5948a14de7e4ca15f9ca663",
+      "judgments": [
+        {
+          "target_id": "atlas_county_outcomes:1",
+          "label": "partial",
+          "rationale": "State/county context gives some grain information but does not establish one row per county; city metadata is also misleading."
+        },
+        {
+          "target_id": "atlas_county_outcomes:2",
+          "label": "omitted",
+          "rationale": "Child household income rank predicted at parent national percentile 25 is absent."
+        },
+        {
+          "target_id": "atlas_county_outcomes:3",
+          "label": "partial",
+          "rationale": "CSV gives race only; paper explicitly adds pooled and gender-specific data."
+        },
+        {
+          "target_id": "atlas_county_outcomes:4",
+          "label": "partial",
+          "rationale": "Incarceration is present but April 1, 2010 is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "repeat": 2,
+      "condition": "paper",
+      "description": "This dataset contains 3,219 rows and 64 columns, providing detailed demographic and incarceration statistics across various states and counties in the United States. It includes key variables such as state and county identifiers, city names, and various measures related to racial and ethnic groups, including their incarceration rates and population counts. The dataset captures both pooled and gender-specific data, allowing for nuanced analysis of trends among different demographics. Additionally, it features statistical measures and standard errors for various metrics, enhancing its utility for researchers studying social mobility and criminal justice outcomes.",
+      "description_sha256": "aec69189776d4f6546bffe29bcbc8bd423c59cfb4dfce296461499f289aa05ec",
+      "judgments": [
+        {
+          "target_id": "atlas_county_outcomes:1",
+          "label": "partial",
+          "rationale": "State/county context gives some grain information but does not establish one row per county; city metadata is also misleading."
+        },
+        {
+          "target_id": "atlas_county_outcomes:2",
+          "label": "omitted",
+          "rationale": "Child household income rank predicted at parent national percentile 25 is absent."
+        },
+        {
+          "target_id": "atlas_county_outcomes:3",
+          "label": "supported",
+          "rationale": "CSV gives race only; paper explicitly adds pooled and gender-specific data."
+        },
+        {
+          "target_id": "atlas_county_outcomes:4",
+          "label": "partial",
+          "rationale": "Incarceration is present but April 1, 2010 is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "repeat": 2,
+      "condition": "csv",
+      "description": "This dataset contains 85,400 rows and 8 columns, providing insights into various demographic and financial metrics. It includes information on individuals, such as gender, age, and household income, as well as mortality rates and percentile rankings. The age of individuals ranges from 40 to 76 years, with a mean age of approximately 55. The dataset spans years from 2001 to 2014, capturing temporal trends. Key metrics include mortality rates, which vary significantly, and household income, which shows a wide range from just over 16 to more than 14 million. This dataset is valuable for analyzing health and economic factors across different demographics.",
+      "description_sha256": "8b4d6b8ab75722a11b121a077ecffa90f2e488d06c2a4a331735be0861161389",
+      "judgments": [
+        {
+          "target_id": "life_national_mortality:1",
+          "label": "partial",
+          "rationale": "Demographic and mortality context is present, but aggregate cell reporting grain is not established."
+        },
+        {
+          "target_id": "life_national_mortality:2",
+          "label": "partial",
+          "rationale": "Some grouping variables are listed, but their joint cell grouping is not explained."
+        },
+        {
+          "target_id": "life_national_mortality:3",
+          "label": "omitted",
+          "rationale": "Beginning-of-year population denominator is absent."
+        },
+        {
+          "target_id": "life_national_mortality:4",
+          "label": "omitted",
+          "rationale": "Neither income-lag age regime is explained; generic time intervals does not earn credit."
+        }
+      ]
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "repeat": 2,
+      "condition": "paper",
+      "description": "This dataset contains 85,400 rows and 8 columns, focusing on the relationship between income and life expectancy in the United States from 2001 to 2014. It includes demographic information such as gender, age at death, and household income, alongside mortality rates and income percentiles. The columns represent various semantic types: 'gnd' identifies individuals, 'pctile' indicates income ranking, 'age_at_d' measures age, 'yod' provides the year of death, 'lag' measures time intervals, 'mortrate' reflects healthcare-related mortality rates, 'count' represents numerical values, and 'hh_inc' denotes household income. This dataset is valuable for analyzing health disparities related to income.",
+      "description_sha256": "7c820b9923ecdaf2de2b6ef29e7ac07f141bb19c08609e4794c16cb48ede3205",
+      "judgments": [
+        {
+          "target_id": "life_national_mortality:1",
+          "label": "partial",
+          "rationale": "Demographic and mortality context is present, but aggregate cell reporting grain is not established."
+        },
+        {
+          "target_id": "life_national_mortality:2",
+          "label": "partial",
+          "rationale": "Some grouping variables are listed, but their joint cell grouping is not explained."
+        },
+        {
+          "target_id": "life_national_mortality:3",
+          "label": "omitted",
+          "rationale": "Beginning-of-year population denominator is absent."
+        },
+        {
+          "target_id": "life_national_mortality:4",
+          "label": "omitted",
+          "rationale": "Neither income-lag age regime is explained; generic time intervals does not earn credit."
+        }
+      ]
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "repeat": 2,
+      "condition": "csv",
+      "description": "This dataset contains demographic and spatial information across various counties and cities in the United States, with a total of 1,559 rows and 49 columns. It includes key variables such as county names, populations from the year 2000, and life expectancy metrics for both females and males across four quarters. The dataset captures population data at multiple resolutions, including city, county, and state levels. Additionally, it features aggregated life expectancy data, adjusted for race, providing insights into demographic health trends. This comprehensive dataset is valuable for researchers and policymakers interested in demographic analysis and public health.",
+      "description_sha256": "29aa9900f46a2d507e662b7e08f8d86b326c6c67d9a0b9960011f8fb84cc7e10",
+      "judgments": [
+        {
+          "target_id": "life_county_expectancy:1",
+          "label": "incorrect",
+          "rationale": "Explicit mixed cities/counties or city/county/state reporting conflicts with county rows."
+        },
+        {
+          "target_id": "life_county_expectancy:2",
+          "label": "incorrect",
+          "rationale": "Calls income quartiles quarters."
+        },
+        {
+          "target_id": "life_county_expectancy:3",
+          "label": "partial",
+          "rationale": "Race-adjusted estimates are mentioned, but unadjusted estimates are not identified."
+        },
+        {
+          "target_id": "life_county_expectancy:4",
+          "label": "omitted",
+          "rationale": "Standard deviations is wrong where stated; other descriptions omit the uncertainty interpretation."
+        }
+      ]
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "repeat": 2,
+      "condition": "paper",
+      "description": "This dataset contains detailed demographic and life expectancy information across various counties and cities in the United States, with a total of 1559 rows and 49 columns. It includes data on county populations from the year 2000, life expectancy metrics for both males and females across different quarters, and various statistical measures. The dataset features spatial data at the city, county, and state levels, allowing for comprehensive geographic analysis. Additionally, it provides insights into life expectancy trends adjusted for race and gender, making it a valuable resource for understanding health disparities and demographic changes over time.",
+      "description_sha256": "5b2b6c2c3a71f6eb5d0f92deee4703ac9eaea053c5990e37aedbbc03db79671e",
+      "judgments": [
+        {
+          "target_id": "life_county_expectancy:1",
+          "label": "incorrect",
+          "rationale": "Explicit mixed cities/counties or city/county/state reporting conflicts with county rows."
+        },
+        {
+          "target_id": "life_county_expectancy:2",
+          "label": "incorrect",
+          "rationale": "Calls income quartiles quarters."
+        },
+        {
+          "target_id": "life_county_expectancy:3",
+          "label": "partial",
+          "rationale": "Race-adjusted estimates are mentioned, but unadjusted estimates are not identified."
+        },
+        {
+          "target_id": "life_county_expectancy:4",
+          "label": "omitted",
+          "rationale": "Standard deviations is wrong where stated; other descriptions omit the uncertainty interpretation."
+        }
+      ]
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "repeat": 2,
+      "condition": "csv",
+      "description": "This dataset contains 100 rows and 69 columns, focusing on various demographic and educational metrics across different racial and ethnic groups. Key variables include counts of individuals from different backgrounds, such as American Indian, Asian, Black, Hispanic, and White populations, along with their respective densities. The dataset also measures educational attainment, hours worked, incarceration rates, and marital status, providing insights into socio-economic conditions. Each column serves a specific function, such as measurement or aggregation, allowing for comprehensive analysis of demographic trends and disparities. Overall, this dataset is a valuable resource for understanding the dynamics of diverse communities.",
+      "description_sha256": "293b56c27564176ad6bf568f92d39ec438f8388af8ee1a1ac5810c783c148421",
+      "judgments": [
+        {
+          "target_id": "race_national_statistics:1",
+          "label": "omitted",
+          "rationale": "Parent percentiles mentioned only in paper repeats 2/3; no description establishes one row per parent-income percentile."
+        },
+        {
+          "target_id": "race_national_statistics:2",
+          "label": "omitted",
+          "rationale": "1978\u20131983 birth cohorts are absent."
+        },
+        {
+          "target_id": "race_national_statistics:3",
+          "label": "partial",
+          "rationale": "Race is present throughout; gender is explicit only in paper repeat 3."
+        },
+        {
+          "target_id": "race_national_statistics:4",
+          "label": "omitted",
+          "rationale": "Adult child household income rank is not explained; wage/spousal rankings and demographic densities do not satisfy this target."
+        }
+      ]
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "repeat": 2,
+      "condition": "paper",
+      "description": "This dataset contains demographic and socioeconomic information, with 100 rows and 69 columns. It includes variables such as parental income percentiles, counts of various racial groups, and educational attainment metrics for children. Key measurements include counts of American Indian, Asian, Black, Hispanic, and White populations, as well as their respective densities. The dataset also features various indicators related to family structure, incarceration rates, and educational outcomes, providing a comprehensive view of racial and economic opportunities. Each column serves specific functions, such as measurement, ranking, and aggregation, contributing to a nuanced understanding of intergenerational economic mobility.",
+      "description_sha256": "fb6eb76f2fffe56789ce49543214dbcfb9e75bf3c25c0c07796aeafc2827eb08",
+      "judgments": [
+        {
+          "target_id": "race_national_statistics:1",
+          "label": "partial",
+          "rationale": "Parent percentiles mentioned only in paper repeats 2/3; no description establishes one row per parent-income percentile."
+        },
+        {
+          "target_id": "race_national_statistics:2",
+          "label": "omitted",
+          "rationale": "1978\u20131983 birth cohorts are absent."
+        },
+        {
+          "target_id": "race_national_statistics:3",
+          "label": "partial",
+          "rationale": "Race is present throughout; gender is explicit only in paper repeat 3."
+        },
+        {
+          "target_id": "race_national_statistics:4",
+          "label": "omitted",
+          "rationale": "Adult child household income rank is not explained; wage/spousal rankings and demographic densities do not satisfy this target."
+        }
+      ]
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "repeat": 2,
+      "condition": "csv",
+      "description": "This dataset contains demographic information from various cities, focusing on population statistics from the year 2000. It includes total population figures as well as breakdowns by race, specifically Black, Hispanic, and White populations. The dataset features 741 rows and 21 columns, with key metrics such as the percentage of individuals in different demographic groups. Each city is represented by its name and a unique identifier. The data allows for analysis of demographic trends and disparities across different locations, providing valuable insights for researchers and policymakers interested in urban demographics and social equity.",
+      "description_sha256": "ed57c73c062b65c992427fb049189abab74c61cd0ab0ab2098f1392bb2df47b9",
+      "judgments": [
+        {
+          "target_id": "race_cz_income:1",
+          "label": "incorrect",
+          "rationale": "Calls commuting zones cities."
+        },
+        {
+          "target_id": "race_cz_income:2",
+          "label": "omitted",
+          "rationale": "Paper repeats 1/3 mention income percentiles but omit child household versus individual rank meanings; other versions do not explain these measures."
+        },
+        {
+          "target_id": "race_cz_income:3",
+          "label": "omitted",
+          "rationale": "CSV repeat 3 mentions 25th/75th percentiles without specifying parent income, leaving their interpretation ambiguous; others omit the conditioning."
+        },
+        {
+          "target_id": "race_cz_income:4",
+          "label": "supported",
+          "rationale": "Population totals and racial breakdowns from 2000 are explicitly described."
+        }
+      ]
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "repeat": 2,
+      "condition": "paper",
+      "description": "This dataset contains demographic and economic data across various cities, focusing on population statistics from the year 2000, including total population and racial demographics (Black, Hispanic, and White). It features 741 rows and 21 columns, with key metrics such as the population counts and various statistical measures related to income and opportunity by race and gender. The dataset includes unique identifiers for cities and provides insights into the socioeconomic landscape, making it valuable for analyzing racial disparities and economic mobility. Each column represents specific demographic metrics, facilitating detailed measurement and analysis of community characteristics.",
+      "description_sha256": "f541b62bd1a2b473fc45228157d6dd5989e77c0bfb2e53c16f184c72e261ddb5",
+      "judgments": [
+        {
+          "target_id": "race_cz_income:1",
+          "label": "incorrect",
+          "rationale": "Calls commuting zones cities."
+        },
+        {
+          "target_id": "race_cz_income:2",
+          "label": "omitted",
+          "rationale": "Paper repeats 1/3 mention income percentiles but omit child household versus individual rank meanings; other versions do not explain these measures."
+        },
+        {
+          "target_id": "race_cz_income:3",
+          "label": "omitted",
+          "rationale": "CSV repeat 3 mentions 25th/75th percentiles without specifying parent income, leaving their interpretation ambiguous; others omit the conditioning."
+        },
+        {
+          "target_id": "race_cz_income:4",
+          "label": "supported",
+          "rationale": "Population totals and racial breakdowns from 2000 are explicitly described."
+        }
+      ]
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "repeat": 2,
+      "condition": "csv",
+      "description": "This dataset contains information on various educational institutions across the United States, with 2,202 entries and 15 columns. Each entry includes a unique identifier (super_opeid), the name of the institution, and its location (czname and state). Key metrics such as parental median income (par_median) and median income for students (k_median) are included, providing insights into financial contexts. The dataset also features statistical measures like quartiles (par_q1, par_top1pc) and conditional metrics (kq5_cond_parq1, ktop1pc_cond_parq1). Overall, this dataset serves as a valuable resource for analyzing educational and economic trends across different states and institutions.",
+      "description_sha256": "2b880d5ebd72bb5b76b20c3aa419677ce17e1e8d746593ed6d98c7929ef3c378",
+      "judgments": [
+        {
+          "target_id": "college_access_mobility:1",
+          "label": "supported",
+          "rationale": "Institution/college entries are explicit."
+        },
+        {
+          "target_id": "college_access_mobility:2",
+          "label": "incorrect",
+          "rationale": "CSV repeat 2 calls par_q1 quartiles; remaining descriptions omit bottom parent quintile."
+        },
+        {
+          "target_id": "college_access_mobility:3",
+          "label": "omitted",
+          "rationale": "Joint mobility among all students versus conditional success within the bottom parent quintile is absent, even where conditional column names appear."
+        },
+        {
+          "target_id": "college_access_mobility:4",
+          "label": "partial",
+          "rationale": "Median parent income is present, but the per-household five-year average versus across-student median distinction is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "repeat": 2,
+      "condition": "paper",
+      "description": "This dataset contains information on various colleges across the United States, including their names, locations, and financial metrics. It features 2,202 rows and 15 columns, with key identifiers such as super_opeid and names of institutions. The dataset includes median parental incomes and median incomes for students, providing insights into economic mobility. Additionally, it captures spatial data at both city and state levels, enhancing the geographical context of the information. The dataset is valuable for analyzing income segregation and intergenerational mobility trends among different colleges, making it a crucial resource for researchers and policymakers.",
+      "description_sha256": "7b3395c72e81c953f599fa5f37a97a7afca4c1e496ca4c619c5413e1dd50bcb6",
+      "judgments": [
+        {
+          "target_id": "college_access_mobility:1",
+          "label": "supported",
+          "rationale": "Institution/college entries are explicit."
+        },
+        {
+          "target_id": "college_access_mobility:2",
+          "label": "omitted",
+          "rationale": "CSV repeat 2 calls par_q1 quartiles; remaining descriptions omit bottom parent quintile."
+        },
+        {
+          "target_id": "college_access_mobility:3",
+          "label": "omitted",
+          "rationale": "Joint mobility among all students versus conditional success within the bottom parent quintile is absent, even where conditional column names appear."
+        },
+        {
+          "target_id": "college_access_mobility:4",
+          "label": "partial",
+          "rationale": "Median parent income is present, but the per-household five-year average versus across-student median distinction is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "repeat": 2,
+      "condition": "csv",
+      "description": "This dataset contains information on various educational institutions across the United States, including identifiers, names, locations, and enrollment statistics. It features 2,463 rows and 49 columns, capturing key metrics such as average faculty salaries, graduation rates, and sticker prices for the years 2000 and 2013. The dataset includes spatial data at multiple resolutions, such as state, county, and city levels, allowing for detailed geographic analysis. Additionally, it provides insights into demographic shares and program percentages, making it a valuable resource for understanding trends in higher education across different regions and institution types.",
+      "description_sha256": "39e72e45b5ada2ad8b695343843f3afe59f26456ba6b667f77429055c49e3cb4",
+      "judgments": [
+        {
+          "target_id": "college_characteristics:1",
+          "label": "supported",
+          "rationale": "Institution reporting unit is explicit; grouped OPEIDs need not be separately named to earn unit credit."
+        },
+        {
+          "target_id": "college_characteristics:2",
+          "label": "omitted",
+          "rationale": "No version defines field-specific total versus per-student instructional expenditure units."
+        },
+        {
+          "target_id": "college_characteristics:3",
+          "label": "omitted",
+          "rationale": "Generic demographic composition does not identify the combined Asian or Pacific Islander share."
+        },
+        {
+          "target_id": "college_characteristics:4",
+          "label": "partial",
+          "rationale": "Graduation rates are partial without 150% of normal time; CSV repeat 1 does not mention graduation."
+        }
+      ]
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "repeat": 2,
+      "condition": "paper",
+      "description": "This dataset contains information on various educational institutions across the United States, including details such as their names, locations, enrollment figures, and financial metrics. It features 2,463 rows and 49 columns, capturing data from different years, including instructional expenditures, graduation rates, and average faculty salaries. Key identifiers like super OPEID and FIPS codes facilitate geographic aggregation. The dataset also includes demographic information, such as racial and ethnic composition, and categorizes institutions by type, tier, and public or private status. This comprehensive profile aids in analyzing trends in higher education and institutional performance over time.",
+      "description_sha256": "ee1e28b1e7ee6d7227be4448a16cd652157b068113b50419aebde1043d2654a7",
+      "judgments": [
+        {
+          "target_id": "college_characteristics:1",
+          "label": "supported",
+          "rationale": "Institution reporting unit is explicit; grouped OPEIDs need not be separately named to earn unit credit."
+        },
+        {
+          "target_id": "college_characteristics:2",
+          "label": "omitted",
+          "rationale": "No version defines field-specific total versus per-student instructional expenditure units."
+        },
+        {
+          "target_id": "college_characteristics:3",
+          "label": "omitted",
+          "rationale": "Generic demographic composition does not identify the combined Asian or Pacific Islander share."
+        },
+        {
+          "target_id": "college_characteristics:4",
+          "label": "partial",
+          "rationale": "Graduation rates are partial without 150% of normal time; CSV repeat 1 does not mention graduation."
+        }
+      ]
+    },
+    {
+      "dataset_id": "inventors_college",
+      "repeat": 3,
+      "condition": "csv",
+      "description": "This dataset contains information from 423 educational institutions, including their unique identifiers and names. It features various measurements related to patent activity, such as counts of patents and citations across five different periods. The dataset also includes metrics on inventors associated with these patents, providing insights into innovation trends within these institutions. Key columns include total patents and total citations, which serve as important indicators of research output and impact. The data is structured to facilitate analysis of patent trends and inventor contributions in the academic sector, making it a valuable resource for researchers and policymakers.",
+      "description_sha256": "df0e3e4655f5975f6ea0a67eb9d0c7ee06be085d009edafc12b47120844626e6",
+      "judgments": [
+        {
+          "target_id": "inventors_college:1",
+          "label": "supported",
+          "rationale": "College/institution entries are explicit."
+        },
+        {
+          "target_id": "inventors_college:2",
+          "label": "incorrect",
+          "rationale": "Claims patent/application counts across multiple periods; the source defines inventor shares and granted patent/citation totals, not these invented time-series counts."
+        },
+        {
+          "target_id": "inventors_college:3",
+          "label": "omitted",
+          "rationale": "Parent income quintiles are absent."
+        },
+        {
+          "target_id": "inventors_college:4",
+          "label": "omitted",
+          "rationale": "Assignment by longest attendance at ages 19\u201322 is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "inventors_college",
+      "repeat": 3,
+      "condition": "paper",
+      "description": "This dataset contains information on patent activity across various educational institutions, featuring 423 rows and 17 columns. Each entry includes a unique identifier for the institution, the institution's name, and several counts related to patent applications and inventors over multiple periods. Key metrics include total patents and citations, providing insights into innovation trends within these organizations. The dataset also captures the fraction of inventors associated with each institution, highlighting their contributions to patenting. The columns are primarily numeric, serving measurement and aggregation purposes, and represent a valuable resource for analyzing the relationship between education and innovation.",
+      "description_sha256": "97280a5f81d3dbba895c1f9321a7495a5d55e28232b851d24cf6c6b27df1f162",
+      "judgments": [
+        {
+          "target_id": "inventors_college:1",
+          "label": "supported",
+          "rationale": "College/institution entries are explicit."
+        },
+        {
+          "target_id": "inventors_college:2",
+          "label": "incorrect",
+          "rationale": "Claims patent/application counts across multiple periods; the source defines inventor shares and granted patent/citation totals, not these invented time-series counts."
+        },
+        {
+          "target_id": "inventors_college:3",
+          "label": "omitted",
+          "rationale": "Parent income quintiles are absent."
+        },
+        {
+          "target_id": "inventors_college:4",
+          "label": "omitted",
+          "rationale": "Assignment by longest attendance at ages 19\u201322 is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "repeat": 3,
+      "condition": "csv",
+      "description": "This dataset contains 741 rows and 140 columns, focusing on various metrics related to cities across the United States. Key columns include city identifiers, state names, and state abbreviations, along with measurements such as kid counts and inventor statistics. The dataset features a diverse range of unique values, particularly in the city names and state identifiers. It also includes several categories related to inventor metrics, which are measured as floating-point values. The data is structured to provide insights into demographic and inventor-related trends across different locations, making it a valuable resource for analysis in urban studies and innovation research.",
+      "description_sha256": "bcc1692d8dc9dc9ad237688d5977c11bcda537fd2cfdeeb22f8a5f6570724a75",
+      "judgments": [
+        {
+          "target_id": "inventors_childhood_cz:1",
+          "label": "incorrect",
+          "rationale": "Calls commuting zones cities."
+        },
+        {
+          "target_id": "inventors_childhood_cz:2",
+          "label": "omitted",
+          "rationale": "Generic inventor statistics do not define the share of children becoming inventors; paper condition explicitly calls these inventor counts."
+        },
+        {
+          "target_id": "inventors_childhood_cz:3",
+          "label": "omitted",
+          "rationale": "Parent income quintiles are absent."
+        },
+        {
+          "target_id": "inventors_childhood_cz:4",
+          "label": "omitted",
+          "rationale": "Top five cities is false; top five citation metrics does not resolve top 5 percent of inventors ranked by citations. No ranking wording in CSV repeat 3."
+        }
+      ]
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "repeat": 3,
+      "condition": "paper",
+      "description": "This dataset contains information on inventors and their associated metrics across various cities and states in the United States. It includes 741 rows and 140 columns, capturing details such as city and state names, inventor counts, and various categories related to inventor metrics. Key columns include the number of children (kid_count), inventor metrics across different categories, and top five cities for inventor activity. The dataset also features semantic profiles for each column, indicating their data types and usage contexts, such as measurement for numerical values and spatial data for location-related fields.",
+      "description_sha256": "b748afb2c5aa2411497ef3573cdf051c09abe3225b2d677b6f7c011cf63ce1ea",
+      "judgments": [
+        {
+          "target_id": "inventors_childhood_cz:1",
+          "label": "incorrect",
+          "rationale": "Calls commuting zones cities."
+        },
+        {
+          "target_id": "inventors_childhood_cz:2",
+          "label": "incorrect",
+          "rationale": "Generic inventor statistics do not define the share of children becoming inventors; paper condition explicitly calls these inventor counts."
+        },
+        {
+          "target_id": "inventors_childhood_cz:3",
+          "label": "omitted",
+          "rationale": "Parent income quintiles are absent."
+        },
+        {
+          "target_id": "inventors_childhood_cz:4",
+          "label": "incorrect",
+          "rationale": "Top five cities is false; top five citation metrics does not resolve top 5 percent of inventors ranked by citations. No ranking wording in CSV repeat 3."
+        }
+      ]
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "repeat": 3,
+      "condition": "csv",
+      "description": "This dataset contains 3,221 rows and 35 columns, providing a comprehensive overview of various socio-economic and demographic factors across different locations in the United States. Key variables include median household income, poverty rates, racial demographics, and educational attainment, measured across multiple years. The dataset features spatial data at the state, county, and city levels, allowing for detailed geographic analysis. Additionally, it includes financial metrics such as household income and rent prices, as well as transportation metrics like commuting times. This rich dataset is valuable for researchers and policymakers interested in understanding regional disparities and trends over time.",
+      "description_sha256": "a9ee9671bea27c4d655de435aa7c2a6e1593d882b759094de66f2352f19a67c2",
+      "judgments": [
+        {
+          "target_id": "atlas_county_covariates:1",
+          "label": "incorrect",
+          "rationale": "Identifiers alone do not specify county reporting grain; mixed city/county/state levels contradict it."
+        },
+        {
+          "target_id": "atlas_county_covariates:2",
+          "label": "supported",
+          "rationale": "Full support requires mean/median household income plus poverty; unspecified household income receives partial credit."
+        },
+        {
+          "target_id": "atlas_county_covariates:3",
+          "label": "omitted",
+          "rationale": "Overall 1990\u20132016 range is partial, not variable-specific dates; generic multiple years is omitted."
+        },
+        {
+          "target_id": "atlas_county_covariates:4",
+          "label": "omitted",
+          "rationale": "Population-weighted tract aggregation and exceptions are absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "atlas_county_covariates",
+      "repeat": 3,
+      "condition": "paper",
+      "description": "This dataset contains comprehensive demographic, economic, and educational metrics across various locations in the United States, including state, county, and city-level data. It features 3,221 rows and 35 columns, capturing key indicators such as median household income, poverty rates, racial demographics, and educational attainment over multiple years. The dataset also includes information on commuting times, job growth, and population density, providing valuable insights into community characteristics. Each column represents specific metrics, such as financial measures, demographic statistics, and transportation data, making it a rich resource for analyzing social mobility and economic conditions across different regions.",
+      "description_sha256": "c3b3bca9734509bd8f9556f287072a33de4cbb4129d58844c9cdb945c71a0c08",
+      "judgments": [
+        {
+          "target_id": "atlas_county_covariates:1",
+          "label": "incorrect",
+          "rationale": "Identifiers alone do not specify county reporting grain; mixed city/county/state levels contradict it."
+        },
+        {
+          "target_id": "atlas_county_covariates:2",
+          "label": "supported",
+          "rationale": "Full support requires mean/median household income plus poverty; unspecified household income receives partial credit."
+        },
+        {
+          "target_id": "atlas_county_covariates:3",
+          "label": "omitted",
+          "rationale": "Overall 1990\u20132016 range is partial, not variable-specific dates; generic multiple years is omitted."
+        },
+        {
+          "target_id": "atlas_county_covariates:4",
+          "label": "omitted",
+          "rationale": "Population-weighted tract aggregation and exceptions are absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "repeat": 3,
+      "condition": "csv",
+      "description": "This dataset contains 3,219 rows and 64 columns, focusing on various demographic and criminal justice metrics across different states and counties in the U.S. It includes data on the population and incarceration rates for different racial and ethnic groups, such as Black, Hispanic, and White individuals. Key variables include state and county identifiers, city names, and various statistical measures related to incarceration rates and population counts. The dataset also features missing values in several columns, particularly for demographic metrics. Overall, it serves as a valuable resource for analyzing trends in criminal justice and demographics at local levels.",
+      "description_sha256": "a433bfd9329f469c67d7453c90e311de04d5cd0cbf2249bcbc9f095037632907",
+      "judgments": [
+        {
+          "target_id": "atlas_county_outcomes:1",
+          "label": "partial",
+          "rationale": "State/county context gives some grain information but does not establish one row per county; city metadata is also misleading."
+        },
+        {
+          "target_id": "atlas_county_outcomes:2",
+          "label": "omitted",
+          "rationale": "Child household income rank predicted at parent national percentile 25 is absent."
+        },
+        {
+          "target_id": "atlas_county_outcomes:3",
+          "label": "partial",
+          "rationale": "CSV gives race only; paper explicitly adds pooled and gender-specific data."
+        },
+        {
+          "target_id": "atlas_county_outcomes:4",
+          "label": "partial",
+          "rationale": "Incarceration is present but April 1, 2010 is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "repeat": 3,
+      "condition": "paper",
+      "description": "This dataset contains 3,219 rows and 64 columns, providing detailed demographic and incarceration statistics across various states and counties in the United States. It includes key variables such as state and county identifiers, city names, and various measures related to racial and ethnic groups, including their incarceration rates and population counts. The dataset captures both pooled and gender-specific data, allowing for nuanced analysis of trends among different demographics. Additionally, it features statistical measures and standard errors, enhancing the reliability of the data for research purposes. Overall, this dataset serves as a valuable resource for understanding social mobility and incarceration patterns.",
+      "description_sha256": "1388ec4d48638ba495d4b7d20e543e2b044fb86f9ffb28e297369c59bf7aad9e",
+      "judgments": [
+        {
+          "target_id": "atlas_county_outcomes:1",
+          "label": "partial",
+          "rationale": "State/county context gives some grain information but does not establish one row per county; city metadata is also misleading."
+        },
+        {
+          "target_id": "atlas_county_outcomes:2",
+          "label": "omitted",
+          "rationale": "Child household income rank predicted at parent national percentile 25 is absent."
+        },
+        {
+          "target_id": "atlas_county_outcomes:3",
+          "label": "supported",
+          "rationale": "CSV gives race only; paper explicitly adds pooled and gender-specific data."
+        },
+        {
+          "target_id": "atlas_county_outcomes:4",
+          "label": "partial",
+          "rationale": "Incarceration is present but April 1, 2010 is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "repeat": 3,
+      "condition": "csv",
+      "description": "This dataset contains 85,400 rows and 8 columns, providing insights into various demographic and financial metrics. It includes information on individuals, such as gender, age, and household income, as well as mortality rates and percentile rankings. The age of individuals ranges from 40 to 76 years, with a mean age of approximately 55. The dataset spans years from 2001 to 2014, capturing temporal trends. Key metrics include a mean household income of about $97,996 and a mortality rate with a mean of 0.0061. The columns are designed to facilitate measurement and aggregation, making this dataset valuable for healthcare and financial analysis.",
+      "description_sha256": "8561f7a130de50394a7d76681e4fba884c87497c3b4b01dc10146e34d8041f3f",
+      "judgments": [
+        {
+          "target_id": "life_national_mortality:1",
+          "label": "partial",
+          "rationale": "Demographic and mortality context is present, but aggregate cell reporting grain is not established."
+        },
+        {
+          "target_id": "life_national_mortality:2",
+          "label": "partial",
+          "rationale": "Some grouping variables are listed, but their joint cell grouping is not explained."
+        },
+        {
+          "target_id": "life_national_mortality:3",
+          "label": "omitted",
+          "rationale": "Beginning-of-year population denominator is absent."
+        },
+        {
+          "target_id": "life_national_mortality:4",
+          "label": "omitted",
+          "rationale": "Neither income-lag age regime is explained; generic time intervals does not earn credit."
+        }
+      ]
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "repeat": 3,
+      "condition": "paper",
+      "description": "This dataset contains 85,400 rows and 8 columns, focusing on the relationship between income and life expectancy in the United States from 2001 to 2014. It includes demographic information such as gender, age at death, and household income, alongside mortality rates. The columns represent various semantic types: 'gnd' identifies individuals, 'pctile' indicates income ranking, 'age_at_d' measures age, 'yod' provides the year of death, 'lag' measures time intervals, 'mortrate' reflects healthcare-related mortality rates, 'count' represents numerical values for aggregation, and 'hh_inc' denotes household income. This dataset is valuable for analyzing how income influences life expectancy across different demographics.",
+      "description_sha256": "78b4c1297a2a33431b4aca4f32b1dd61212a43ceb2d5c844ee1451b98bd9d2d3",
+      "judgments": [
+        {
+          "target_id": "life_national_mortality:1",
+          "label": "partial",
+          "rationale": "Demographic and mortality context is present, but aggregate cell reporting grain is not established."
+        },
+        {
+          "target_id": "life_national_mortality:2",
+          "label": "partial",
+          "rationale": "Some grouping variables are listed, but their joint cell grouping is not explained."
+        },
+        {
+          "target_id": "life_national_mortality:3",
+          "label": "omitted",
+          "rationale": "Beginning-of-year population denominator is absent."
+        },
+        {
+          "target_id": "life_national_mortality:4",
+          "label": "omitted",
+          "rationale": "Neither income-lag age regime is explained; generic time intervals does not earn credit."
+        }
+      ]
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "repeat": 3,
+      "condition": "csv",
+      "description": "This dataset contains demographic and spatial information across various counties and cities in the United States, with a total of 1,559 rows and 49 columns. It includes population data from the year 2000, represented at both city and county levels, alongside life expectancy metrics for both females and males across four quarters. The dataset features unique identifiers for states and counties, as well as aggregated life expectancy values adjusted for race. Each column is designed to provide insights into demographic trends and health outcomes, making it a valuable resource for researchers and policymakers interested in public health and demographic studies.",
+      "description_sha256": "540227234daf4b3ac804b8969b46cfbc4a063045e9efd227192e70fc58b6eda2",
+      "judgments": [
+        {
+          "target_id": "life_county_expectancy:1",
+          "label": "incorrect",
+          "rationale": "Explicit mixed cities/counties or city/county/state reporting conflicts with county rows."
+        },
+        {
+          "target_id": "life_county_expectancy:2",
+          "label": "incorrect",
+          "rationale": "Calls income quartiles quarters."
+        },
+        {
+          "target_id": "life_county_expectancy:3",
+          "label": "partial",
+          "rationale": "Race-adjusted estimates are mentioned, but unadjusted estimates are not identified."
+        },
+        {
+          "target_id": "life_county_expectancy:4",
+          "label": "omitted",
+          "rationale": "Standard deviations is wrong where stated; other descriptions omit the uncertainty interpretation."
+        }
+      ]
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "repeat": 3,
+      "condition": "paper",
+      "description": "This dataset contains comprehensive demographic and life expectancy data across various U.S. locations, including cities, counties, and states. It features 1,559 rows and 49 columns, detailing population figures from the year 2000 and life expectancy metrics for both males and females across four quarters. Key variables include county names, commuting zone populations, and life expectancy measures adjusted for race. The dataset also includes statistical measures such as means and standard deviations for life expectancy and population counts, providing valuable insights into the relationship between income and longevity across different geographic areas.",
+      "description_sha256": "e7ead3c604ae148605f32662c2ae1d1b0654243e4f04bb946f2da1bbec3f981d",
+      "judgments": [
+        {
+          "target_id": "life_county_expectancy:1",
+          "label": "incorrect",
+          "rationale": "Explicit mixed cities/counties or city/county/state reporting conflicts with county rows."
+        },
+        {
+          "target_id": "life_county_expectancy:2",
+          "label": "incorrect",
+          "rationale": "Calls income quartiles quarters."
+        },
+        {
+          "target_id": "life_county_expectancy:3",
+          "label": "partial",
+          "rationale": "Race-adjusted estimates are mentioned, but unadjusted estimates are not identified."
+        },
+        {
+          "target_id": "life_county_expectancy:4",
+          "label": "incorrect",
+          "rationale": "Standard deviations is wrong where stated; other descriptions omit the uncertainty interpretation."
+        }
+      ]
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "repeat": 3,
+      "condition": "csv",
+      "description": "This dataset contains 100 rows and 69 columns, focusing on various demographic and educational metrics across different racial and ethnic groups. Key variables include counts of individuals from different backgrounds, such as American Indian, Asian, Black, Hispanic, and White populations, along with their respective densities. The dataset also measures educational attainment, hours worked, and incarceration rates, providing insights into socio-economic conditions. Each column serves a specific function, such as measurement or aggregation, allowing for comprehensive analysis of demographic trends and disparities. Overall, this dataset is a valuable resource for understanding the dynamics of diverse communities.",
+      "description_sha256": "dcc32670e2e730a275d2c806fcd42d42fd0edbbf195b618c166b4804a007f617",
+      "judgments": [
+        {
+          "target_id": "race_national_statistics:1",
+          "label": "omitted",
+          "rationale": "Parent percentiles mentioned only in paper repeats 2/3; no description establishes one row per parent-income percentile."
+        },
+        {
+          "target_id": "race_national_statistics:2",
+          "label": "omitted",
+          "rationale": "1978\u20131983 birth cohorts are absent."
+        },
+        {
+          "target_id": "race_national_statistics:3",
+          "label": "partial",
+          "rationale": "Race is present throughout; gender is explicit only in paper repeat 3."
+        },
+        {
+          "target_id": "race_national_statistics:4",
+          "label": "omitted",
+          "rationale": "Adult child household income rank is not explained; wage/spousal rankings and demographic densities do not satisfy this target."
+        }
+      ]
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "repeat": 3,
+      "condition": "paper",
+      "description": "This dataset contains 100 rows and 69 columns, focusing on various demographic and socioeconomic metrics. It includes data on racial and ethnic populations, such as counts and densities for American Indian, Asian, Black, Hispanic, and White groups. Key metrics include parental income percentiles, educational attainment, and incarceration rates among children, segmented by race and gender. The dataset also features measurements related to family dynamics, such as marriage rates and spousal income rankings. Overall, it provides a comprehensive view of racial disparities and economic opportunities across different demographics in the United States.",
+      "description_sha256": "87061ddaa5648b15da9672ada49aa8942c1a6fc8eb2c53e74bd3fa485c5ca261",
+      "judgments": [
+        {
+          "target_id": "race_national_statistics:1",
+          "label": "partial",
+          "rationale": "Parent percentiles mentioned only in paper repeats 2/3; no description establishes one row per parent-income percentile."
+        },
+        {
+          "target_id": "race_national_statistics:2",
+          "label": "omitted",
+          "rationale": "1978\u20131983 birth cohorts are absent."
+        },
+        {
+          "target_id": "race_national_statistics:3",
+          "label": "supported",
+          "rationale": "Race is present throughout; gender is explicit only in paper repeat 3."
+        },
+        {
+          "target_id": "race_national_statistics:4",
+          "label": "omitted",
+          "rationale": "Adult child household income rank is not explained; wage/spousal rankings and demographic densities do not satisfy this target."
+        }
+      ]
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "repeat": 3,
+      "condition": "csv",
+      "description": "This dataset contains demographic information from various cities, including population statistics from the year 2000. It features 741 rows and 21 columns, with key variables such as total population, and breakdowns by race, including Black, Hispanic, and White populations. The dataset also includes various statistical measures related to these populations, such as the 25th and 75th percentiles for different demographic groups. Each city is represented by its name and a unique identifier. This rich dataset is valuable for analyzing demographic trends and disparities across different urban areas.",
+      "description_sha256": "328cdd9c8248a3ea2fd44bcda18a78b9253728bfb050c2e2bc2c335cd93abe5d",
+      "judgments": [
+        {
+          "target_id": "race_cz_income:1",
+          "label": "incorrect",
+          "rationale": "Calls commuting zones cities."
+        },
+        {
+          "target_id": "race_cz_income:2",
+          "label": "omitted",
+          "rationale": "Paper repeats 1/3 mention income percentiles but omit child household versus individual rank meanings; other versions do not explain these measures."
+        },
+        {
+          "target_id": "race_cz_income:3",
+          "label": "ambiguous",
+          "rationale": "CSV repeat 3 mentions 25th/75th percentiles without specifying parent income, leaving their interpretation ambiguous; others omit the conditioning."
+        },
+        {
+          "target_id": "race_cz_income:4",
+          "label": "supported",
+          "rationale": "Population totals and racial breakdowns from 2000 are explicitly described."
+        }
+      ]
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "repeat": 3,
+      "condition": "paper",
+      "description": "This dataset contains demographic and socioeconomic information across various cities, focusing on population statistics from the year 2000. It includes data on total population and racial demographics, specifically the populations of Black, Hispanic, and White residents. Additionally, it provides key metrics related to economic opportunity, such as income percentiles for different racial groups. The dataset comprises 741 rows and 21 columns, with unique identifiers for cities and detailed population breakdowns. Each column represents specific demographic metrics, allowing for comprehensive analysis of racial and economic disparities within urban areas.",
+      "description_sha256": "f8b649769e0595499a74ae4a14c346c3a774912345d5f981296abc86ae48b724",
+      "judgments": [
+        {
+          "target_id": "race_cz_income:1",
+          "label": "incorrect",
+          "rationale": "Calls commuting zones cities."
+        },
+        {
+          "target_id": "race_cz_income:2",
+          "label": "partial",
+          "rationale": "Paper repeats 1/3 mention income percentiles but omit child household versus individual rank meanings; other versions do not explain these measures."
+        },
+        {
+          "target_id": "race_cz_income:3",
+          "label": "omitted",
+          "rationale": "CSV repeat 3 mentions 25th/75th percentiles without specifying parent income, leaving their interpretation ambiguous; others omit the conditioning."
+        },
+        {
+          "target_id": "race_cz_income:4",
+          "label": "supported",
+          "rationale": "Population totals and racial breakdowns from 2000 are explicitly described."
+        }
+      ]
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "repeat": 3,
+      "condition": "csv",
+      "description": "This dataset contains information on various educational institutions across the United States, with 2,202 entries and 15 columns. Each entry includes a unique identifier (super_opeid), the name of the institution, its location (city and state), and several numerical metrics such as median parental income (par_median) and median student income (k_median). The dataset also features additional metrics related to income distribution and trends over time. The columns are designed to facilitate analysis, with identifiers for aggregation and measurements for various financial indicators, making it a valuable resource for understanding educational funding and socioeconomic factors.",
+      "description_sha256": "ccced47a8780753adcb8e8ece859770e9350d3e5b7ec14b8542d7a7687b75c17",
+      "judgments": [
+        {
+          "target_id": "college_access_mobility:1",
+          "label": "supported",
+          "rationale": "Institution/college entries are explicit."
+        },
+        {
+          "target_id": "college_access_mobility:2",
+          "label": "omitted",
+          "rationale": "CSV repeat 2 calls par_q1 quartiles; remaining descriptions omit bottom parent quintile."
+        },
+        {
+          "target_id": "college_access_mobility:3",
+          "label": "omitted",
+          "rationale": "Joint mobility among all students versus conditional success within the bottom parent quintile is absent, even where conditional column names appear."
+        },
+        {
+          "target_id": "college_access_mobility:4",
+          "label": "partial",
+          "rationale": "Median parent income is present, but the per-household five-year average versus across-student median distinction is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "repeat": 3,
+      "condition": "paper",
+      "description": "This dataset contains information on colleges across the United States, including their names, locations, and various financial metrics. It features 2,202 rows and 15 columns, with key identifiers such as super_opeid and names of institutions. The dataset includes median parental income and median student income, providing insights into economic mobility. Additionally, it captures spatial data at both city and state levels. The columns represent various numerical values and identifiers, facilitating aggregation and measurement of trends in college demographics and financial outcomes. This dataset is valuable for analyzing income segregation and intergenerational mobility in higher education.",
+      "description_sha256": "5071e39f30ac42815fd6e29378f46749db2d22e129d64b57b0519a405a689233",
+      "judgments": [
+        {
+          "target_id": "college_access_mobility:1",
+          "label": "supported",
+          "rationale": "Institution/college entries are explicit."
+        },
+        {
+          "target_id": "college_access_mobility:2",
+          "label": "omitted",
+          "rationale": "CSV repeat 2 calls par_q1 quartiles; remaining descriptions omit bottom parent quintile."
+        },
+        {
+          "target_id": "college_access_mobility:3",
+          "label": "omitted",
+          "rationale": "Joint mobility among all students versus conditional success within the bottom parent quintile is absent, even where conditional column names appear."
+        },
+        {
+          "target_id": "college_access_mobility:4",
+          "label": "partial",
+          "rationale": "Median parent income is present, but the per-household five-year average versus across-student median distinction is absent."
+        }
+      ]
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "repeat": 3,
+      "condition": "csv",
+      "description": "This dataset contains information on various educational institutions across the United States, including identifiers, names, locations, and enrollment statistics. It features 2,463 rows and 49 columns, capturing key metrics such as average faculty salaries, graduation rates, and sticker prices for the years 2000 and 2013. The dataset includes demographic data, such as racial and ethnic composition, as well as financial metrics like endowment per capita. Each column is semantically categorized, with identifiers for institutions, geographic locations, and various educational metrics, providing a comprehensive overview for analysis and comparison of educational outcomes across different regions and institution types.",
+      "description_sha256": "4d2e8491f9ff95326170073c53a810234e37894f04ab7026ed423b7b973541fb",
+      "judgments": [
+        {
+          "target_id": "college_characteristics:1",
+          "label": "supported",
+          "rationale": "Institution reporting unit is explicit; grouped OPEIDs need not be separately named to earn unit credit."
+        },
+        {
+          "target_id": "college_characteristics:2",
+          "label": "omitted",
+          "rationale": "No version defines field-specific total versus per-student instructional expenditure units."
+        },
+        {
+          "target_id": "college_characteristics:3",
+          "label": "omitted",
+          "rationale": "Generic demographic composition does not identify the combined Asian or Pacific Islander share."
+        },
+        {
+          "target_id": "college_characteristics:4",
+          "label": "partial",
+          "rationale": "Graduation rates are partial without 150% of normal time; CSV repeat 1 does not mention graduation."
+        }
+      ]
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "repeat": 3,
+      "condition": "paper",
+      "description": "This dataset contains information on various educational institutions across the United States, including identifiers, names, locations, and demographic data. It features 2,463 rows and 49 columns, capturing details such as enrollment figures, graduation rates, average faculty salaries, and financial metrics like sticker prices and net costs. The dataset also includes demographic breakdowns by race and major fields of study. Each column is semantically categorized, with identifiers for institutions, geographic locations, and financial metrics, providing a comprehensive view of the educational landscape and its impact on student outcomes over time.",
+      "description_sha256": "6484a7dfc0103220815037575a16cd46f6487bfdf0178a862b1fab617cc8d655",
+      "judgments": [
+        {
+          "target_id": "college_characteristics:1",
+          "label": "supported",
+          "rationale": "Institution reporting unit is explicit; grouped OPEIDs need not be separately named to earn unit credit."
+        },
+        {
+          "target_id": "college_characteristics:2",
+          "label": "omitted",
+          "rationale": "No version defines field-specific total versus per-student instructional expenditure units."
+        },
+        {
+          "target_id": "college_characteristics:3",
+          "label": "omitted",
+          "rationale": "Generic demographic composition does not identify the combined Asian or Pacific Islander share."
+        },
+        {
+          "target_id": "college_characteristics:4",
+          "label": "partial",
+          "rationale": "Graduation rates are partial without 150% of normal time; CSV repeat 1 does not mention graduation."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "dataset_id": "race_national_statistics",
+  "baseline_origin": "saved_original_AutoDDG_csv_baseline",
+  "baseline": "This dataset contains 100 rows and 69 columns, focusing on various demographic and educational metrics across different racial and ethnic groups. Key variables include counts of individuals from different backgrounds, such as American Indian, Asian, Black, Hispanic, and White populations, along with their respective densities and educational attainment levels. The dataset also measures factors like the percentage of children attending college, hours worked, and incarceration rates, providing a comprehensive view of socio-economic conditions. Each column serves a specific function, such as measurement or aggregation, making this dataset valuable for analyzing demographic trends and disparities.",
+  "baseline_sha256": "14a8a02c2255e90a538e70c0a5b9f6dec92e86a893984f3ec2a4e9c86b455f59",
+  "reviews_description_sha256": "14a8a02c2255e90a538e70c0a5b9f6dec92e86a893984f3ec2a4e9c86b455f59",
+  "csv_filename": "table_1.csv",
+  "baseline_generation_sha256": "4979389bd337499de55647cd87a93aab2480a910e12fafe123492204277f326f",
+  "upstream_review_sha256": "00cd18218badb5834464a31c4069730750f87d84a8d891f2f0cba5378e34e187",
+  "csv_sha256": "a223bdae32eb9c1649786ee97d3d6fcdf498e552b3ac131299c780873bc74760",
+  "documentation": {
+    "filename": "table_1.pdf",
+    "sha256": "1f41d3d46080a9d660ccf8c375450d55904636f99cb8200efe0f13881e011299",
+    "same_source_folder": true
+  },
+  "rows": 100,
+  "columns": 69,
+  "facts": [
+    {
+      "fact_id": "race_national_statistics:1",
+      "text": "Each row corresponds to one parent household-income percentile.",
+      "categories": [
+        "row_unit",
+        "conditioning"
+      ],
+      "essential": true,
+      "priority": 0,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is one row for each parent income percentile."
+        },
+        {
+          "page": 1,
+          "quote": "par_pctile Parent household income rank."
+        }
+      ]
+    },
+    {
+      "fact_id": "race_national_statistics:2",
+      "text": "The population comprises children born in 1978\u20131983, with smaller cells suppressed under the documented disclosure rules.",
+      "categories": [
+        "population",
+        "time"
+      ],
+      "essential": true,
+      "priority": 1,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "for children born in years 1978-83."
+        },
+        {
+          "page": 1,
+          "quote": "bins in which there are fewer than 10 children are suppressed."
+        }
+      ]
+    },
+    {
+      "fact_id": "race_national_statistics:3",
+      "text": "Columns separate racial groups and male, female or pooled estimates; some series are available only for Black and White children.",
+      "categories": [
+        "population"
+      ],
+      "essential": true,
+      "priority": 2,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "some series in this table are only shown for black and white children"
+        },
+        {
+          "page": 1,
+          "quote": "Race-specific statistics are reported by gender (male or female) or for all children (pooled)."
+        }
+      ]
+    },
+    {
+      "fact_id": "race_national_statistics:4",
+      "text": "kfr_* gives mean child household-income rank and kir_* mean child individual-income rank; other fields include college attendance, hours worked and incarceration.",
+      "categories": [
+        "measures",
+        "units"
+      ],
+      "essential": true,
+      "priority": 3,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "kfr_[race]_[gender] Mean child family (household) income rank by race and by gender."
+        },
+        {
+          "page": 3,
+          "quote": "kir_[race]_[gender] Mean child individual income rank by race and gender."
+        },
+        {
+          "page": 2,
+          "quote": "Percentage of children with college attendance by race and gender"
+        },
+        {
+          "page": 2,
+          "quote": "Mean number of weekly working hours over the past year by race and gender."
+        },
+        {
+          "page": 2,
+          "quote": "Percentage of children incarcerated by race and gender."
+        }
+      ]
+    }
+  ],
+  "sentence_reviews": [
+    {
+      "sentence": "This dataset contains 100 rows and 69 columns, focusing on various demographic and educational metrics across different racial and ethnic groups.",
+      "sentence_sha256": "0964287ae8abb103634bdbea7945bc1bc59e11358a6d20bbf0b0c54da93e9991",
+      "supporting_fact_ids": [
+        "race_national_statistics:1",
+        "race_national_statistics:2",
+        "race_national_statistics:3",
+        "race_national_statistics:4"
+      ],
+      "complete_fact_ids": [],
+      "review_note": "Assistant reviewed this whole sentence as broad source-consistent scope/schema. Dimensions checked against CSV; no automatic approval from a supported subclaim."
+    }
+  ],
+  "coverage_review": [
+    {
+      "check_id": "race_national_statistics:1",
+      "fact_id": "race_national_statistics:1",
+      "target": "one row per parent income percentile",
+      "label": "omitted",
+      "reason": "No row-unit percentile definition.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "race_national_statistics:2",
+      "fact_id": "race_national_statistics:2",
+      "target": "1978-1983 birth cohorts",
+      "label": "omitted",
+      "reason": "No cohort years.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "race_national_statistics:3",
+      "fact_id": "race_national_statistics:3",
+      "target": "race and gender groupings",
+      "label": "partial",
+      "reason": "Race groups named; gender grouping not explained.",
+      "excerpt": "different racial and ethnic groups",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "race_national_statistics:4",
+      "fact_id": "race_national_statistics:4",
+      "target": "adult household income ranks rather than demographic densities",
+      "label": "omitted",
+      "reason": "Demographic densities/educational metrics do not explain adult household income ranks.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    }
+  ],
+  "limitation": "Known development facts and reviews reused from manual_v1; this is a workflow test, not a new accuracy benchmark."
+}

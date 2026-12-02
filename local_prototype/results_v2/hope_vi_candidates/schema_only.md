@@ -1,0 +1,1 @@
+This dataset contains 1,333 rows and 11 columns. Columns include tract_code_2010, tract_code_2020, lat, lon, city, state, msa_name, opportunity_gap, upward_mobility, poverty_rate_2020, median_household_income_2020.

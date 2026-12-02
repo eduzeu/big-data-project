@@ -1,0 +1,400 @@
+{
+  "dataset_id": "table_7",
+  "baseline_origin": "local_excerpt_fixture_not_AutoDDG",
+  "baseline": "This dataset contains 15 rows and 27 columns.\n\nThis table reports intergenerational transition matrices and marginal distributions of child and parent educational attainment by race and gender.\n\nThe sample consists of children in the analysis sample whose own and parental educational attainment is observed in the Census 2000 long form or the 2005-2015 American Community Surveys.\n\nWe require the survey age for both children and parents to be at least 25.\n\nkid_edu[k]: The fraction of children whose educational attainment is k (see categories above).\n\npar_edu[p]: The fraction of children whose parental educational attainment is p (see categories above).\n\nkid_edu[k]_cond_par_edu[p]: The fraction of children with parental educational attainment p whose own educational attainment is k (see categories above).",
+  "baseline_sha256": "04125e52c4ba79eebdff39ceb1f95babb3f4ab662a963d3c8fe87ab2a9396110",
+  "reviews_description_sha256": null,
+  "csv_filename": "table_7.csv",
+  "csv_sha256": "a913dfe11d7c4319019bebf7be774672d541e3b4a3f2bab11650ffcd5e6c4cc1",
+  "documentation": {
+    "filename": "Table7.pdf",
+    "sha256": "aa6132862a2b915505da0e74fdde2b4f66cf549d545f83491c78f6a4f09b0a75"
+  },
+  "rows": 15,
+  "columns": 27,
+  "facts": [
+    {
+      "fact_id": "table_7:E1",
+      "text": "This table reports intergenerational transition matrices and marginal distributions of child and parent educational attainment by race and gender.",
+      "categories": [
+        "conditioning"
+      ],
+      "essential": false,
+      "priority": 50,
+      "review_state": "needs_review",
+      "review_note": "",
+      "evidence": [
+        {
+          "page": 1,
+          "bbox": [
+            71.878,
+            161.764,
+            540.209,
+            241.033
+          ],
+          "quote": "This table reports intergenerational transition matrices and marginal distributions of child and parent educational attainment by race and gender."
+        }
+      ]
+    },
+    {
+      "fact_id": "table_7:E2",
+      "text": "The sample consists of children in the analysis sample whose own and parental educational attainment is observed in the Census 2000 long form or the 2005-2015 American Community Surveys.",
+      "categories": [
+        "time"
+      ],
+      "essential": false,
+      "priority": 50,
+      "review_state": "needs_review",
+      "review_note": "",
+      "evidence": [
+        {
+          "page": 1,
+          "bbox": [
+            71.878,
+            161.764,
+            540.209,
+            241.033
+          ],
+          "quote": "The sample consists of children in the analysis sample whose own and parental educational attainment is observed in the Census 2000 long form or the 2005-2015 American Community Surveys."
+        }
+      ]
+    },
+    {
+      "fact_id": "table_7:E3",
+      "text": "We require the survey age for both children and parents to be at least 25.",
+      "categories": [
+        "time"
+      ],
+      "essential": false,
+      "priority": 50,
+      "review_state": "needs_review",
+      "review_note": "",
+      "evidence": [
+        {
+          "page": 1,
+          "bbox": [
+            71.878,
+            161.764,
+            540.209,
+            241.033
+          ],
+          "quote": "We require the survey age for both children and parents to be at least 25."
+        }
+      ]
+    },
+    {
+      "fact_id": "table_7:E4",
+      "text": "We measure parent educational attainment prioritizing the mother\u2019s education.",
+      "categories": [
+        "conditioning"
+      ],
+      "essential": false,
+      "priority": 50,
+      "review_state": "needs_review",
+      "review_note": "",
+      "evidence": [
+        {
+          "page": 1,
+          "bbox": [
+            71.878,
+            161.764,
+            540.209,
+            241.033
+          ],
+          "quote": "We measure parent educational attainment prioritizing the mother\u2019s education."
+        }
+      ]
+    },
+    {
+      "fact_id": "table_7:E5",
+      "text": "kid_race: A string categorical variable describing the race of a given child, taking on the following values:",
+      "categories": [
+        "conditioning",
+        "measures"
+      ],
+      "essential": false,
+      "priority": 50,
+      "review_state": "needs_review",
+      "review_note": "",
+      "evidence": [
+        {
+          "page": 1,
+          "bbox": [
+            264.961,
+            411.6,
+            540.36,
+            513.84
+          ],
+          "quote": "A string categorical variable describing the race of a given child, taking on the following values:"
+        }
+      ]
+    },
+    {
+      "fact_id": "table_7:E6",
+      "text": "gender: A string categorical variable describing the gender of a given child, taking on the following values:",
+      "categories": [
+        "conditioning",
+        "measures"
+      ],
+      "essential": false,
+      "priority": 50,
+      "review_state": "needs_review",
+      "review_note": "",
+      "evidence": [
+        {
+          "page": 1,
+          "bbox": [
+            264.961,
+            513.84,
+            540.36,
+            587.159
+          ],
+          "quote": "A string categorical variable describing the gender of a given child, taking on the following values:"
+        }
+      ]
+    },
+    {
+      "fact_id": "table_7:E7",
+      "text": "kid_edu[k]: The fraction of children whose educational attainment is k (see categories above).",
+      "categories": [
+        "units",
+        "measures"
+      ],
+      "essential": false,
+      "priority": 50,
+      "review_state": "needs_review",
+      "review_note": "",
+      "evidence": [
+        {
+          "page": 1,
+          "bbox": [
+            264.961,
+            587.159,
+            540.36,
+            622.68
+          ],
+          "quote": "The fraction of children whose educational attainment is k (see categories above)."
+        }
+      ]
+    },
+    {
+      "fact_id": "table_7:E8",
+      "text": "par_edu[p]: The fraction of children whose parental educational attainment is p (see categories above).",
+      "categories": [
+        "units",
+        "measures"
+      ],
+      "essential": false,
+      "priority": 50,
+      "review_state": "needs_review",
+      "review_note": "",
+      "evidence": [
+        {
+          "page": 1,
+          "bbox": [
+            264.961,
+            622.68,
+            540.36,
+            664.559
+          ],
+          "quote": "The fraction of children whose parental educational attainment is p (see categories above)."
+        }
+      ]
+    },
+    {
+      "fact_id": "table_7:E9",
+      "text": "kid_edu[k]_cond_par_edu[p]: The fraction of children with parental educational attainment p whose own educational attainment is k (see categories above).",
+      "categories": [
+        "units",
+        "measures"
+      ],
+      "essential": false,
+      "priority": 50,
+      "review_state": "needs_review",
+      "review_note": "",
+      "evidence": [
+        {
+          "page": 1,
+          "bbox": [
+            264.961,
+            664.559,
+            540.36,
+            708.24
+          ],
+          "quote": "The fraction of children with parental educational attainment p whose own educational attainment is k (see categories above)."
+        }
+      ]
+    },
+    {
+      "fact_id": "table_7:E10",
+      "text": "kid_race: \u2022 White (white non-Hispanic children)",
+      "categories": [],
+      "essential": false,
+      "priority": 50,
+      "review_state": "needs_review",
+      "review_note": "",
+      "evidence": [
+        {
+          "page": 1,
+          "bbox": [
+            264.961,
+            411.6,
+            540.36,
+            513.84
+          ],
+          "quote": "\u2022 White (white non-Hispanic children)"
+        }
+      ]
+    },
+    {
+      "fact_id": "table_7:E11",
+      "text": "kid_race: \u2022 Black (black non-Hispanic children)",
+      "categories": [],
+      "essential": false,
+      "priority": 50,
+      "review_state": "needs_review",
+      "review_note": "",
+      "evidence": [
+        {
+          "page": 1,
+          "bbox": [
+            264.961,
+            411.6,
+            540.36,
+            513.84
+          ],
+          "quote": "\u2022 Black (black non-Hispanic children)"
+        }
+      ]
+    },
+    {
+      "fact_id": "table_7:E12",
+      "text": "kid_race: \u2022 Hispanic (Hispanic children)",
+      "categories": [],
+      "essential": false,
+      "priority": 50,
+      "review_state": "needs_review",
+      "review_note": "",
+      "evidence": [
+        {
+          "page": 1,
+          "bbox": [
+            264.961,
+            411.6,
+            540.36,
+            513.84
+          ],
+          "quote": "\u2022 Hispanic (Hispanic children)"
+        }
+      ]
+    },
+    {
+      "fact_id": "table_7:E13",
+      "text": "kid_race: \u2022 Asian (Asian non-Hispanic)",
+      "categories": [],
+      "essential": false,
+      "priority": 50,
+      "review_state": "needs_review",
+      "review_note": "",
+      "evidence": [
+        {
+          "page": 1,
+          "bbox": [
+            264.961,
+            411.6,
+            540.36,
+            513.84
+          ],
+          "quote": "\u2022 Asian (Asian non-Hispanic)"
+        }
+      ]
+    },
+    {
+      "fact_id": "table_7:E14",
+      "text": "kid_race: \u2022 AIAN (American Indian and Alaska Natives)",
+      "categories": [],
+      "essential": false,
+      "priority": 50,
+      "review_state": "needs_review",
+      "review_note": "",
+      "evidence": [
+        {
+          "page": 1,
+          "bbox": [
+            264.961,
+            411.6,
+            540.36,
+            513.84
+          ],
+          "quote": "\u2022 AIAN (American Indian and Alaska Natives)"
+        }
+      ]
+    },
+    {
+      "fact_id": "table_7:E15",
+      "text": "gender: \u2022 F (female)",
+      "categories": [],
+      "essential": false,
+      "priority": 50,
+      "review_state": "needs_review",
+      "review_note": "",
+      "evidence": [
+        {
+          "page": 1,
+          "bbox": [
+            264.961,
+            513.84,
+            540.36,
+            587.159
+          ],
+          "quote": "\u2022 F (female)"
+        }
+      ]
+    },
+    {
+      "fact_id": "table_7:E16",
+      "text": "gender: \u2022 M (male)",
+      "categories": [],
+      "essential": false,
+      "priority": 50,
+      "review_state": "needs_review",
+      "review_note": "",
+      "evidence": [
+        {
+          "page": 1,
+          "bbox": [
+            264.961,
+            513.84,
+            540.36,
+            587.159
+          ],
+          "quote": "\u2022 M (male)"
+        }
+      ]
+    },
+    {
+      "fact_id": "table_7:E17",
+      "text": "gender: \u2022 P (pooled, all children)",
+      "categories": [],
+      "essential": false,
+      "priority": 50,
+      "review_state": "needs_review",
+      "review_note": "",
+      "evidence": [
+        {
+          "page": 1,
+          "bbox": [
+            264.961,
+            513.84,
+            540.36,
+            587.159
+          ],
+          "quote": "\u2022 P (pooled, all children)"
+        }
+      ]
+    }
+  ],
+  "sentence_reviews": [],
+  "coverage_review": [],
+  "limitation": "All extracted candidates require field-binding, scope, meaning and conflict review before they can edit prose."
+}

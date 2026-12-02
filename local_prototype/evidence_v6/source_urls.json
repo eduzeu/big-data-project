@@ -1,0 +1,4 @@
+[
+ {"dataset_id":"atlas_income_crosswalk","study":"Opportunity Atlas (previously seen study; unused table/codebook)","data_url":"https://opportunityinsights.org/wp-content/uploads/2018/10/pctile_to_dollar_cw.dta","documentation_url":"https://opportunityinsights.org/wp-content/uploads/2019/07/Codebook-for-Table-8.pdf"},
+ {"dataset_id":"race_education_transitions","study":"Race and Economic Opportunity (previously seen study; unused table/codebook)","data_url":"https://opportunityinsights.org/wp-content/uploads/2019/08/table_7.dta","documentation_url":"https://opportunityinsights.org/wp-content/uploads/2019/08/Table7.pdf"}
+]
