@@ -1,0 +1,20 @@
+{
+  "software_tests": 99,
+  "software_tests_passed": true,
+  "source_files_reverified": true,
+  "verified_finding_quotes": 37,
+  "original_and_draft_hashes_unchanged": true,
+  "independent_human_review_completed": false,
+  "user_review_status": "pending_confirmation",
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "artifact_sha256": {
+    "PROTOCOL.md": "f1155ba894ef3552d04f4f2ce7b92149f955d79cbf414340ead6224707dd109f",
+    "annotations.json": "93b0b5db41b63f4ecd5e481fb6538595c658f0b0ca165897d739fd4d1f40f0bb",
+    "source_observations.json": "720e375d66abf028d4a0cf87a37c75f399ef34765f71ecf522d92943df8a80c6",
+    "summary.json": "b8ebb64cbc611f58f930ccdf05d09115462b6eb473bcf82f48c9a6e29c626278",
+    "REPORT.md": "70f413dbe7121ba559d1743b7aef8a5b7aa5e71fc21533e4639dce616f96ef22",
+    "CASE_REVIEWS.md": "789137d8f0c3703f9d4bbc428bd0c3ce2b2a4c14d3f344c9014a1da6520cea6e",
+    "USER_SIGNOFF.md": "1774d941b1e40a21e2274edac82d42724b45fa6e78f8b50e844d13c297721b4b"
+  }
+}

@@ -63,3 +63,7 @@ Then run `run_autoddg_review.py` with that packet and its source directory. Unti
 This is a useful audit/revision workflow with explicit review gates, not an automatic general-purpose fact checker or a demonstrated improvement of AutoDDG. Review is by the same assistant and uses known development evidence. No fresh model-generation experiment, independent accuracy assessment or unseen-study success is claimed.
 
 The next valid evaluation needs independently reviewed fact packets and complete sentence/claim checks on additional saved AutoDDG outputs. Compare original versus revised factual errors, essential omissions, retained correct information and unresolved conflicts under the same length limit. The independent-review worksheet includes prompts for that assessment. New paid generation is not part of this implementation.
+
+## Second-pass source review
+
+An assistant-led full-source follow-up found substantive correct-information loss in seven of ten revised drafts, minor loss in two, and redundant dimensions in four. Original mortality summaries were recomputed and are correct as unweighted stored-cell means. Source definitions improve, but important sample/timing/disclosure details remain omitted. This is not an independent human review; user sign-off remains pending. [Report and source-linked findings](../second_review/REPORT.md).

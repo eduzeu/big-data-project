@@ -195,3 +195,7 @@ The V5 new-study experiment failed because of merged-cell binding and shared-doc
 ## Review-gated audit around saved AutoDDG output
 
 The new stage binds source evidence to saved descriptions, flags narrow candidate mismatches, preserves reviewed whole sentences and assembles traceable drafts. It runs on the ten original baselines with reused source-reviewed facts; source conflicts and unreviewed candidates block revision. All 95 software tests pass with no model or paid calls. This is an annotation-assisted workflow, not a new semantic accuracy result. [Workflow, outputs and limitations](audit/README.md).
+
+## Second-pass source review
+
+An assistant-led full-source follow-up found substantive correct-information loss in seven of ten revised drafts, minor loss in two, and redundant dimensions in four. Original mortality summaries were recomputed and are correct as unweighted stored-cell means. Source definitions improve, but important sample/timing/disclosure details remain omitted. This is not an independent human review; user sign-off remains pending. [Report and source-linked findings](second_review/REPORT.md).
