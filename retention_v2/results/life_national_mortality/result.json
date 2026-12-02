@@ -1,0 +1,414 @@
+{
+  "packet_sha256": "00450df1e3054dd53a5ce6a4936cf3c88d0c9e7f7470f673c336f8ccbc0b663b",
+  "verification": {
+    "csv_sha256": "191d50519fda18a2db40027725dded39d1a9305908d45b3945e3fc75285cd3e4",
+    "documentation_sha256": "7e1722d6fd43d843ee8ec442a2da4c810fc96b21d01cc52ca0c85ec88a71d57b",
+    "verified_quotes": 8,
+    "observed_rows": 85400,
+    "observed_columns": 8,
+    "source_files_verified": true,
+    "csv_checks": [
+      {
+        "fact_id": "life_national_mortality:years",
+        "operation": "min",
+        "column": "yod",
+        "value": 2001.0
+      },
+      {
+        "fact_id": "life_national_mortality:years",
+        "operation": "max",
+        "column": "yod",
+        "value": 2014.0
+      },
+      {
+        "fact_id": "life_national_mortality:years",
+        "operation": "min",
+        "column": "age_at_d",
+        "value": 40.0
+      },
+      {
+        "fact_id": "life_national_mortality:years",
+        "operation": "max",
+        "column": "age_at_d",
+        "value": 76.0
+      },
+      {
+        "fact_id": "life_national_mortality:summaries",
+        "operation": "mean",
+        "column": "age_at_d",
+        "value": 55.01639344262295
+      },
+      {
+        "fact_id": "life_national_mortality:summaries",
+        "operation": "mean",
+        "column": "hh_inc",
+        "value": 97995.57011572632
+      },
+      {
+        "fact_id": "life_national_mortality:summaries",
+        "operation": "mean",
+        "column": "mortrate",
+        "value": 0.006074249418193765
+      }
+    ],
+    "packet_sha256": "b0c97170e7a95345d88acb46f0478e3285e3c6357c2996ef375be4f0f2cd2e57"
+  },
+  "version": "2.0",
+  "status": "draft_requires_review",
+  "description": "This dataset contains 85,400 rows and 8 columns. Rows are aggregate mortality cells. Cells group gender, age/year of death and household-income percentile. mortrate divides deaths by count at year-start; hh_inc is mean household income. Income precedes death by two years at ages 40\u201363; deaths at 64\u201376 use income at 61; lag records the interval. Death years span 2001\u20132014 and ages span 40\u201376. Unweighted stored-cell means are age 55.0164, hh_inc $97,995.57 and mortrate 0.00607425; these are not population-weighted summaries. Rates reflecting one or two deaths are recoded to reflect three.",
+  "full_description": "This dataset contains 85,400 rows and 8 columns. Rows contain aggregated mortality-rate cells. Cells are grouped by gender, age at death, year of death and household-income percentile. mortrate uses count, the count at the beginning of the year, as its denominator; hh_inc records mean household income. Income is measured two years earlier at ages 40\u201363 and at age 61 for deaths at ages 64\u201376; lag gives the interval. Death years span 2001\u20132014 and ages span 40\u201376. Unweighted stored-cell means are age 55.0164, hh_inc $97,995.57 and mortrate 0.00607425; these are not population-weighted summaries. Rates reflecting one or two deaths are recoded to reflect three.",
+  "word_budget": 120,
+  "brief_words": 89,
+  "full_words": 103,
+  "brief_characters": 593,
+  "full_characters": 665,
+  "included_fact_ids": [
+    "life_national_mortality:1",
+    "life_national_mortality:2",
+    "life_national_mortality:3",
+    "life_national_mortality:4",
+    "life_national_mortality:masking",
+    "life_national_mortality:summaries",
+    "life_national_mortality:years"
+  ],
+  "full_included_fact_ids": [
+    "life_national_mortality:1",
+    "life_national_mortality:2",
+    "life_national_mortality:3",
+    "life_national_mortality:4",
+    "life_national_mortality:years",
+    "life_national_mortality:summaries",
+    "life_national_mortality:masking"
+  ],
+  "brief_omissions": [],
+  "unreviewed_fact_ids": [],
+  "edit_trace": [
+    {
+      "fact_id": "life_national_mortality:1",
+      "variant_id": "compact",
+      "text": "Rows are aggregate mortality cells.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "This table reports US mortality rates by gender, age, year and household income percentile."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "life_national_mortality:2",
+      "variant_id": "compact",
+      "text": "Cells group gender, age/year of death and household-income percentile.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "gnd Gender pctile Household Income Percentile age_at_d Age at Death yod Year of Death"
+        },
+        {
+          "page": 1,
+          "quote": "This table reports US mortality rates by gender, age, year and household income percentile."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "life_national_mortality:3",
+      "variant_id": "compact",
+      "text": "mortrate divides deaths by count at year-start; hh_inc is mean household income.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "count Count at Beginning of Year (mortrate denominator)"
+        },
+        {
+          "page": 1,
+          "quote": "hh_inc Mean Household Income"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "life_national_mortality:4",
+      "variant_id": "compact",
+      "text": "Income precedes death by two years at ages 40\u201363; deaths at 64\u201376 use income at 61; lag records the interval.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Household incomes are measured two years prior to the mortality rate for mortality rates at ages 40-63, and at age 61 for mortality rates at ages 64-76."
+        },
+        {
+          "page": 1,
+          "quote": "The \u201clag\u201d variable indicates the number of years between measurement of income and mortality."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "life_national_mortality:years",
+      "variant_id": "compact",
+      "text": "Death years span 2001\u20132014 and ages span 40\u201376.",
+      "evidence": [
+        {
+          "kind": "csv_statistic",
+          "operation": "min",
+          "column": "yod",
+          "expected": 2001
+        },
+        {
+          "kind": "csv_statistic",
+          "operation": "max",
+          "column": "yod",
+          "expected": 2014
+        },
+        {
+          "kind": "csv_statistic",
+          "operation": "min",
+          "column": "age_at_d",
+          "expected": 40
+        },
+        {
+          "kind": "csv_statistic",
+          "operation": "max",
+          "column": "age_at_d",
+          "expected": 76
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "The dataset spans years from 2001 to 2014",
+          "baseline_sha256": "ee86b875bff2b587118b19f964547114aa844d8affb9c9259990025de361813f"
+        },
+        {
+          "text": "age of individuals ranges from 40 to 76 years",
+          "baseline_sha256": "ee86b875bff2b587118b19f964547114aa844d8affb9c9259990025de361813f"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "life_national_mortality:summaries",
+      "variant_id": "compact",
+      "text": "Unweighted stored-cell means are age 55.0164, hh_inc $97,995.57 and mortrate 0.00607425; these are not population-weighted summaries.",
+      "evidence": [
+        {
+          "kind": "csv_statistic",
+          "operation": "mean",
+          "column": "age_at_d",
+          "expected": 55.01639344262295
+        },
+        {
+          "kind": "csv_statistic",
+          "operation": "mean",
+          "column": "hh_inc",
+          "expected": 97995.57011572632
+        },
+        {
+          "kind": "csv_statistic",
+          "operation": "mean",
+          "column": "mortrate",
+          "expected": 0.006074249418193765
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "mean age of approximately 55",
+          "baseline_sha256": "ee86b875bff2b587118b19f964547114aa844d8affb9c9259990025de361813f"
+        },
+        {
+          "text": "a mean household income of about $97,996",
+          "baseline_sha256": "ee86b875bff2b587118b19f964547114aa844d8affb9c9259990025de361813f"
+        },
+        {
+          "text": "a mortality rate with a mean of 0.0061",
+          "baseline_sha256": "ee86b875bff2b587118b19f964547114aa844d8affb9c9259990025de361813f"
+        }
+      ],
+      "reason": "retained_numeric_summaries_with_weighting_caveat"
+    },
+    {
+      "fact_id": "life_national_mortality:masking",
+      "variant_id": "compact",
+      "text": "Rates reflecting one or two deaths are recoded to reflect three.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "all mortality rates that reflect only 1 or 2 deaths have been recoded to reflect 3 deaths."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    }
+  ],
+  "full_edit_trace": [
+    {
+      "fact_id": "life_national_mortality:1",
+      "variant_id": "full",
+      "text": "Rows contain aggregated mortality-rate cells.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "This table reports US mortality rates by gender, age, year and household income percentile."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "life_national_mortality:2",
+      "variant_id": "full",
+      "text": "Cells are grouped by gender, age at death, year of death and household-income percentile.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "gnd Gender pctile Household Income Percentile age_at_d Age at Death yod Year of Death"
+        },
+        {
+          "page": 1,
+          "quote": "This table reports US mortality rates by gender, age, year and household income percentile."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "life_national_mortality:3",
+      "variant_id": "full",
+      "text": "mortrate uses count, the count at the beginning of the year, as its denominator; hh_inc records mean household income.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "count Count at Beginning of Year (mortrate denominator)"
+        },
+        {
+          "page": 1,
+          "quote": "hh_inc Mean Household Income"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "life_national_mortality:4",
+      "variant_id": "full",
+      "text": "Income is measured two years earlier at ages 40\u201363 and at age 61 for deaths at ages 64\u201376; lag gives the interval.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Household incomes are measured two years prior to the mortality rate for mortality rates at ages 40-63, and at age 61 for mortality rates at ages 64-76."
+        },
+        {
+          "page": 1,
+          "quote": "The \u201clag\u201d variable indicates the number of years between measurement of income and mortality."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "life_national_mortality:years",
+      "variant_id": "full",
+      "text": "Death years span 2001\u20132014 and ages span 40\u201376.",
+      "evidence": [
+        {
+          "kind": "csv_statistic",
+          "operation": "min",
+          "column": "yod",
+          "expected": 2001
+        },
+        {
+          "kind": "csv_statistic",
+          "operation": "max",
+          "column": "yod",
+          "expected": 2014
+        },
+        {
+          "kind": "csv_statistic",
+          "operation": "min",
+          "column": "age_at_d",
+          "expected": 40
+        },
+        {
+          "kind": "csv_statistic",
+          "operation": "max",
+          "column": "age_at_d",
+          "expected": 76
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "The dataset spans years from 2001 to 2014",
+          "baseline_sha256": "ee86b875bff2b587118b19f964547114aa844d8affb9c9259990025de361813f"
+        },
+        {
+          "text": "age of individuals ranges from 40 to 76 years",
+          "baseline_sha256": "ee86b875bff2b587118b19f964547114aa844d8affb9c9259990025de361813f"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "life_national_mortality:summaries",
+      "variant_id": "full",
+      "text": "Unweighted stored-cell means are age 55.0164, hh_inc $97,995.57 and mortrate 0.00607425; these are not population-weighted summaries.",
+      "evidence": [
+        {
+          "kind": "csv_statistic",
+          "operation": "mean",
+          "column": "age_at_d",
+          "expected": 55.01639344262295
+        },
+        {
+          "kind": "csv_statistic",
+          "operation": "mean",
+          "column": "hh_inc",
+          "expected": 97995.57011572632
+        },
+        {
+          "kind": "csv_statistic",
+          "operation": "mean",
+          "column": "mortrate",
+          "expected": 0.006074249418193765
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "mean age of approximately 55",
+          "baseline_sha256": "ee86b875bff2b587118b19f964547114aa844d8affb9c9259990025de361813f"
+        },
+        {
+          "text": "a mean household income of about $97,996",
+          "baseline_sha256": "ee86b875bff2b587118b19f964547114aa844d8affb9c9259990025de361813f"
+        },
+        {
+          "text": "a mortality rate with a mean of 0.0061",
+          "baseline_sha256": "ee86b875bff2b587118b19f964547114aa844d8affb9c9259990025de361813f"
+        }
+      ],
+      "reason": "retained_numeric_summaries_with_weighting_caveat"
+    },
+    {
+      "fact_id": "life_national_mortality:masking",
+      "variant_id": "full",
+      "text": "Rates reflecting one or two deaths are recoded to reflect three.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "all mortality rates that reflect only 1 or 2 deaths have been recoded to reflect 3 deaths."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    }
+  ],
+  "dimension_statements": 1,
+  "duplicate_sentences": [],
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "limitation": "Known, assistant-reviewed fact and wording bank. Coverage counts are assembly/retention checks, not independent semantic accuracy. The full view has no comparable word cap; assess the brief separately."
+}

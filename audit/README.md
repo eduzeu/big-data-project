@@ -67,3 +67,7 @@ The next valid evaluation needs independently reviewed fact packets and complete
 ## Second-pass source review
 
 An assistant-led full-source follow-up found substantive correct-information loss in seven of ten revised drafts, minor loss in two, and redundant dimensions in four. Original mortality summaries were recomputed and are correct as unweighted stored-cell means. Source definitions improve, but important sample/timing/disclosure details remain omitted. This is not an independent human review; user sign-off remains pending. [Report and source-linked findings](../second_review/REPORT.md).
+
+## Latest retention-policy repair
+
+The v2 policy works with reviewed fact units rather than whole-sentence deletion. Ten known development briefs include all 77 supplied units under 120 words, covering the mapped prior losses and gaps without repeated dimensions. Conflicting/unreviewed evidence remains blocked, and budget omissions are explicit. All 114 tests pass with no paid calls. This is known-data engineering validation, not an independent accuracy or generalization result. [Latest descriptions, results and reproduction](../retention_v2/REPORT.md).

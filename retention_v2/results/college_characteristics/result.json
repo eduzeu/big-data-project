@@ -1,0 +1,423 @@
+{
+  "packet_sha256": "f70a25edc5a1053482151ad3e6cc06c03c1c3259458aee40c2f5fd4f6a4fc516",
+  "verification": {
+    "csv_sha256": "0a2536cd9a93bdee573b279d5e2aa5fabbc24f3d32386547dc1a910e9d4d594f",
+    "documentation_sha256": "5abc0f4690c9342457d190bdc671ba09b366ae50b0e6bee572bd667b50737f9c",
+    "verified_quotes": 17,
+    "observed_rows": 2463,
+    "observed_columns": 49,
+    "source_files_verified": true,
+    "csv_checks": [],
+    "packet_sha256": "3b9e4b10f0cbf1e4408c50d3534f67e3a6a24c0b11ad12655ecb8d2ebcdc3f59"
+  },
+  "version": "2.0",
+  "status": "draft_requires_review",
+  "description": "This dataset contains 2,463 rows and 49 columns. Rows are super_opeid colleges/groups; grouped characteristics are enrollment-weighted, except location/tier from the largest college. exp_instr_pc_* is instructional expenditure per student; exp_instr_* is total expenditure. asian_or_pacific_share_fall_2000 includes Asian/Pacific Islander undergraduates. grad_rate_150_p_* gives graduation percentages within 150% of normal time at two-/four-year institutions. Fields include faculty salaries and annual sticker prices covering tuition plus fees. IPEDS enrollment includes full-time and part-time undergraduates. Demographic and major shares cover race and fields such as STEM, business and humanities. name, state, county and cz describe institutional names and geography. Sources are mainly IPEDS 2000/2013 and the College Scorecard.",
+  "full_description": "This dataset contains 2,463 rows and 49 columns. Each row represents a college or college group identified by super_opeid; group characteristics generally use enrollment-weighted means, with location and tier taken from the largest college. exp_instr_pc_* records instructional expenditure per student, whereas exp_instr_* records total instructional expenditure. asian_or_pacific_share_fall_2000 includes Asian or Pacific Islander undergraduate students. grad_rate_150_p_* is the percentage graduating within 150% of normal time at four-year and two-year institutions. Fields include faculty salaries and annual sticker prices covering tuition plus fees. IPEDS enrollment includes full-time and part-time undergraduates. Demographic and major shares cover race and fields such as STEM, business and humanities. name, state, county and cz describe institutional names and geography. Sources are mainly IPEDS 2000/2013 and the College Scorecard.",
+  "word_budget": 120,
+  "brief_words": 101,
+  "full_words": 121,
+  "brief_characters": 835,
+  "full_characters": 944,
+  "included_fact_ids": [
+    "college_characteristics:1",
+    "college_characteristics:2",
+    "college_characteristics:3",
+    "college_characteristics:4",
+    "college_characteristics:enrollment",
+    "college_characteristics:names_geography",
+    "college_characteristics:salary_price",
+    "college_characteristics:sources",
+    "college_characteristics:study_shares"
+  ],
+  "full_included_fact_ids": [
+    "college_characteristics:1",
+    "college_characteristics:2",
+    "college_characteristics:3",
+    "college_characteristics:4",
+    "college_characteristics:salary_price",
+    "college_characteristics:enrollment",
+    "college_characteristics:study_shares",
+    "college_characteristics:names_geography",
+    "college_characteristics:sources"
+  ],
+  "brief_omissions": [],
+  "unreviewed_fact_ids": [],
+  "edit_trace": [
+    {
+      "fact_id": "college_characteristics:1",
+      "variant_id": "compact",
+      "text": "Rows are super_opeid colleges/groups; grouped characteristics are enrollment-weighted, except location/tier from the largest college.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is one observation per super_opeid (college or college group)."
+        },
+        {
+          "page": 1,
+          "quote": "we report enrollment-weighted means of the underlying values for each of the colleges in that group , except for location and tier variables, where we report data for the largest college"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "college_characteristics:2",
+      "variant_id": "compact",
+      "text": "exp_instr_pc_* is instructional expenditure per student; exp_instr_* is total expenditure.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "exp_instr_pc_[YEAR] Instructional Expenditures per Student"
+        },
+        {
+          "page": 2,
+          "quote": "exp_instr_[YEAR] Total Instructional Expenditures"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "college_characteristics:3",
+      "variant_id": "compact",
+      "text": "asian_or_pacific_share_fall_2000 includes Asian/Pacific Islander undergraduates.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "asian_or_pacific_share_fall_2000 Share of Asian or Pacific Islander undergraduate students in Fall 2000"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "college_characteristics:4",
+      "variant_id": "compact",
+      "text": "grad_rate_150_p_* gives graduation percentages within 150% of normal time at two-/four-year institutions.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "grad_rate_150_p_[YEAR] Percentage of students graduating within 150 percent of normal time at four-year and two-year institutions"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "college_characteristics:salary_price",
+      "variant_id": "compact",
+      "text": "Fields include faculty salaries and annual sticker prices covering tuition plus fees.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "avgfacsal_[YEAR] Avg. Faculty Salary"
+        },
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "Average Annual Cost of Attendance (Tuition + Fees)"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "average faculty salaries and sticker prices for tuition",
+          "baseline_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "college_characteristics:enrollment",
+      "variant_id": "compact",
+      "text": "IPEDS enrollment includes full-time and part-time undergraduates.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "Total IPEDS undergraduate enrollment (full time + part time)"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "enrollment figures",
+          "baseline_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "college_characteristics:study_shares",
+      "variant_id": "compact",
+      "text": "Demographic and major shares cover race and fields such as STEM, business and humanities.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "black_share_fall_2000 Share of Black undergraduate students"
+        },
+        {
+          "kind": "pdf",
+          "page": 3,
+          "quote": "pct_stem_2000 STEM Major Share in 2000"
+        },
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "pct_business_2000 Business Major Share in 2000"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "race and field of study",
+          "baseline_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "college_characteristics:names_geography",
+      "variant_id": "compact",
+      "text": "name, state, county and cz describe institutional names and geography.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "name Name of Institution / Super-OPEID Cluster"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "state State"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "county County name"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "cz Commuting Zone ID"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "institution name",
+          "baseline_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74"
+        },
+        {
+          "text": "geographic data including state and county",
+          "baseline_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "college_characteristics:sources",
+      "variant_id": "compact",
+      "text": "Sources are mainly IPEDS 2000/2013 and the College Scorecard.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "IPEDS database in 2000 and 2013 and the College Scorecard."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    }
+  ],
+  "full_edit_trace": [
+    {
+      "fact_id": "college_characteristics:1",
+      "variant_id": "full",
+      "text": "Each row represents a college or college group identified by super_opeid; group characteristics generally use enrollment-weighted means, with location and tier taken from the largest college.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is one observation per super_opeid (college or college group)."
+        },
+        {
+          "page": 1,
+          "quote": "we report enrollment-weighted means of the underlying values for each of the colleges in that group , except for location and tier variables, where we report data for the largest college"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "college_characteristics:2",
+      "variant_id": "full",
+      "text": "exp_instr_pc_* records instructional expenditure per student, whereas exp_instr_* records total instructional expenditure.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "exp_instr_pc_[YEAR] Instructional Expenditures per Student"
+        },
+        {
+          "page": 2,
+          "quote": "exp_instr_[YEAR] Total Instructional Expenditures"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "college_characteristics:3",
+      "variant_id": "full",
+      "text": "asian_or_pacific_share_fall_2000 includes Asian or Pacific Islander undergraduate students.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "asian_or_pacific_share_fall_2000 Share of Asian or Pacific Islander undergraduate students in Fall 2000"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "college_characteristics:4",
+      "variant_id": "full",
+      "text": "grad_rate_150_p_* is the percentage graduating within 150% of normal time at four-year and two-year institutions.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "grad_rate_150_p_[YEAR] Percentage of students graduating within 150 percent of normal time at four-year and two-year institutions"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "college_characteristics:salary_price",
+      "variant_id": "full",
+      "text": "Fields include faculty salaries and annual sticker prices covering tuition plus fees.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "avgfacsal_[YEAR] Avg. Faculty Salary"
+        },
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "Average Annual Cost of Attendance (Tuition + Fees)"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "average faculty salaries and sticker prices for tuition",
+          "baseline_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "college_characteristics:enrollment",
+      "variant_id": "full",
+      "text": "IPEDS enrollment includes full-time and part-time undergraduates.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "Total IPEDS undergraduate enrollment (full time + part time)"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "enrollment figures",
+          "baseline_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "college_characteristics:study_shares",
+      "variant_id": "full",
+      "text": "Demographic and major shares cover race and fields such as STEM, business and humanities.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "black_share_fall_2000 Share of Black undergraduate students"
+        },
+        {
+          "kind": "pdf",
+          "page": 3,
+          "quote": "pct_stem_2000 STEM Major Share in 2000"
+        },
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "pct_business_2000 Business Major Share in 2000"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "race and field of study",
+          "baseline_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "college_characteristics:names_geography",
+      "variant_id": "full",
+      "text": "name, state, county and cz describe institutional names and geography.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "name Name of Institution / Super-OPEID Cluster"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "state State"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "county County name"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "cz Commuting Zone ID"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "institution name",
+          "baseline_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74"
+        },
+        {
+          "text": "geographic data including state and county",
+          "baseline_sha256": "809c17a4ceafa51e7944734a547385ffc0242956045c456eda829d3210147e74"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "college_characteristics:sources",
+      "variant_id": "full",
+      "text": "Sources are mainly IPEDS 2000/2013 and the College Scorecard.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "IPEDS database in 2000 and 2013 and the College Scorecard."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    }
+  ],
+  "dimension_statements": 1,
+  "duplicate_sentences": [],
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "limitation": "Known, assistant-reviewed fact and wording bank. Coverage counts are assembly/retention checks, not independent semantic accuracy. The full view has no comparable word cap; assess the brief separately."
+}

@@ -1,0 +1,127 @@
+{
+  "policy": "2.0",
+  "word_budget": 120,
+  "results": [
+    {
+      "dataset_id": "atlas_county_covariates",
+      "status": "draft_requires_review",
+      "brief_words": 86,
+      "full_words": 106,
+      "facts_in_brief": 8,
+      "facts_in_full": 8,
+      "brief_omissions": 0,
+      "verified_pdf_quotes": 14,
+      "verified_csv_checks": 0
+    },
+    {
+      "dataset_id": "atlas_county_outcomes",
+      "status": "draft_requires_review",
+      "brief_words": 74,
+      "full_words": 96,
+      "facts_in_brief": 7,
+      "facts_in_full": 7,
+      "brief_omissions": 0,
+      "verified_pdf_quotes": 13,
+      "verified_csv_checks": 0
+    },
+    {
+      "dataset_id": "college_access_mobility",
+      "status": "draft_requires_review",
+      "brief_words": 113,
+      "full_words": 134,
+      "facts_in_brief": 9,
+      "facts_in_full": 9,
+      "brief_omissions": 0,
+      "verified_pdf_quotes": 19,
+      "verified_csv_checks": 0
+    },
+    {
+      "dataset_id": "college_characteristics",
+      "status": "draft_requires_review",
+      "brief_words": 101,
+      "full_words": 121,
+      "facts_in_brief": 9,
+      "facts_in_full": 9,
+      "brief_omissions": 0,
+      "verified_pdf_quotes": 17,
+      "verified_csv_checks": 0
+    },
+    {
+      "dataset_id": "inventors_childhood_cz",
+      "status": "draft_requires_review",
+      "brief_words": 105,
+      "full_words": 122,
+      "facts_in_brief": 8,
+      "facts_in_full": 8,
+      "brief_omissions": 0,
+      "verified_pdf_quotes": 15,
+      "verified_csv_checks": 1
+    },
+    {
+      "dataset_id": "inventors_college",
+      "status": "draft_requires_review",
+      "brief_words": 85,
+      "full_words": 108,
+      "facts_in_brief": 8,
+      "facts_in_full": 8,
+      "brief_omissions": 0,
+      "verified_pdf_quotes": 12,
+      "verified_csv_checks": 0
+    },
+    {
+      "dataset_id": "life_county_expectancy",
+      "status": "draft_requires_review",
+      "brief_words": 67,
+      "full_words": 95,
+      "facts_in_brief": 7,
+      "facts_in_full": 7,
+      "brief_omissions": 0,
+      "verified_pdf_quotes": 14,
+      "verified_csv_checks": 0
+    },
+    {
+      "dataset_id": "life_national_mortality",
+      "status": "draft_requires_review",
+      "brief_words": 89,
+      "full_words": 103,
+      "facts_in_brief": 7,
+      "facts_in_full": 7,
+      "brief_omissions": 0,
+      "verified_pdf_quotes": 8,
+      "verified_csv_checks": 7
+    },
+    {
+      "dataset_id": "race_cz_income",
+      "status": "draft_requires_review",
+      "brief_words": 81,
+      "full_words": 105,
+      "facts_in_brief": 7,
+      "facts_in_full": 7,
+      "brief_omissions": 0,
+      "verified_pdf_quotes": 14,
+      "verified_csv_checks": 0
+    },
+    {
+      "dataset_id": "race_national_statistics",
+      "status": "draft_requires_review",
+      "brief_words": 109,
+      "full_words": 123,
+      "facts_in_brief": 7,
+      "facts_in_full": 7,
+      "brief_omissions": 0,
+      "verified_pdf_quotes": 26,
+      "verified_csv_checks": 0
+    }
+  ],
+  "modules": {
+    "revision_policy_v2.py": "e0c443910d20310889d8a6774807aa9bc84cab961e4c6a7bf03ef3742ec7a0ac",
+    "prepare_retention_packets.py": "b0b56facc2ece369fea68b31ee1d1fbe2bb293672ab352a26807e172bc73a3d6",
+    "run_retention_revision.py": "5e92384259813c2031fdf84e6af977f56a74447920d9d6c64909af87503320f5",
+    "autoddg_review.py": "00a5eeed3485e14fe7415040d4150796b5609b1758cd8a39a93798ad2e237e5c",
+    "second_review/review_utils.py": "01530e6287351ed3648cbb8581b1266ff595cd34cd60429d151094a261ae113d"
+  },
+  "generation_socket_attempts": 0,
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "limitation": "Known development inputs and assistant-reviewed wordings; this is a policy/provenance test, not independently scored factual accuracy."
+}

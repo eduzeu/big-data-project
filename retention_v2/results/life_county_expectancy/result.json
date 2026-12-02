@@ -1,0 +1,321 @@
+{
+  "packet_sha256": "696e496366fe82ff92716e2887d41862d0f37724c64294268367082ee4c4ec22",
+  "verification": {
+    "csv_sha256": "af9a8ad1f208c10e62079db19b4d01a79c2c15ba668cdd9a98c4ef705f671565",
+    "documentation_sha256": "524c45a0a273e73224abd9e08a19e238b25b6d9850c7395fba95fcd882341099",
+    "verified_quotes": 14,
+    "observed_rows": 1559,
+    "observed_columns": 49,
+    "source_files_verified": true,
+    "csv_checks": [],
+    "packet_sha256": "7da393ff0696ce894c6bd0fc10b1dd9a58f3ecb63e62ee15b0190fa6d300f318"
+  },
+  "version": "2.0",
+  "status": "draft_requires_review",
+  "description": "This dataset contains 1,559 rows and 49 columns. Rows are residence counties, with commuting-zone/state identifiers. Life expectancy at 40 is reported by gender and national income quartile. le_raceadj_* is race-adjusted; le_agg_* is unadjusted. sd_le_* gives standard errors by quartile, gender and adjustment status. County and commuting-zone populations are measured in 2000. Only counties with populations above 25,000 are reported. county_name, cz_name and state identifiers provide geographic labels.",
+  "full_description": "This dataset contains 1,559 rows and 49 columns. Each row represents a county of residence; CZ and state fields supply geographic identifiers for that county. Life expectancy is measured at age 40 for women and men in each quartile of the national income distribution. le_raceadj_* contains race-adjusted estimates; le_agg_* contains unadjusted estimates. sd_le_* fields are standard errors of those life-expectancy estimates, with separate fields for income quartile, gender and adjustment status. County and commuting-zone populations are measured in 2000. Only counties with populations above 25,000 are reported. county_name, cz_name and state identifiers provide geographic labels.",
+  "word_budget": 120,
+  "brief_words": 67,
+  "full_words": 95,
+  "brief_characters": 506,
+  "full_characters": 686,
+  "included_fact_ids": [
+    "life_county_expectancy:1",
+    "life_county_expectancy:2",
+    "life_county_expectancy:3",
+    "life_county_expectancy:4",
+    "life_county_expectancy:names",
+    "life_county_expectancy:population2000",
+    "life_county_expectancy:threshold"
+  ],
+  "full_included_fact_ids": [
+    "life_county_expectancy:1",
+    "life_county_expectancy:2",
+    "life_county_expectancy:3",
+    "life_county_expectancy:4",
+    "life_county_expectancy:population2000",
+    "life_county_expectancy:threshold",
+    "life_county_expectancy:names"
+  ],
+  "brief_omissions": [],
+  "unreviewed_fact_ids": [],
+  "edit_trace": [
+    {
+      "fact_id": "life_county_expectancy:1",
+      "variant_id": "compact",
+      "text": "Rows are residence counties, with commuting-zone/state identifiers.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "by county of residence."
+        },
+        {
+          "page": 1,
+          "quote": "cz Commuting Zone ID"
+        },
+        {
+          "page": 1,
+          "quote": "state_id State FIPS"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "life_county_expectancy:2",
+      "variant_id": "compact",
+      "text": "Life expectancy at 40 is reported by gender and national income quartile.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "life expectancy point estimates and standard errors for men and women at age 40 for each quartile of the national income distribution"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "life_county_expectancy:3",
+      "variant_id": "compact",
+      "text": "le_raceadj_* is race-adjusted; le_agg_* is unadjusted.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Both race- adjusted and unadjusted estimates are reported."
+        },
+        {
+          "page": 1,
+          "quote": "le_raceadj_q1_F Female Life Expectancy by Income Quartile Race-Adjusted, Q1 le_agg_q1_F Unadjusted, Q1"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "life_county_expectancy:4",
+      "variant_id": "compact",
+      "text": "sd_le_* gives standard errors by quartile, gender and adjustment status.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "sd_le_raceadj_q1_F Standard Error of Female Life Expectancy by Income Quartile Race-Adjusted, Q1 sd_le_agg_q1_F Unadjusted, Q1"
+        },
+        {
+          "page": 2,
+          "quote": "sd_le_raceadj_q1_M Standard Error of Male Life Expectancy by Income Quartile Race-Adjusted, Q1"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "life_county_expectancy:population2000",
+      "variant_id": "compact",
+      "text": "County and commuting-zone populations are measured in 2000.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "County Population in 2000"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Commuting Zone Population in 2000"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "populations from the year 2000",
+          "baseline_sha256": "56f5689bc93f06e00004f449abad0e6b0160321deab033a559641a97c9d38741"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "life_county_expectancy:threshold",
+      "variant_id": "compact",
+      "text": "Only counties with populations above 25,000 are reported.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Estimates are reported for counties with populations larger than 25,000 only."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    },
+    {
+      "fact_id": "life_county_expectancy:names",
+      "variant_id": "compact",
+      "text": "county_name, cz_name and state identifiers provide geographic labels.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "County Name"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Commuting Zone Name"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "State FIPS"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "county names",
+          "baseline_sha256": "56f5689bc93f06e00004f449abad0e6b0160321deab033a559641a97c9d38741"
+        }
+      ],
+      "reason": "retained_original_detail"
+    }
+  ],
+  "full_edit_trace": [
+    {
+      "fact_id": "life_county_expectancy:1",
+      "variant_id": "full",
+      "text": "Each row represents a county of residence; CZ and state fields supply geographic identifiers for that county.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "by county of residence."
+        },
+        {
+          "page": 1,
+          "quote": "cz Commuting Zone ID"
+        },
+        {
+          "page": 1,
+          "quote": "state_id State FIPS"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "life_county_expectancy:2",
+      "variant_id": "full",
+      "text": "Life expectancy is measured at age 40 for women and men in each quartile of the national income distribution.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "life expectancy point estimates and standard errors for men and women at age 40 for each quartile of the national income distribution"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "life_county_expectancy:3",
+      "variant_id": "full",
+      "text": "le_raceadj_* contains race-adjusted estimates; le_agg_* contains unadjusted estimates.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Both race- adjusted and unadjusted estimates are reported."
+        },
+        {
+          "page": 1,
+          "quote": "le_raceadj_q1_F Female Life Expectancy by Income Quartile Race-Adjusted, Q1 le_agg_q1_F Unadjusted, Q1"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "life_county_expectancy:4",
+      "variant_id": "full",
+      "text": "sd_le_* fields are standard errors of those life-expectancy estimates, with separate fields for income quartile, gender and adjustment status.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "sd_le_raceadj_q1_F Standard Error of Female Life Expectancy by Income Quartile Race-Adjusted, Q1 sd_le_agg_q1_F Unadjusted, Q1"
+        },
+        {
+          "page": 2,
+          "quote": "sd_le_raceadj_q1_M Standard Error of Male Life Expectancy by Income Quartile Race-Adjusted, Q1"
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "existing_reviewed_definition"
+    },
+    {
+      "fact_id": "life_county_expectancy:population2000",
+      "variant_id": "full",
+      "text": "County and commuting-zone populations are measured in 2000.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "County Population in 2000"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Commuting Zone Population in 2000"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "populations from the year 2000",
+          "baseline_sha256": "56f5689bc93f06e00004f449abad0e6b0160321deab033a559641a97c9d38741"
+        }
+      ],
+      "reason": "retained_original_information"
+    },
+    {
+      "fact_id": "life_county_expectancy:threshold",
+      "variant_id": "full",
+      "text": "Only counties with populations above 25,000 are reported.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Estimates are reported for counties with populations larger than 25,000 only."
+        }
+      ],
+      "retains_original_spans": [],
+      "reason": "missing_source_detail"
+    },
+    {
+      "fact_id": "life_county_expectancy:names",
+      "variant_id": "full",
+      "text": "county_name, cz_name and state identifiers provide geographic labels.",
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "County Name"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Commuting Zone Name"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "State FIPS"
+        }
+      ],
+      "retains_original_spans": [
+        {
+          "text": "county names",
+          "baseline_sha256": "56f5689bc93f06e00004f449abad0e6b0160321deab033a559641a97c9d38741"
+        }
+      ],
+      "reason": "retained_original_detail"
+    }
+  ],
+  "dimension_statements": 1,
+  "duplicate_sentences": [],
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "limitation": "Known, assistant-reviewed fact and wording bank. Coverage counts are assembly/retention checks, not independent semantic accuracy. The full view has no comparable word cap; assess the brief separately."
+}

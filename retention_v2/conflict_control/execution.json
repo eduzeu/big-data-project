@@ -1,0 +1,28 @@
+{
+  "policy": "2.0",
+  "word_budget": 120,
+  "results": [
+    {
+      "dataset_id": "atlas_income_crosswalk_conflict_demo",
+      "status": "blocked_source_conflict",
+      "brief_words": null,
+      "full_words": null,
+      "facts_in_brief": 0,
+      "facts_in_full": 0,
+      "brief_omissions": 0,
+      "verified_pdf_quotes": 2,
+      "verified_csv_checks": 0
+    }
+  ],
+  "modules": {
+    "revision_policy_v2.py": "e0c443910d20310889d8a6774807aa9bc84cab961e4c6a7bf03ef3742ec7a0ac",
+    "prepare_retention_packets.py": "b0b56facc2ece369fea68b31ee1d1fbe2bb293672ab352a26807e172bc73a3d6",
+    "run_retention_revision.py": "5e92384259813c2031fdf84e6af977f56a74447920d9d6c64909af87503320f5",
+    "autoddg_review.py": "00a5eeed3485e14fe7415040d4150796b5609b1758cd8a39a93798ad2e237e5c",
+    "second_review/review_utils.py": "01530e6287351ed3648cbb8581b1266ff595cd34cd60429d151094a261ae113d"
+  },
+  "generation_socket_attempts": 0,
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "limitation": "Known development inputs and assistant-reviewed wordings; this is a policy/provenance test, not independently scored factual accuracy."
+}

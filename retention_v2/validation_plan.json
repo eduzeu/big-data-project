@@ -1,0 +1,29 @@
+{
+  "scope": "Known-data regression validation, not an unseen benchmark or independent semantic score.",
+  "required_original_assertions": "All forty base facts remain represented by their reviewed wording.",
+  "retention": "Map every previously flagged information-loss finding to reviewed fact units and confirm inclusion; semantic mapping is assistant-reviewed.",
+  "missing_details": "Map previous missing-detail findings to reviewed units, including expanded existing facts.",
+  "style": "One dimension statement, no duplicate sentence, fixed 120-word brief, separate uncapped full summary.",
+  "controls": [
+    "Source conflicts block both outputs",
+    "Unreviewed facts block generation",
+    "30-word stress test explicitly reports omissions and retains complete full view"
+  ],
+  "modules": {
+    "revision_policy_v2.py": "e0c443910d20310889d8a6774807aa9bc84cab961e4c6a7bf03ef3742ec7a0ac",
+    "prepare_retention_packets.py": "b0b56facc2ece369fea68b31ee1d1fbe2bb293672ab352a26807e172bc73a3d6",
+    "run_retention_revision.py": "5e92384259813c2031fdf84e6af977f56a74447920d9d6c64909af87503320f5"
+  },
+  "packet_hashes": {
+    "life_national_mortality.json": "00450df1e3054dd53a5ce6a4936cf3c88d0c9e7f7470f673c336f8ccbc0b663b",
+    "college_access_mobility.json": "dc8eea09c886c4268f59953906434095e7e457b227cd259ee8f724d31fd3a74a",
+    "college_characteristics.json": "f70a25edc5a1053482151ad3e6cc06c03c1c3259458aee40c2f5fd4f6a4fc516",
+    "race_national_statistics.json": "c3cd1dd7043c26b00715ea55ed916074c8eeb09150cfb931658e10957e325ed3",
+    "inventors_college.json": "a85f97ce0f084fe3254ee67b71336a06890d68aa11dbb5629157120f9514726f",
+    "race_cz_income.json": "a6a5cf525b09f20412fa663c5da6045d2bd904eb927e5a714239e65dcc324843",
+    "life_county_expectancy.json": "696e496366fe82ff92716e2887d41862d0f37724c64294268367082ee4c4ec22",
+    "atlas_county_covariates.json": "08bb4c2acf08b1b5977213c9683717abed36b60c53916de4b5164c34d42d2da8",
+    "atlas_county_outcomes.json": "ee546f870b9c0edca7460251555f3adf4102020fdc61466ea41b3b15bd64a7ca",
+    "inventors_childhood_cz.json": "ea6e551333c2d71c1b3c56ae509def3d8ea39a43b2410068683a1e061701e736"
+  }
+}

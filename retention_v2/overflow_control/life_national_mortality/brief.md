@@ -1,0 +1,1 @@
+This dataset contains 85,400 rows and 8 columns. Rows are aggregate mortality cells. Cells group gender, age/year of death and household-income percentile. Death years span 2001–2014 and ages span 40–76.

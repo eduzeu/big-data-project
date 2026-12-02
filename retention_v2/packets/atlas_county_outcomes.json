@@ -1,0 +1,338 @@
+{
+  "dataset_id": "atlas_county_outcomes",
+  "baseline_origin": "saved_original_AutoDDG_csv_baseline",
+  "baseline": "This dataset contains 3,219 rows and 64 columns, focusing on various demographic and criminal justice metrics across different states and counties in the United States. It includes data on key variables such as the percentage of individuals in different racial and ethnic groups, as well as jail statistics, providing insights into the intersection of race and incarceration. The dataset features unique identifiers for states, counties, and cities, allowing for detailed spatial analysis. Additionally, it includes measurements related to gender and race, making it a valuable resource for understanding demographic trends and disparities in the criminal justice system.",
+  "baseline_sha256": "a4e5ec8239e633f895242eef2bde94ec917971d7f801ad3fba74e55602a65fce",
+  "reviews_description_sha256": "a4e5ec8239e633f895242eef2bde94ec917971d7f801ad3fba74e55602a65fce",
+  "csv_filename": "county_outcomes_simple.csv",
+  "baseline_generation_sha256": "de9f771b18541f069adefe9d0d3dd9b6fbff306eb1429d9003963f6c435ea2fc",
+  "upstream_review_sha256": "00cd18218badb5834464a31c4069730750f87d84a8d891f2f0cba5378e34e187",
+  "csv_sha256": "c355f7cade477637edb57a09b81e11bc102cb61d76a4758bea640590f51a5895",
+  "documentation": {
+    "filename": "Codebook-for-Table-2.pdf",
+    "sha256": "b869c82975aed5cb69cd3c85e5a1775671e29f7bce254050cf3c2b5c25ba2511",
+    "same_source_folder": true
+  },
+  "rows": 3219,
+  "columns": 64,
+  "facts": [
+    {
+      "fact_id": "atlas_county_outcomes:1",
+      "text": "Each row represents one county; state and county are 2010 FIPS identifiers.",
+      "categories": [
+        "row_unit"
+      ],
+      "essential": true,
+      "priority": 0,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "there is exactly one row per county."
+        },
+        {
+          "page": 1,
+          "quote": "state and county (2010 FIPS codes)."
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Each row represents one county; state and county are 2010 FIPS identifiers.",
+          "text_sha256": "d0ffceed9181cd566c57699545752b3b2022617788bd3fb0051a55b4bf7ebff0",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Rows are counties; state/county codes use 2010 FIPS.",
+          "text_sha256": "cd4467c747164540da4ece8ba6da30d40519ab53627f97649efffb29ae0babc4",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "atlas_county_outcomes:2",
+      "text": "kfr_*_p25 reports mean child household-income rank predicted for parents at the national 25th income percentile.",
+      "categories": [
+        "measures",
+        "conditioning",
+        "units"
+      ],
+      "essential": true,
+      "priority": 1,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "kfr_[race]_[gender]_p25 Num Mean household income rank for children whose parents were at the 25th percentile of the national income distribution."
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "kfr_*_p25 reports mean child household-income rank predicted for parents at the national 25th income percentile.",
+          "text_sha256": "00befaf51149421e56a1b442a50e45b761df49efe3420192256e05fe82ce1b54",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "kfr_*_p25 predicts mean child household-income rank at parents\u2019 national 25th percentile.",
+          "text_sha256": "f2fac8e80810416e86dbb1c1f59079e3cd81d33c5e641071e67c947ed5341a29",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "atlas_county_outcomes:3",
+      "text": "Columns distinguish pooled, White, Black and Hispanic groups and pooled, male and female estimates for the 1978\u20131983 birth cohorts.",
+      "categories": [
+        "population",
+        "time"
+      ],
+      "essential": true,
+      "priority": 2,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "We provide data for children born between 1978 and 1983."
+        },
+        {
+          "page": 1,
+          "quote": "Race is either Pooled, White, Black or Hispanic."
+        },
+        {
+          "page": 1,
+          "quote": "Gender is one of pooled, male or female."
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Columns distinguish pooled, White, Black and Hispanic groups and pooled, male and female estimates for the 1978\u20131983 birth cohorts.",
+          "text_sha256": "d5676857c482a63bc0cae87e6170afae4daa6e144c88289f0c2500aaf341259d",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "The 1978\u20131983 cohorts have pooled/White/Black/Hispanic and pooled/male/female estimates.",
+          "text_sha256": "62a80ec88b8756f0c10aaafd1a9cb7fa2c4d34af40d490fb588e666ddb79f5bb",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "atlas_county_outcomes:4",
+      "text": "jail_*_p25 is the fraction incarcerated on April 1, 2010 for that same parental-income condition; _se fields report standard errors.",
+      "categories": [
+        "measures",
+        "time",
+        "uncertainty"
+      ],
+      "essential": true,
+      "priority": 3,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Fraction of children born in 1978-1983 birth cohorts with parents at the 25th percentile of the national income distribution who were incarcerated on April 1st, 2010."
+        },
+        {
+          "page": 2,
+          "quote": "Estimated standard error for jail_[race]_[gender]_p25"
+        },
+        {
+          "page": 2,
+          "quote": "Estimated standard error for kfr_[race]_[gender]_p25"
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "jail_*_p25 is the fraction incarcerated on April 1, 2010 for that same parental-income condition; _se fields report standard errors.",
+          "text_sha256": "10e974fad8df9c9ca0d9b5ebc66a7f778df46389be5e3f933c30ff395144700c",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "jail_*_p25 is incarceration share on April 1, 2010 under that parent-income condition; _se gives standard errors.",
+          "text_sha256": "ed5a52c534d94f2833a3311fb48122c58a9ec3623864334a4c9c7360d15d59b1",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "atlas_county_outcomes:income_time",
+      "text": "Child incomes use 2014\u20132015 earnings at ages 31\u201337.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Child incomes use 2014\u20132015 earnings at ages 31\u201337.",
+          "text_sha256": "5b8ac4ed739f73f9e597fff75d96d21776f606747d4a923d07f7b32d7225719e",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Child incomes use 2014\u20132015 earnings at ages 31\u201337.",
+          "text_sha256": "5b8ac4ed739f73f9e597fff75d96d21776f606747d4a923d07f7b32d7225719e",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Incomes for children were measured as mean earnings in 2014-2015"
+        },
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "between the ages 31-37"
+        }
+      ],
+      "categories": [
+        "time",
+        "population"
+      ],
+      "essential": true,
+      "purpose": "missing_source_detail",
+      "retains_original_spans": [],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "atlas_county_outcomes:household",
+      "text": "Household income combines own and spouse income.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Household income combines own and spouse income.",
+          "text_sha256": "e7656bf47626b35b21549fb676ee4f102285bfb4e8888d40fb828dab42cdc241",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Household income combines own and spouse income.",
+          "text_sha256": "e7656bf47626b35b21549fb676ee4f102285bfb4e8888d40fb828dab42cdc241",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Household income is defined as the sum of own and spouse\u2019s income."
+        }
+      ],
+      "categories": [
+        "measures"
+      ],
+      "essential": true,
+      "purpose": "missing_source_detail",
+      "retains_original_spans": [],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "atlas_county_outcomes:noise",
+      "text": "Standard errors include sampling and added privacy noise.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Standard errors include sampling and added privacy noise.",
+          "text_sha256": "2cadc5ac3864aac9b1608ade0a018f65de31509ef37764bb4204be6d3e4505d3",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Standard errors include sampling and added privacy noise.",
+          "text_sha256": "2cadc5ac3864aac9b1608ade0a018f65de31509ef37764bb4204be6d3e4505d3",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "incorporate both sampling error and the noise that was added"
+        }
+      ],
+      "categories": [
+        "uncertainty"
+      ],
+      "essential": true,
+      "purpose": "missing_source_detail",
+      "retains_original_spans": [],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    }
+  ],
+  "sentence_reviews": [],
+  "coverage_review": [
+    {
+      "check_id": "atlas_county_outcomes:1",
+      "fact_id": "atlas_county_outcomes:1",
+      "target": "county row unit rather than mixed city/state rows",
+      "label": "ambiguous",
+      "reason": "Mentions states, counties and city identifiers without establishing one row per county; does not explicitly assert one row per state or city, so this is treated as ambiguity rather than a definite mixed-row claim.",
+      "excerpt": "different states and counties",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "atlas_county_outcomes:2",
+      "fact_id": "atlas_county_outcomes:2",
+      "target": "household income rank conditional on parent percentile 25",
+      "label": "omitted",
+      "reason": "No household income rank conditional on parent percentile 25.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "atlas_county_outcomes:3",
+      "fact_id": "atlas_county_outcomes:3",
+      "target": "race and gender groupings",
+      "label": "supported",
+      "reason": "Explicitly mentions race and gender measurements.",
+      "excerpt": "measurements related to gender and race",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "atlas_county_outcomes:4",
+      "fact_id": "atlas_county_outcomes:4",
+      "target": "incarceration measured April 1, 2010",
+      "label": "omitted",
+      "reason": "No incarceration reference date.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    }
+  ],
+  "limitation": "Known development facts and reviews reused from manual_v1; this is a workflow test, not a new accuracy benchmark.",
+  "policy_version": "2.0",
+  "packet_note": "Existing semantic assertions plus explicit source-reviewed retention and missing-detail units. This is known-data engineering validation, not independent generalization."
+}

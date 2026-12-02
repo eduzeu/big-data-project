@@ -1,0 +1,367 @@
+{
+  "dataset_id": "inventors_college",
+  "baseline_origin": "saved_original_AutoDDG_csv_baseline",
+  "baseline": "This dataset contains information from 423 educational institutions, detailing various metrics related to their patent activities. Each entry includes a unique identifier for the institution, the institution's name, and counts of patents filed over five different periods. Additionally, it provides insights into the number of inventors associated with these patents and their citation metrics. The dataset features a range of values for total patents and total citations, highlighting the varying levels of innovation across institutions. The semantic profile indicates that the data is primarily used for measurement and aggregation, making it valuable for analyzing trends in educational patenting.",
+  "baseline_sha256": "ac2604e0d919a55941d3b285aad2e26055fe1cbc6bb5fe802c7c7edb75683a76",
+  "reviews_description_sha256": "ac2604e0d919a55941d3b285aad2e26055fe1cbc6bb5fe802c7c7edb75683a76",
+  "csv_filename": "table_3.csv",
+  "baseline_generation_sha256": "6dcc2579f042a8866bcfc03b1c88edd32697ac455a8677757321d5fa24386fd8",
+  "upstream_review_sha256": "00cd18218badb5834464a31c4069730750f87d84a8d891f2f0cba5378e34e187",
+  "csv_sha256": "174862d1ebedc009cde7945ac455d476fd7b6e3c39b3e82852ada5b6b94ba4a3",
+  "documentation": {
+    "filename": "Inventors-Codebook-Table-3.pdf",
+    "sha256": "8923d34722f3dadf5eac03f5484185713f227aa614e749b43dfaa947de2e67c8",
+    "same_source_folder": true
+  },
+  "rows": 423,
+  "columns": 17,
+  "facts": [
+    {
+      "fact_id": "inventors_college:1",
+      "text": "Each row represents a college or institution cluster, identified by super_opeid.",
+      "categories": [
+        "row_unit"
+      ],
+      "essential": true,
+      "priority": 0,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "There is one row in this table for each college."
+        },
+        {
+          "page": 2,
+          "quote": "super_opeid Institution OPEID / Cluster ID when combining multiple OPEIDs"
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Each row represents a college or institution cluster, identified by super_opeid.",
+          "text_sha256": "756a59fc8d464b8fc8ac0f4bc505a839bbc4ca52644b32cf5b58c70eab0bcab5",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Rows are colleges/clusters identified by super_opeid.",
+          "text_sha256": "2feca0452ec8d9636915417959963e401687efecf414cebe87359bf900e25986",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "inventors_college:2",
+      "text": "inventor measures the share of students who are inventors; total_patents and total_cites are totals of patents granted to students and citations received.",
+      "categories": [
+        "measures",
+        "units"
+      ],
+      "essential": true,
+      "priority": 1,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "inventor Share of inventors among students"
+        },
+        {
+          "page": 2,
+          "quote": "total_patents Total number of patents granted to students total_cites Total number of patent citations obtained by students"
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "inventor measures the share of students who are inventors; total_patents and total_cites are totals of patents granted to students and citations received.",
+          "text_sha256": "738aa0b69bc11cf262658fb171fe5a646907c6d5f78c625b6993c1ae2ebc1de4",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "inventor measures the share of students who are inventors; total_patents and total_cites count their granted patents and citations.",
+          "text_sha256": "ea955d076adf32394f49ad4405867a582cc16dccf0bb37d7ebbf21c384926245",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "inventors_college:3",
+      "text": "count_pq1 through count_pq5 count students by parental income quintile, while inventor_pq1 through inventor_pq5 give inventor shares within those groups.",
+      "categories": [
+        "conditioning",
+        "denominator"
+      ],
+      "essential": true,
+      "priority": 2,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "count_pq_[quintile] Number of students with parents in quintile [quintile] of the income distribution"
+        },
+        {
+          "page": 2,
+          "quote": "inventor_pq_[quintile] Share of inventors among students with parents in quintile [quintile] of the income distribution"
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "count_pq1 through count_pq5 count students by parental income quintile, while inventor_pq1 through inventor_pq5 give inventor shares within those groups.",
+          "text_sha256": "e47bf39b74e8189a1a6f5ef77e34aac12ab910979a2952a61a1cf593305de71c",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "count_pq1\u20135 count students by parent income quintile; inventor_pq1\u20135 give within-quintile inventor shares.",
+          "text_sha256": "894b0fa5e33b03d1d5d0d2b6376dfff685cf28469ff7580678a4e94d1539c9a0",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "inventors_college:4",
+      "text": "Students are assigned to the college they attended longest during ages 19\u201322; the sample covers the 1980\u20131984 birth cohorts.",
+      "categories": [
+        "population",
+        "time"
+      ],
+      "essential": true,
+      "priority": 3,
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Reused existing Codex source-reviewed editorial assertion; no independent review or new automated entailment judgment.",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "the institution the child attended for the greatest amount of time during the four calendar years in which the child turned 19-22."
+        },
+        {
+          "page": 1,
+          "quote": "The sample includes all children born in the 1980-84 birth cohorts"
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Students are assigned to the college they attended longest during ages 19\u201322; the sample covers the 1980\u20131984 birth cohorts.",
+          "text_sha256": "2329a187b19ab2b60636b810cae176c6d522f360768fa95e02e0b2a92a7bb5f0",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "College assignment uses longest attendance at ages 19\u201322; birth cohorts are 1980\u20131984.",
+          "text_sha256": "c5dd48c66e9ba0cf3c63a81668bbdaf4a2f26aac0be38c896747a9886ca34b49",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "purpose": "existing_reviewed_definition",
+      "retains_original_spans": []
+    },
+    {
+      "fact_id": "inventors_college:name",
+      "text": "instnm identifies institution/cluster names.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "instnm identifies institution/cluster names.",
+          "text_sha256": "e12f68fc76679049cd2ddcbca50eb5f2b2c8f42798a8ccebbe2af68ee30727a5",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "instnm identifies institution/cluster names.",
+          "text_sha256": "e12f68fc76679049cd2ddcbca50eb5f2b2c8f42798a8ccebbe2af68ee30727a5",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 2,
+          "quote": "instnm Name of Institution / Super-OPEID Cluster"
+        }
+      ],
+      "categories": [
+        "row_unit"
+      ],
+      "essential": false,
+      "purpose": "retained_original_detail",
+      "retains_original_spans": [
+        {
+          "text": "the institution's name",
+          "baseline_sha256": "ac2604e0d919a55941d3b285aad2e26055fe1cbc6bb5fe802c7c7edb75683a76"
+        }
+      ],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "inventors_college:citizenship",
+      "text": "The sample includes U.S. citizens as of 2013.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "The sample includes U.S. citizens as of 2013.",
+          "text_sha256": "ff0f4621ea6070cfde27b13ab1f64ad145c8da263213fcf49d542cf314dc2276",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "The sample includes U.S. citizens as of 2013.",
+          "text_sha256": "ff0f4621ea6070cfde27b13ab1f64ad145c8da263213fcf49d542cf314dc2276",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "We restrict the sample to U.S. citizens as of 2013"
+        }
+      ],
+      "categories": [
+        "population"
+      ],
+      "essential": true,
+      "purpose": "missing_source_detail",
+      "retains_original_spans": [],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "inventors_college:inventor_window",
+      "text": "Inventors are listed on applications (2001\u20132012) or grants (1996\u20132014).",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Inventors are listed on applications (2001\u20132012) or grants (1996\u20132014).",
+          "text_sha256": "4900eb9dc63d935efab726f0947f640f9bc3162e7891893497c6dfb5e0718046",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Inventors are listed on applications (2001\u20132012) or grants (1996\u20132014).",
+          "text_sha256": "4900eb9dc63d935efab726f0947f640f9bc3162e7891893497c6dfb5e0718046",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "listed on a patent application between 2001 and 2012 or grant between 1996 and 2014"
+        }
+      ],
+      "categories": [
+        "measures",
+        "time"
+      ],
+      "essential": true,
+      "purpose": "missing_source_detail",
+      "retains_original_spans": [],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    },
+    {
+      "fact_id": "inventors_college:exclusion",
+      "text": "Colleges with fewer than ten inventors are omitted.",
+      "variants": [
+        {
+          "variant_id": "full",
+          "text": "Colleges with fewer than ten inventors are omitted.",
+          "text_sha256": "ec17bc0f2b7892e23a91dacbe95cdc856f309768a18be3fb722b0e048fe295a9",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        },
+        {
+          "variant_id": "compact",
+          "text": "Colleges with fewer than ten inventors are omitted.",
+          "text_sha256": "ec17bc0f2b7892e23a91dacbe95cdc856f309768a18be3fb722b0e048fe295a9",
+          "review_state": "assistant_source_reviewed",
+          "review_note": "Assistant reviewed this wording against the cited source and schema; not independent/human approval."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "pdf",
+          "page": 1,
+          "quote": "Colleges with less than 10 inventors are omitted."
+        }
+      ],
+      "categories": [
+        "population"
+      ],
+      "essential": true,
+      "purpose": "missing_source_detail",
+      "retains_original_spans": [],
+      "review_state": "assistant_source_reviewed",
+      "review_note": "Additional assistant source review following the second-pass findings. No independent semantic evaluation."
+    }
+  ],
+  "sentence_reviews": [],
+  "coverage_review": [
+    {
+      "check_id": "inventors_college:1",
+      "fact_id": "inventors_college:1",
+      "target": "college row unit",
+      "label": "supported",
+      "reason": "Institutions are the entries.",
+      "excerpt": "423 educational institutions",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "inventors_college:2",
+      "fact_id": "inventors_college:2",
+      "target": "inventor shares and patent/citation totals rather than counts of filings in five periods",
+      "label": "incorrect",
+      "reason": "Invents counts of patents filed in five periods.",
+      "excerpt": "counts of patents filed over five different periods",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "inventors_college:3",
+      "fact_id": "inventors_college:3",
+      "target": "parent income quintiles",
+      "label": "omitted",
+      "reason": "No parental income grouping definition.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    },
+    {
+      "check_id": "inventors_college:4",
+      "fact_id": "inventors_college:4",
+      "target": "college assigned by most attendance in ages 19-22",
+      "label": "omitted",
+      "reason": "No attendance-age assignment definition.",
+      "excerpt": "",
+      "origin": "imported_prior_source_review_not_auto_judgment"
+    }
+  ],
+  "limitation": "Known development facts and reviews reused from manual_v1; this is a workflow test, not a new accuracy benchmark.",
+  "policy_version": "2.0",
+  "packet_note": "Existing semantic assertions plus explicit source-reviewed retention and missing-detail units. This is known-data engineering validation, not independent generalization."
+}
