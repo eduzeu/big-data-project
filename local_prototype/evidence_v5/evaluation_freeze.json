@@ -1,0 +1,13 @@
+{
+  "stage": "Before generating any unseen-study condition",
+  "code_freeze_commit": "0101d28",
+  "checks_sha256": "cef9768205e87744584f7dae070a2e91170f5532683306c9e66dab48310b4df6",
+  "sources_sha256": "53dc1164c623f82de5172f24b403846a223aa77905064836a9eb4c83f2897bea",
+  "modules": {
+    "evidence_pipeline_v5.py": "afb31af1f35297bda50e37dec29d2f95f852f2df537ae08ce4b9101010e5e2bf",
+    "fact_selection.py": "d50ea653993f30fa7ac99bc1edd15b93cd10b31ca2b52778ae205297d08e8138",
+    "structured_codebook_v3.py": "2b3d61da63b57da27fa266e5914de0c08cef629d2b1715988c83454f58727b72",
+    "local_codebook.py": "0a1afca5c1f9e7615fc673a7227fcf2400780ae75c24d492a256d5521a318e48",
+    "run_evidence_pipeline_v5.py": "14cf2dc92d329ec3aef6b2e2798893d18c90497494ee36bc79eb690198713d46"
+  }
+}

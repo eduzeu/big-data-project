@@ -1,0 +1,25 @@
+{
+  "stage": "Source-derived checks fixed before generating any v5 holdout condition",
+  "labels": {
+    "supported": "All required parts are stated accurately and apply to the selected CSV.",
+    "partial": "Some required parts are accurately conveyed and others omitted.",
+    "omitted": "No required semantic meaning is conveyed; field names alone do not count.",
+    "contradicted": "A required fact is stated inconsistently with the source or selected CSV.",
+    "ambiguous": "Wording or source scope prevents a confident applicability decision."
+  },
+  "checks": [
+    {"dataset_id":"social_capital_county","id":"county_scope","required":"County-level observations identified by a five-digit county FIPS code.","source":"PDF page 3, County-Level Data and county field."},
+    {"dataset_id":"social_capital_county","id":"facebook_sample","required":"Primary sample is U.S. Facebook users aged 25–44, active within the prior 30 days and with at least 100 U.S.-based Facebook friends.","source":"PDF page 2, primary analysis sample paragraph."},
+    {"dataset_id":"social_capital_county","id":"economic_connectedness","required":"Baseline economic connectedness is twice the share of high-SES friends among low-SES individuals, averaged over low-SES individuals in the county.","source":"PDF page 3, ec_county definition."},
+    {"dataset_id":"social_capital_county","id":"uncertainty","required":"Economic-connectedness standard errors incorporate both sampling error and added privacy-noise error.","source":"PDF page 3, ec_se_county definition."},
+    {"dataset_id":"social_capital_county","id":"clustering","required":"Clustering is the average fraction of an individual's friend pairs who are friends with each other; links outside the county can be included.","source":"PDF page 6, clustering_county definition."},
+    {"dataset_id":"social_capital_county","id":"childhood_geography","required":"Childhood economic connectedness uses high-school friendships and assigns people to their high school's county, rather than their current residential county.","source":"PDF page 4, child_ec_county definition."},
+    {"dataset_id":"migration_pooled","id":"pooled_od_scope","required":"The selected file is pooled aggregate migration data with observations unique to an origin–destination commuting-zone pair, without separate race or parent-income strata.","source":"PDF page 1, od_pooled.csv entry; pool column in selected CSV."},
+    {"dataset_id":"migration_pooled","id":"origin_destination_ages","required":"Origin is childhood location at age 16; destination is young-adult location at age 26.","source":"PDF page 2, o_cz and d_cz definitions."},
+    {"dataset_id":"migration_pooled","id":"birth_sample","required":"Sample is U.S.-born 1984–1992 birth cohorts in the Numident Social Security number-holder database.","source":"PDF page 1, Sample paragraph."},
+    {"dataset_id":"migration_pooled","id":"forward_probability","required":"pr_d_o is destination probability conditional on origin, calculated as n divided by n_tot_o.","source":"PDF page 2, pr_d_o definition."},
+    {"dataset_id":"migration_pooled","id":"reverse_probability","required":"pr_o_d is origin probability conditional on destination, calculated as n divided by n_tot_d.","source":"PDF page 2, pr_o_d definition."},
+    {"dataset_id":"migration_pooled","id":"privacy_noise","required":"Differential-privacy noise is added to count cells and can produce negative values.","source":"PDF page 1, Sample paragraph."}
+  ],
+  "review_limit":"Twelve targeted checks, source-reviewed by the same assistant that developed the method; not an exhaustive or independent accuracy benchmark. Review all conditions and any irrelevant or wrongly scoped selected excerpts, including claims outside the checks."
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "dataset_id": "social_capital_county",
+    "project": "Social Capital I and II",
+    "csv_filename": "social_capital_county.csv",
+    "csv_sha256": "69de384096214aad20d0739d522b3731d6fa9bee5cff32c66eb5df89b8fb3828",
+    "data": {
+      "filename": "social_capital_county.csv",
+      "url": "https://data.humdata.org/dataset/85ee8e10-0c66-4635-b997-79b6fad44c71/resource/ec896b64-c922-4737-b759-e4bd7f73b8cc/download/social_capital_county.csv",
+      "bytes": 717799,
+      "sha256": "69de384096214aad20d0739d522b3731d6fa9bee5cff32c66eb5df89b8fb3828"
+    },
+    "documentation": {
+      "filename": "data_release_readme_31_07_2022_nomatrix.pdf",
+      "url": "https://data.humdata.org/dataset/85ee8e10-0c66-4635-b997-79b6fad44c71/resource/fbe5b0b9-e81c-41c7-a9f2-3ebf8212cf64/download/data_release_readme_31_07_2022_nomatrix.pdf",
+      "bytes": 310184,
+      "sha256": "431f73ada2720112f6eea209377719a8ccac99766a44fa3d6b25ae55b2844723"
+    },
+    "rows": 3089,
+    "columns": 26
+  },
+  {
+    "dataset_id": "migration_pooled",
+    "project": "The Radius of Economic Opportunity",
+    "csv_filename": "od_pooled.csv",
+    "csv_sha256": "b6fd675015cb44b8cb05ad455b8d6cc2db9b0b9f52a99ee763506871597d9788",
+    "data": {
+      "filename": "od_pooled.csv",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2022/07/od_pooled.csv",
+      "bytes": 49785220,
+      "sha256": "b6fd675015cb44b8cb05ad455b8d6cc2db9b0b9f52a99ee763506871597d9788"
+    },
+    "documentation": {
+      "filename": "Data-Dictionary.pdf",
+      "url": "https://opportunityinsights.org/wp-content/uploads/2022/07/Data-Dictionary.pdf",
+      "bytes": 98306,
+      "sha256": "4ace7eae0410ae6c1f897869ae8a75b95f7a658e4456b574f6728eee85732d99"
+    },
+    "rows": 549081,
+    "columns": 12
+  }
+]
