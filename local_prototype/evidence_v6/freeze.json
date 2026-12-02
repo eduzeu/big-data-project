@@ -1,0 +1,28 @@
+{
+  "version": "6.0",
+  "stage": "Frozen before discovering or opening further test table documents",
+  "frozen_at_utc": "2026-12-02T14:36:23.348144+00:00",
+  "modules": {
+    "evidence_pipeline_v6.py": "b23a307f81290e5ec21f9f63d2f0f48de0297b0664c3497e34e617af400e71c6",
+    "evidence_pipeline_v5.py": "afb31af1f35297bda50e37dec29d2f95f852f2df537ae08ce4b9101010e5e2bf",
+    "fact_selection.py": "d50ea653993f30fa7ac99bc1edd15b93cd10b31ca2b52778ae205297d08e8138",
+    "structured_codebook_v3.py": "2b3d61da63b57da27fa266e5914de0c08cef629d2b1715988c83454f58727b72",
+    "local_codebook.py": "0a1afca5c1f9e7615fc673a7227fcf2400780ae75c24d492a256d5521a318e48",
+    "run_evidence_pipeline_v6.py": "6acf14a4514cfabd0e27d5a8506f5158c6ad1a65b265c43d3ea7039f64866de4"
+  },
+  "development": "All prior inputs, including the two failed v5 unseen-study tables. Those studies are now development.",
+  "protocol": {
+    "new_tables": 2,
+    "selection": "Two unused tables and previously unopened codebooks from known Opportunity Insights study families; this is table-level validation within known studies, not unseen-study generalization.",
+    "conditions": [
+      "v4",
+      "v5",
+      "v6"
+    ],
+    "word_budget": 120,
+    "checks": "At least four source-derived checks per table, fixed before generation. Review source applicability and any additional wrong claims.",
+    "adaptation": "No code changes after opening test documents. Any further fix requires a new freeze and test set.",
+    "review": "Same-assistant review; no independent rater.",
+    "cost": "Free public downloads only; no models or paid calls; generation sockets blocked."
+  }
+}

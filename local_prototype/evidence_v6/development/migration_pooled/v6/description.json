@@ -1,0 +1,434 @@
+{
+  "rows": 549081,
+  "columns": [
+    "o_cz",
+    "o_cz_name",
+    "o_state_name",
+    "d_cz",
+    "d_cz_name",
+    "d_state_name",
+    "n",
+    "n_tot_o",
+    "n_tot_d",
+    "pool",
+    "pr_d_o",
+    "pr_o_d"
+  ],
+  "records": [
+    {
+      "kind": "context",
+      "quote": "\u2022 od_pooled.csv (aggregate migration patterns) \u2013 Dataset contains count and fractions of people who move between each origin and destination (OD) commuting zone pair. These data are unique at the OD level. The variable pool takes the value \u201cpooled\u201d.",
+      "page": 1,
+      "bbox": [
+        89.9,
+        143.132,
+        536.967,
+        185.332
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E1",
+      "selection_roles": [],
+      "scope_filename": "od_pooled.csv"
+    },
+    {
+      "kind": "context",
+      "quote": "The sample includes all children in the Census Numerical Identification Database (Numident) of Social Security Number holders who are born in the U.S. between 1984-92.",
+      "page": 1,
+      "bbox": [
+        71.9,
+        512.492,
+        535.938,
+        599.092
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E2",
+      "selection_roles": [
+        "population",
+        "sample",
+        "time"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "To ensure our estimates preserve anonymity and satisfy differential privacy requirements we infuse a small amount of noise to each cell.",
+      "page": 1,
+      "bbox": [
+        71.9,
+        512.492,
+        535.938,
+        599.092
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E3",
+      "selection_roles": []
+    },
+    {
+      "kind": "context",
+      "quote": "Location at age 16 and 26 is assigned using Census, tax, and HUD information.",
+      "page": 1,
+      "bbox": [
+        71.9,
+        609.692,
+        534.996,
+        666.532
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E4",
+      "selection_roles": [
+        "time"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "Child race is measured using information from the 2010 Decennial Census and American Community Survey (ACS).",
+      "page": 1,
+      "bbox": [
+        71.9,
+        609.692,
+        534.996,
+        666.532
+      ],
+      "categories": [
+        "time",
+        "groups"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E5",
+      "selection_roles": [
+        "time"
+      ]
+    },
+    {
+      "kind": "context",
+      "quote": "Parental income is measured as a 5-year average of family income when the children are aged 14-18 based on the tax form 1040 of the parent who claims them as a dependent.",
+      "page": 1,
+      "bbox": [
+        71.9,
+        609.692,
+        534.996,
+        666.532
+      ],
+      "categories": [
+        "time",
+        "groups"
+      ],
+      "matched_columns": [],
+      "extraction": "introductory_paragraph",
+      "evidence_id": "E6",
+      "selection_roles": [
+        "population",
+        "time"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "\u2022 o_cz: The numeric identifier of the commuting zone (CZ) in which the individual resided in childhood/at age 16 (referred to as origin CZ hereafter).",
+      "page": 2,
+      "bbox": [
+        89.9,
+        97.292,
+        539.955,
+        124.612
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "o_cz",
+      "matched_columns": [
+        "o_cz"
+      ],
+      "extraction": "explicit_field_bullet",
+      "evidence_id": "E7",
+      "selection_roles": [
+        "time"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "\u2022 o_cz_name: The name of the origin CZ.",
+      "page": 2,
+      "bbox": [
+        89.9,
+        128.012,
+        305.378,
+        140.26
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "o_cz_name",
+      "matched_columns": [
+        "o_cz_name"
+      ],
+      "extraction": "explicit_field_bullet",
+      "evidence_id": "E8",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "\u2022 o_state_name: The name of the state the origin CZ is in.",
+      "page": 2,
+      "bbox": [
+        89.9,
+        143.852,
+        384.696,
+        156.1
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "o_state_name",
+      "matched_columns": [
+        "o_state_name"
+      ],
+      "extraction": "explicit_field_bullet",
+      "evidence_id": "E9",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "\u2022 d_cz: The numeric identifier of the CZ in which the individual resides in young adulthood/at age 26 (referred to as destination CZ hereafter).",
+      "page": 2,
+      "bbox": [
+        89.9,
+        159.452,
+        493.342,
+        186.772
+      ],
+      "categories": [
+        "time",
+        "measures"
+      ],
+      "field_pattern": "d_cz",
+      "matched_columns": [
+        "d_cz"
+      ],
+      "extraction": "explicit_field_bullet",
+      "evidence_id": "E10",
+      "selection_roles": [
+        "time"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "\u2022 d_cz_name: The name of the destination CZ.",
+      "page": 2,
+      "bbox": [
+        89.9,
+        190.172,
+        330.047,
+        202.42
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "d_cz_name",
+      "matched_columns": [
+        "d_cz_name"
+      ],
+      "extraction": "explicit_field_bullet",
+      "evidence_id": "E11",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "\u2022 d_state_name: The name of the state the destination CZ is in.",
+      "page": 2,
+      "bbox": [
+        89.9,
+        206.012,
+        409.371,
+        218.26
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "d_state_name",
+      "matched_columns": [
+        "d_state_name"
+      ],
+      "extraction": "explicit_field_bullet",
+      "evidence_id": "E12",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "\u2022 n: The number of individuals from origin o living in destination d.",
+      "page": 2,
+      "bbox": [
+        89.9,
+        275.372,
+        426.733,
+        287.62
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "n",
+      "matched_columns": [
+        "n"
+      ],
+      "extraction": "explicit_field_bullet",
+      "evidence_id": "E13",
+      "selection_roles": [
+        "population"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "\u2022 n_tot_o: Total number of individuals from origin o. Generated by summing n across d_cz cells for each o_cz.",
+      "page": 2,
+      "bbox": [
+        89.9,
+        291.212,
+        540.013,
+        318.532
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "n_tot_o",
+      "matched_columns": [
+        "n_tot_o"
+      ],
+      "extraction": "explicit_field_bullet",
+      "evidence_id": "E14",
+      "selection_roles": [
+        "population"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "\u2022 n_tot_d: Total number of individuals who live in destination d. Generated by summing n across o_cz for each d_cz.",
+      "page": 2,
+      "bbox": [
+        89.9,
+        321.932,
+        536.707,
+        349.012
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "n_tot_d",
+      "matched_columns": [
+        "n_tot_d"
+      ],
+      "extraction": "explicit_field_bullet",
+      "evidence_id": "E15",
+      "selection_roles": [
+        "population"
+      ]
+    },
+    {
+      "kind": "field_definition",
+      "quote": "\u2022 pr_d_o: Pr{D|O}. The probability an individual lives in destination d given they grew up in origin o. Generated as n/n_tot_o.",
+      "page": 2,
+      "bbox": [
+        89.9,
+        352.412,
+        537.297,
+        379.732
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "pr_d_o",
+      "matched_columns": [
+        "pr_d_o"
+      ],
+      "extraction": "explicit_field_bullet",
+      "evidence_id": "E16",
+      "selection_roles": []
+    },
+    {
+      "kind": "field_definition",
+      "quote": "\u2022 pr_o_d: Pr{O|D}. The probability an individual is from origin o given they live in destination d. Generated as n/n_tot_d.",
+      "page": 2,
+      "bbox": [
+        89.9,
+        383.132,
+        503.973,
+        410.452
+      ],
+      "categories": [
+        "measures"
+      ],
+      "field_pattern": "pr_o_d",
+      "matched_columns": [
+        "pr_o_d"
+      ],
+      "extraction": "explicit_field_bullet",
+      "evidence_id": "E17",
+      "selection_roles": []
+    }
+  ],
+  "mapped_columns": [
+    "d_cz",
+    "d_cz_name",
+    "d_state_name",
+    "n",
+    "n_tot_d",
+    "n_tot_o",
+    "o_cz",
+    "o_cz_name",
+    "o_state_name",
+    "pr_d_o",
+    "pr_o_d"
+  ],
+  "unresolved_columns": [
+    "pool"
+  ],
+  "warnings": [
+    "Merged multi-label cells are rejected; only explicitly bounded or top-aligned definitions are accepted."
+  ],
+  "csv_sha256": "b6fd675015cb44b8cb05ad455b8d6cc2db9b0b9f52a99ee763506871597d9788",
+  "documentation_sha256": "4ace7eae0410ae6c1f897869ae8a75b95f7a658e4456b574f6728eee85732d99",
+  "version": "6.0",
+  "code_sha256": "b23a307f81290e5ec21f9f63d2f0f48de0297b0664c3497e34e617af400e71c6",
+  "word_budget": 120,
+  "selected_evidence": [
+    "E1",
+    "E2",
+    "E10",
+    "E17"
+  ],
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "description": "This dataset contains 549,081 rows and 12 columns.\n\n\u2022 od_pooled.csv (aggregate migration patterns) \u2013 Dataset contains count and fractions of people who move between each origin and destination (OD) commuting zone pair. These data are unique at the OD level. The variable pool takes the value \u201cpooled\u201d.\n\nThe sample includes all children in the Census Numerical Identification Database (Numident) of Social Security Number holders who are born in the U.S. between 1984-92.\n\nd_cz: \u2022 d_cz: The numeric identifier of the CZ in which the individual resides in young adulthood/at age 26 (referred to as destination CZ hereafter).\n\npr_o_d: \u2022 pr_o_d: Pr{O|D}. The probability an individual is from origin o given they live in destination d. Generated as n/n_tot_d.",
+  "available_but_unselected_roles": [
+    "formula_denominator:n_tot_o",
+    "location_age:o_cz",
+    "privacy_noise"
+  ],
+  "unselected_evidence": [
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16"
+  ],
+  "limitation": "Local source-bound prototype. Section/file scope and row alignment are conservative heuristics. Whole-excerpt correctness still needs human review; missing roles are lexical indicators, not semantic completeness scores."
+}

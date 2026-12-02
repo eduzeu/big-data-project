@@ -1,0 +1,296 @@
+{
+  "version": "4.0",
+  "rows": 549081,
+  "columns": [
+    "o_cz",
+    "o_cz_name",
+    "o_state_name",
+    "d_cz",
+    "d_cz_name",
+    "d_state_name",
+    "n",
+    "n_tot_o",
+    "n_tot_d",
+    "pool",
+    "pr_d_o",
+    "pr_o_d"
+  ],
+  "description": "This dataset contains 549,081 rows and 12 columns.\n\nThe variable pool takes the values of the pairwise combinations of race (\u201cAsian\u201d, \u201cBlack\u201d, \u201cHispanic\u201d, \u201cWhite\u201d, and \u201cOther\u201d) and parental income quintile (\u201cQ1\u201d - \u201cQ5\u201d).\n\nSample: The sample includes all children in the Census Numerical Identification Database (Numident) of Social Security Number holders who are born in the U.S. between 1984-92.",
+  "word_budget": 120,
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "csv_sha256": "b6fd675015cb44b8cb05ad455b8d6cc2db9b0b9f52a99ee763506871597d9788",
+  "documentation_sha256": "4ace7eae0410ae6c1f897869ae8a75b95f7a658e4456b574f6728eee85732d99",
+  "records": [
+    {
+      "kind": "context",
+      "quote": "Migration Patterns Data Dictionary Data Files: \u2022 od_pooled.csv (aggregate migration patterns) \u2013 Dataset contains count and fractions of people who move between each origin and destination (OD) commuting zone pair.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "evidence_id": "E1"
+    },
+    {
+      "kind": "context",
+      "quote": "The variable pool takes the value \u201cpooled\u201d. \u2022 od_race.csv (migration patterns by race) \u2013 Dataset contains count and fractions of people who move between each OD commuting zone pair separately by race/ethnicity.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "groups"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E2"
+    },
+    {
+      "kind": "context",
+      "quote": "Note that \u201cOther\u201d includes not only other races but also people who are not linked to the Decennial Census or ACS. \u2022 od_inc.csv (migration patterns by parental income) \u2013 Dataset contains count and fractions of people who move between each origin and destination commuting zone pair separately by parental income quintile.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "groups"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E3"
+    },
+    {
+      "kind": "context",
+      "quote": "These data are unique at the OD x income quintile level.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "groups"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E4"
+    },
+    {
+      "kind": "context",
+      "quote": "The variable pool takes the values \u201cQ1\u201d (poorest parental income quintile), \u2026, \u201cQ5\u201d (richest parental income quintile). \u2022 od.csv (migration patterns by race and parental income) \u2013 Dataset contains count and fractions of people who move between each origin and destination commuting zone pair separately by race/ethnicity and parental income quintile.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "groups"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E5"
+    },
+    {
+      "kind": "context",
+      "quote": "These data are unique at the OD x race/ethnicity x parental income level.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "groups"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E6"
+    },
+    {
+      "kind": "context",
+      "quote": "The variable pool takes the values of the pairwise combinations of race (\u201cAsian\u201d, \u201cBlack\u201d, \u201cHispanic\u201d, \u201cWhite\u201d, and \u201cOther\u201d) and parental income quintile (\u201cQ1\u201d - \u201cQ5\u201d).",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "groups"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E7"
+    },
+    {
+      "kind": "context",
+      "quote": "Sample: The sample includes all children in the Census Numerical Identification Database (Numident) of Social Security Number holders who are born in the U.S. between 1984-92.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E8"
+    },
+    {
+      "kind": "context",
+      "quote": "To ensure our estimates preserve anonymity and satisfy differential privacy requirements we infuse a small amount of noise to each cell.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [],
+      "matched_columns": [],
+      "evidence_id": "E9"
+    },
+    {
+      "kind": "context",
+      "quote": "Location at age 16 and 26 is assigned using Census, tax, and HUD information.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "time"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E10"
+    },
+    {
+      "kind": "context",
+      "quote": "Parental income is measured as a 5-year average of family income when the children are aged 14-18 based on the tax form 1040 of the parent who claims them as a dependent.",
+      "page": 1,
+      "bbox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "categories": [
+        "time",
+        "groups"
+      ],
+      "matched_columns": [],
+      "evidence_id": "E11"
+    }
+  ],
+  "selected_evidence": [
+    "E7",
+    "E8"
+  ],
+  "coverage": {
+    "row_unit": {
+      "available_evidence": [],
+      "selected_evidence": []
+    },
+    "time": {
+      "available_evidence": [
+        "E8",
+        "E10",
+        "E11"
+      ],
+      "selected_evidence": [
+        "E8"
+      ]
+    },
+    "groups": {
+      "available_evidence": [
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E11"
+      ],
+      "selected_evidence": [
+        "E7"
+      ]
+    },
+    "units": {
+      "available_evidence": [],
+      "selected_evidence": []
+    },
+    "uncertainty": {
+      "available_evidence": [],
+      "selected_evidence": []
+    },
+    "measures": {
+      "available_evidence": [],
+      "selected_evidence": []
+    }
+  },
+  "mapped_columns": [],
+  "unresolved_columns": [
+    "o_cz",
+    "o_cz_name",
+    "o_state_name",
+    "d_cz",
+    "d_cz_name",
+    "d_state_name",
+    "n",
+    "n_tot_o",
+    "n_tot_d",
+    "pool",
+    "pr_d_o",
+    "pr_o_d"
+  ],
+  "warnings": [],
+  "limitation": "Whole-excerpt local selection over the frozen v3 parser. Lexical roles and documentary pattern matches are not accuracy or completeness scores. Extraction omissions remain. No model calls. Requires source-based semantic review.",
+  "parser_sha256": "2b3d61da63b57da27fa266e5914de0c08cef629d2b1715988c83454f58727b72",
+  "selector_sha256": "d50ea653993f30fa7ac99bc1edd15b93cd10b31ca2b52778ae205297d08e8138",
+  "selection_roles": {
+    "E1": [],
+    "E2": [],
+    "E3": [
+      "conditioning"
+    ],
+    "E4": [
+      "conditioning"
+    ],
+    "E5": [
+      "conditioning",
+      "time"
+    ],
+    "E6": [],
+    "E7": [
+      "coding",
+      "conditioning"
+    ],
+    "E8": [
+      "population",
+      "sample",
+      "time"
+    ],
+    "E9": [],
+    "E10": [
+      "time"
+    ],
+    "E11": [
+      "population",
+      "time"
+    ]
+  }
+}
