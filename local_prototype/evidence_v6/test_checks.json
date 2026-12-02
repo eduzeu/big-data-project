@@ -1,0 +1,19 @@
+{
+ "stage":"Fixed from source documents before any unused-table description generation",
+ "labels":{"supported":"Every required part is accurate and applicable.","partial":"Some required parts are accurate and others omitted.","omitted":"Required meaning is absent; field names alone do not count.","contradicted":"A required claim conflicts with source or file applicability.","ambiguous":"Source or wording prevents a confident applicability judgment."},
+ "checks":[
+  {"dataset_id":"atlas_income_crosswalk","id":"crosswalk_scope","required":"Maps child and parent income/wage percentile ranks to dollar values.","source":"PDF introductory paragraph."},
+  {"dataset_id":"atlas_income_crosswalk","id":"price_base","required":"Monetary variables are in 2015 dollars with CPI-U inflation adjustment.","source":"PDF introduction."},
+  {"dataset_id":"atlas_income_crosswalk","id":"income_concepts","required":"Distinguishes child household, child individual and parent household income fields.","source":"PDF field definitions."},
+  {"dataset_id":"atlas_income_crosswalk","id":"hourly_wages","required":"kid_wageflex is child hourly wages in 2015 dollars.","source":"PDF kid_wageflex definition."},
+  {"dataset_id":"atlas_income_crosswalk","id":"age26_subset","required":"The age26 variants refer specifically to child household and individual income at age 26, rather than making age 26 the definition of every column.","source":"PDF kid_hh_income_age26 and kid_indiv_income_age26 definitions."},
+  {"dataset_id":"race_education_transitions","id":"table_scope","required":"Intergenerational child/parent educational transition matrices and marginal distributions by race and gender.","source":"PDF introductory paragraph."},
+  {"dataset_id":"race_education_transitions","id":"sample_sources_and_ages","required":"Education observed in Census 2000 long form or 2005–2015 ACS; survey ages of both parents and children are at least 25.","source":"PDF introduction."},
+  {"dataset_id":"race_education_transitions","id":"mother_priority","required":"Parent education prioritizes the mother's educational attainment.","source":"PDF introduction."},
+  {"dataset_id":"race_education_transitions","id":"education_categories","required":"Four coded categories are less than high school, high school, some college/associate degree, and bachelor's degree or higher.","source":"PDF numbered education categories."},
+  {"dataset_id":"race_education_transitions","id":"conditional_denominator","required":"kid_edu[k]_cond_par_edu[p] is the fraction with child education k among children whose parents have education p.","source":"PDF conditional field-family definition."},
+  {"dataset_id":"race_education_transitions","id":"gender_pooled_code","required":"Gender codes F, M and P mean female, male and pooled/all children.","source":"PDF gender definition."}
+ ],
+ "source_ambiguities":[{"dataset_id":"atlas_income_crosswalk","issue":"The introduction describes interpolated minimum/threshold values while individual field descriptions use Mean. Preserve and flag this documentary discrepancy; do not assume quoting either establishes the data's true statistic. It is reviewed separately from the eleven unambiguous checks."}],
+ "review_limit":"Same-assistant targeted source review; not independent and not an exhaustive factual benchmark. These are unused tables/codebooks within known study families, not unseen studies."
+}
